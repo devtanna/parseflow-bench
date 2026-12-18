@@ -67,7 +67,7 @@ h2:first-child { margin-top: 0; }
 .big { font-size: 28px; font-weight: 600; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
 .stats { display: flex; gap: 22px; margin-top: 10px; flex-wrap: wrap; }
 .stat b { display: block; font-variant-numeric: tabular-nums; }
-.tail { margin-top: 14px; background: #0f0f0f; color: #d9d9d6; border-radius: 8px; padding: 12px 14px; height: 180px; overflow: auto; font: 12px/1.45 var(--mono); white-space: pre-wrap; }
+.tail { margin-top: 14px; background: #0f0f0f; color: #d9d9d6; border-radius: 8px; padding: 12px 14px; height: 180px; overflow: auto; font: 12px/1.45 var(--mono); white-space: pre-wrap; overflow-wrap: anywhere; }
 .donelist { margin-top: 14px; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 4px 18px; font-size: 12px; }
 .donelist div { display: flex; justify-content: space-between; border-bottom: 1px dashed var(--line); padding: 3px 0; }
 

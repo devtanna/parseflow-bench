@@ -97,6 +97,11 @@ export function startRun(model: string, docIds: string[]): number {
             });
             parts.push(r.text);
             tokens += r.tokens;
+            if (r.looped) {
+              const note = `page ${p}: stopped a repetition loop`;
+              error = error ? `${error}; ${note}` : note;
+              st.tail += "\n\n[repetition loop detected: page stopped, moving on]";
+            }
           } catch (e) {
             if (abort.signal.aborted) throw e;
             error = `page ${p}: ${(e as Error).message}`;

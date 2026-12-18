@@ -58,11 +58,38 @@ export type ChatOpts = {
   onToken: (text: string) => void;
 };
 
-/** One page in, Markdown out (streamed). Returns the full text and output token count. */
-export async function parsePage(o: ChatOpts): Promise<{ text: string; tokens: number }> {
+const LOOP_WINDOW = 1000; // chars at the end of the output that must be one repeated unit
+const LOOP_MAX_PERIOD = 200; // longest repeated unit considered (covers repeated lines and table rows)
+
+/**
+ * If the output ends in a degenerate loop (at least LOOP_WINDOW chars made of one unit of up to
+ * LOOP_MAX_PERIOD chars, repeated), return where the loop starts and the unit length.
+ * Legitimate content (dot leaders, rule lines, table separators) is far shorter than the window.
+ */
+export function findLoop(text: string): { start: number; period: number } | null {
+  const n = text.length;
+  if (n < LOOP_WINDOW) return null;
+  for (let p = 1; p <= LOOP_MAX_PERIOD; p++) {
+    // Walk back while each char equals the one p positions earlier.
+    let i = n - 1;
+    while (i - p >= 0 && text[i] === text[i - p]) i--;
+    // text[i-p+1 .. n) is periodic with period p
+    if (n - (i - p + 1) >= LOOP_WINDOW) return { start: i - p + 1, period: p };
+  }
+  return null;
+}
+
+export type PageOutput = { text: string; tokens: number; looped: boolean };
+
+/**
+ * One page in, Markdown out (streamed). Stops early when the model gets stuck repeating itself;
+ * the output then keeps one copy of the repeated unit and `looped` is set.
+ */
+export async function parsePage(o: ChatOpts): Promise<PageOutput> {
+  const stop = new AbortController();
   const r = await fetch(`${OLLAMA}/api/chat`, {
     method: "POST",
-    signal: o.signal,
+    signal: AbortSignal.any([o.signal, stop.signal]),
     body: JSON.stringify({
       model: o.model,
       stream: true,
@@ -75,16 +102,29 @@ export async function parsePage(o: ChatOpts): Promise<{ text: string; tokens: nu
   if (!r.ok || !r.body) throw new Error(`Ollama error ${r.status}: ${await r.text()}`);
   let text = "";
   let tokens = 0;
-  for await (const chunk of ndjson(r.body)) {
-    if (chunk.error) throw new Error(String(chunk.error));
-    const piece = (chunk.message as { content?: string } | undefined)?.content ?? "";
-    if (piece) {
-      text += piece;
-      o.onToken(piece);
+  let chunks = 0;
+  try {
+    for await (const chunk of ndjson(r.body)) {
+      if (chunk.error) throw new Error(String(chunk.error));
+      const piece = (chunk.message as { content?: string } | undefined)?.content ?? "";
+      if (piece) {
+        text += piece;
+        o.onToken(piece);
+        chunks++;
+      }
+      if (chunk.done) tokens = Number(chunk.eval_count ?? 0);
+      if (chunks % 25 === 0) {
+        const loop = findLoop(text);
+        if (loop) {
+          stop.abort();
+          return { text: text.slice(0, loop.start + loop.period), tokens: chunks, looped: true };
+        }
+      }
     }
-    if (chunk.done) tokens = Number(chunk.eval_count ?? 0);
+  } catch (e) {
+    if (!stop.signal.aborted) throw e;
   }
-  return { text, tokens };
+  return { text, tokens, looped: false };
 }
 
 export type PullState = { model: string; status: string; completed: number; total: number; done: boolean; error?: string };
