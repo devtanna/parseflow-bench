@@ -29,8 +29,23 @@ Scoring is deterministic, with no LLM judge:
 - **Fields**: share of key values (amounts, dates, IDs) reproduced exactly.
 - **Overall**: mean of the two.
 
-`make help` lists all commands. Rebuilding the document set (`make pool`, `make dataset`) needs the Parseflow Synth
-generator next to this folder. It is not included here.
+`make help` lists all commands.
+
+## Adding documents
+
+Each document is a folder in `public/bench/v0.1/<id>/` with:
+
+| File | Content |
+|---|---|
+| `document.pdf` | the original document |
+| `page-1.png`, `page-2.png`, … | one image per page (about 150 DPI). These are what the model sees. |
+| `thumb.jpg` | gallery thumbnail (about 300 px wide) |
+| `ground_truth.md` | the full expected text in reading order, as Markdown (tables can be HTML) |
+| `fields.json` | key values to check: `[{"name": "totals.gross", "text": "1.234,56 €", "type": "money"}]` |
+
+Then add an entry for it to `public/bench/v0.1/manifest.json`, copying the shape of an existing entry. Results are keyed
+by benchmark version, so put a changed document set in a new folder (for example `v0.2`) and set `BENCH_VERSION` in
+`src/lib/bench.ts`. Scores from different versions are not comparable.
 
 ## License
 
