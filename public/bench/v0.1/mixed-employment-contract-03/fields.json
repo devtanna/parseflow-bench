@@ -1,0 +1,82 @@
+[
+ {
+  "name": "issuer.name",
+  "text": "Solartechnik Adler GmbH",
+  "type": "text"
+ },
+ {
+  "name": "employment.start_date",
+  "text": "1. März 2026",
+  "type": "date"
+ },
+ {
+  "name": "employment.end_date",
+  "text": "28. Februar 2027",
+  "type": "date"
+ },
+ {
+  "name": "employment.job_title",
+  "text": "Werkstudentin Softwareentwicklung",
+  "type": "text"
+ },
+ {
+  "name": "employment.department",
+  "text": "Produktentwicklung",
+  "type": "text"
+ },
+ {
+  "name": "employment.workplace",
+  "text": "Alt Schönau",
+  "type": "text"
+ },
+ {
+  "name": "employment.hourly_rate",
+  "text": "18,75 €",
+  "type": "money"
+ },
+ {
+  "name": "employer.street",
+  "text": "Ilhan-Rudolph-Platz 62",
+  "type": "text"
+ },
+ {
+  "name": "employer.postal_code",
+  "text": "17192",
+  "type": "postal_code"
+ },
+ {
+  "name": "employer.representative",
+  "text": "Karl-Friedrich Adler",
+  "type": "text"
+ },
+ {
+  "name": "employee.name",
+  "text": "Anica Peroš",
+  "type": "text"
+ },
+ {
+  "name": "employee.birth_date",
+  "text": "22. Oktober 1998",
+  "type": "date"
+ },
+ {
+  "name": "employee.street",
+  "text": "Tintzmannstraße 84",
+  "type": "text"
+ },
+ {
+  "name": "employee.postal_code",
+  "text": "08062",
+  "type": "postal_code"
+ },
+ {
+  "name": "employee.city",
+  "text": "Zwickau",
+  "type": "text"
+ },
+ {
+  "name": "contract.date",
+  "text": "16. Januar 2026",
+  "type": "date"
+ }
+]

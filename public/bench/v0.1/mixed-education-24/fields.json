@@ -1,0 +1,147 @@
+[
+ {
+  "name": "issuer.name",
+  "text": "Miris Weiterbildung GmbH",
+  "type": "text"
+ },
+ {
+  "name": "issuer.phone",
+  "text": "+49 531 020988-0",
+  "type": "phone"
+ },
+ {
+  "name": "issuer.email",
+  "text": "info@miris-weiterbildung.example.org",
+  "type": "email"
+ },
+ {
+  "name": "issuer.website",
+  "text": "www.miris-weiterbildung.example.org",
+  "type": "url"
+ },
+ {
+  "name": "issuer.street",
+  "text": "Hoffmannring 102",
+  "type": "text"
+ },
+ {
+  "name": "issuer.postal_code",
+  "text": "38170",
+  "type": "postal_code"
+ },
+ {
+  "name": "issuer.city",
+  "text": "Winnigstedt",
+  "type": "text"
+ },
+ {
+  "name": "recipient.name",
+  "text": "Steven Gassner",
+  "type": "text"
+ },
+ {
+  "name": "recipient.street",
+  "text": "Mareile-Lorch-Straße 64",
+  "type": "text"
+ },
+ {
+  "name": "recipient.postal_code",
+  "text": "24113",
+  "type": "postal_code"
+ },
+ {
+  "name": "recipient.city",
+  "text": "Kiel",
+  "type": "text"
+ },
+ {
+  "name": "education.document_number",
+  "text": "B-5372334",
+  "type": "text"
+ },
+ {
+  "name": "letter.contact_name",
+  "text": "Erseç Yüksel",
+  "type": "text"
+ },
+ {
+  "name": "letter.contact_phone",
+  "text": "+49 531 020988-997",
+  "type": "phone"
+ },
+ {
+  "name": "letter.contact_email",
+  "text": "ersec.yueksel@akademie-muehle.example",
+  "type": "email"
+ },
+ {
+  "name": "letter.date",
+  "text": "11.07.2024",
+  "type": "date"
+ },
+ {
+  "name": "education.course",
+  "text": "Projektmanagement Grundlagen",
+  "type": "text"
+ },
+ {
+  "name": "education.course_start",
+  "text": "05.09.2024",
+  "type": "date"
+ },
+ {
+  "name": "education.course_end",
+  "text": "09.09.2024",
+  "type": "date"
+ },
+ {
+  "name": "education.units",
+  "text": "24 UE à 45 Min.",
+  "type": "int"
+ },
+ {
+  "name": "education.due_date",
+  "text": "25.07.2024",
+  "type": "date"
+ },
+ {
+  "name": "education.free_cancel_by",
+  "text": "22.08.2024",
+  "type": "date"
+ },
+ {
+  "name": "issuer.bank_name",
+  "text": "Kranich Handelsbank",
+  "type": "text"
+ },
+ {
+  "name": "issuer.iban",
+  "text": "DE64481907880352562041",
+  "type": "iban"
+ },
+ {
+  "name": "issuer.bic",
+  "text": "KRANDE80XXX",
+  "type": "bic"
+ },
+ {
+  "name": "issuer.managing_directors",
+  "text": "Dr. Wulf Mühle",
+  "type": "list"
+ },
+ {
+  "name": "issuer.register_court",
+  "text": "Amtsgericht Oldenburg (Oldenburg)",
+  "type": "text"
+ },
+ {
+  "name": "issuer.register_number",
+  "text": "HRB 131719",
+  "type": "text"
+ },
+ {
+  "name": "issuer.vat_id",
+  "text": "DE979614213",
+  "type": "vat_id"
+ }
+]

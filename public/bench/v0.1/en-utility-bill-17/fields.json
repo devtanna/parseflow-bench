@@ -1,0 +1,257 @@
+[
+ {
+  "name": "issuer.name",
+  "text": "Umlo GmbH & Co. KG",
+  "type": "text"
+ },
+ {
+  "name": "issuer.phone",
+  "text": "+49 241 023140",
+  "type": "phone"
+ },
+ {
+  "name": "issuer.email",
+  "text": "info@umlo.example.com",
+  "type": "email"
+ },
+ {
+  "name": "issuer.website",
+  "text": "www.umlo.example.com",
+  "type": "url"
+ },
+ {
+  "name": "issuer.street",
+  "text": "Carstenstr. 133",
+  "type": "text"
+ },
+ {
+  "name": "issuer.postal_code",
+  "text": "52076",
+  "type": "postal_code"
+ },
+ {
+  "name": "issuer.city",
+  "text": "Aachen",
+  "type": "text"
+ },
+ {
+  "name": "recipient.name",
+  "text": "Salvatore Briemer",
+  "type": "text"
+ },
+ {
+  "name": "recipient.street",
+  "text": "Zänkerring 109",
+  "type": "text"
+ },
+ {
+  "name": "bill.customer_number",
+  "text": "8298624650",
+  "type": "text"
+ },
+ {
+  "name": "bill.contract_account",
+  "text": "468 927 526",
+  "type": "text"
+ },
+ {
+  "name": "invoice.number",
+  "text": "INV-2025-3609",
+  "type": "text"
+ },
+ {
+  "name": "letter.date",
+  "text": "July 1, 2025",
+  "type": "date"
+ },
+ {
+  "name": "bill.period",
+  "text": "June 1, 2024 – May 31, 2025",
+  "type": "date_range"
+ },
+ {
+  "name": "bill.malo_id",
+  "text": "50509954150",
+  "type": "code"
+ },
+ {
+  "name": "bill.tariff",
+  "text": "Erdgas Klassik (basic supply)",
+  "type": "text"
+ },
+ {
+  "name": "bill.msb_code",
+  "text": "9910653727762",
+  "type": "code"
+ },
+ {
+  "name": "bill.nb_code",
+  "text": "9880891029093",
+  "type": "code"
+ },
+ {
+  "name": "meter.number",
+  "text": "51844876",
+  "type": "code"
+ },
+ {
+  "name": "meter.start",
+  "text": "17,384",
+  "type": "quantity"
+ },
+ {
+  "name": "meter.end",
+  "text": "18,693",
+  "type": "quantity"
+ },
+ {
+  "name": "meter.m3",
+  "text": "1,309 m³",
+  "type": "quantity"
+ },
+ {
+  "name": "meter.z",
+  "text": "0.9542",
+  "type": "decimal"
+ },
+ {
+  "name": "meter.bw",
+  "text": "10.220 kWh/m³",
+  "type": "decimal"
+ },
+ {
+  "name": "bill.consumption",
+  "text": "12,765 kWh",
+  "type": "quantity"
+ },
+ {
+  "name": "lines.1.amount",
+  "text": "EUR 800.04",
+  "type": "money"
+ },
+ {
+  "name": "lines.2.amount",
+  "text": "EUR 134.18",
+  "type": "money"
+ },
+ {
+  "name": "lines.3.amount",
+  "text": "EUR 280.61",
+  "type": "money"
+ },
+ {
+  "name": "lines.4.amount",
+  "text": "EUR 47.03",
+  "type": "money"
+ },
+ {
+  "name": "totals.net_19",
+  "text": "EUR 1,261.86",
+  "type": "money"
+ },
+ {
+  "name": "totals.vat_19",
+  "text": "EUR 239.75",
+  "type": "money"
+ },
+ {
+  "name": "totals.gross",
+  "text": "EUR 1,501.61",
+  "type": "money"
+ },
+ {
+  "name": "totals.advances_paid",
+  "text": "-EUR 1,512.00",
+  "type": "money"
+ },
+ {
+  "name": "totals.balance",
+  "text": "EUR 10.39",
+  "type": "money"
+ },
+ {
+  "name": "bill.new_advance",
+  "text": "EUR 126.00",
+  "type": "money"
+ },
+ {
+  "name": "bill.new_advance_from",
+  "text": "August 15, 2025",
+  "type": "date"
+ },
+ {
+  "name": "components.network",
+  "text": "1.51",
+  "type": "decimal"
+ },
+ {
+  "name": "components.concession",
+  "text": "0.27",
+  "type": "decimal"
+ },
+ {
+  "name": "components.tax",
+  "text": "0.55",
+  "type": "decimal"
+ },
+ {
+  "name": "components.co2",
+  "text": "0.904",
+  "type": "decimal"
+ },
+ {
+  "name": "components.energy",
+  "text": "5.486",
+  "type": "decimal"
+ },
+ {
+  "name": "components.total",
+  "text": "8.72",
+  "type": "decimal"
+ },
+ {
+  "name": "bill.previous_consumption",
+  "text": "11,861 kWh",
+  "type": "quantity"
+ },
+ {
+  "name": "issuer.bank_name",
+  "text": "Linden Handelsbank",
+  "type": "text"
+ },
+ {
+  "name": "issuer.iban",
+  "text": "DE51508516728317231632",
+  "type": "iban"
+ },
+ {
+  "name": "issuer.bic",
+  "text": "LINDDEG0",
+  "type": "bic"
+ },
+ {
+  "name": "issuer.managing_directors",
+  "text": "Jerzy Krebs",
+  "type": "list"
+ },
+ {
+  "name": "issuer.register_court",
+  "text": "Amtsgericht Bonn",
+  "type": "text"
+ },
+ {
+  "name": "issuer.register_number",
+  "text": "HRA 46062",
+  "type": "text"
+ },
+ {
+  "name": "issuer.vat_id",
+  "text": "DE573390185",
+  "type": "vat_id"
+ },
+ {
+  "name": "issuer.tax_number",
+  "text": "354/3077/4768",
+  "type": "text"
+ }
+]

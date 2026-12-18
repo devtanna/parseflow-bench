@@ -1,0 +1,157 @@
+[
+ {
+  "name": "letter.amounts.invoice",
+  "text": "2,717.01 EUR",
+  "type": "money"
+ },
+ {
+  "name": "letter.amounts.fee",
+  "text": "5.00 EUR",
+  "type": "money"
+ },
+ {
+  "name": "letter.amounts.lump_sum",
+  "text": "40.00 EUR",
+  "type": "money"
+ },
+ {
+  "name": "letter.invoice_number",
+  "text": "R-2023-0052",
+  "type": "text"
+ },
+ {
+  "name": "letter.due_date",
+  "text": "23 March 2023",
+  "type": "date"
+ },
+ {
+  "name": "letter.payment_deadline",
+  "text": "19 April 2023",
+  "type": "date"
+ },
+ {
+  "name": "letter.amounts.total",
+  "text": "2,762.01 EUR",
+  "type": "money"
+ },
+ {
+  "name": "letter.previous_reminder",
+  "text": "29 March 2023",
+  "type": "date"
+ },
+ {
+  "name": "payment.iban",
+  "text": "DE75358907305696454300",
+  "type": "iban"
+ },
+ {
+  "name": "payment.bic",
+  "text": "AHORDEZ0",
+  "type": "bic"
+ },
+ {
+  "name": "issuer.name",
+  "text": "Tarhan Büroversand GmbH",
+  "type": "text"
+ },
+ {
+  "name": "issuer.phone",
+  "text": "0351 050195",
+  "type": "phone"
+ },
+ {
+  "name": "issuer.email",
+  "text": "mail@tarhan.example",
+  "type": "email"
+ },
+ {
+  "name": "issuer.street",
+  "text": "Heidrichgasse 68",
+  "type": "text"
+ },
+ {
+  "name": "issuer.postal_code",
+  "text": "01277",
+  "type": "postal_code"
+ },
+ {
+  "name": "issuer.city",
+  "text": "Dresden",
+  "type": "text"
+ },
+ {
+  "name": "recipient.name",
+  "text": "Digitalberatung Gröttner GmbH",
+  "type": "text"
+ },
+ {
+  "name": "recipient.street",
+  "text": "Jüttnerstraße 128",
+  "type": "text"
+ },
+ {
+  "name": "recipient.postal_code",
+  "text": "35799",
+  "type": "postal_code"
+ },
+ {
+  "name": "recipient.city",
+  "text": "Merenberg",
+  "type": "text"
+ },
+ {
+  "name": "letter.contact_name",
+  "text": "Oranlı Tarhan",
+  "type": "text"
+ },
+ {
+  "name": "letter.contact_phone",
+  "text": "0351 050195-24",
+  "type": "phone"
+ },
+ {
+  "name": "letter.contact_email",
+  "text": "oranl.tarhan@tarhan.example",
+  "type": "email"
+ },
+ {
+  "name": "letter.date",
+  "text": "5 April 2023",
+  "type": "date"
+ },
+ {
+  "name": "issuer.website",
+  "text": "www.tarhan.example",
+  "type": "url"
+ },
+ {
+  "name": "issuer.bank_name",
+  "text": "Ahorn Spar- und Kreditbank",
+  "type": "text"
+ },
+ {
+  "name": "issuer.iban",
+  "text": "DE75 3589 0730 5696 4543 00",
+  "type": "iban"
+ },
+ {
+  "name": "issuer.register_court",
+  "text": "Amtsgericht Dresden",
+  "type": "text"
+ },
+ {
+  "name": "issuer.register_number",
+  "text": "HRB 180779",
+  "type": "text"
+ },
+ {
+  "name": "issuer.vat_id",
+  "text": "DE494703801",
+  "type": "vat_id"
+ },
+ {
+  "name": "issuer.tax_number",
+  "text": "278/945/52016",
+  "type": "text"
+ }
+]

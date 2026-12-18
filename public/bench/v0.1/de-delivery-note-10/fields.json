@@ -1,0 +1,212 @@
+[
+ {
+  "name": "issuer.name",
+  "text": "Skincare Heinz GmbH & Co. KG",
+  "type": "text"
+ },
+ {
+  "name": "issuer.phone",
+  "text": "(0431) 018003",
+  "type": "phone"
+ },
+ {
+  "name": "issuer.email",
+  "text": "buchhaltung@skincare-heinz.example",
+  "type": "email"
+ },
+ {
+  "name": "issuer.street",
+  "text": "Henri-Scheibe-Allee 95",
+  "type": "text"
+ },
+ {
+  "name": "issuer.postal_code",
+  "text": "24649",
+  "type": "postal_code"
+ },
+ {
+  "name": "issuer.city",
+  "text": "Fuhlendorf",
+  "type": "text"
+ },
+ {
+  "name": "recipient.name",
+  "text": "Arnian Büroversand GmbH",
+  "type": "text"
+ },
+ {
+  "name": "recipient.street",
+  "text": "Schülerallee 65",
+  "type": "text"
+ },
+ {
+  "name": "recipient.postal_code",
+  "text": "03249",
+  "type": "postal_code"
+ },
+ {
+  "name": "recipient.city",
+  "text": "Großkrausnik",
+  "type": "text"
+ },
+ {
+  "name": "delivery.number",
+  "text": "LS 2026/113",
+  "type": "text"
+ },
+ {
+  "name": "delivery.date",
+  "text": "08.07.2026",
+  "type": "date"
+ },
+ {
+  "name": "delivery.order_number",
+  "text": "4508479387",
+  "type": "text"
+ },
+ {
+  "name": "delivery.customer_number",
+  "text": "D25958",
+  "type": "text"
+ },
+ {
+  "name": "items.1.sku",
+  "text": "383-88797",
+  "type": "text"
+ },
+ {
+  "name": "items.1.description",
+  "text": "Feste Seife",
+  "type": "text"
+ },
+ {
+  "name": "items.1.variant",
+  "text": "Duft: Lavendel",
+  "type": "text"
+ },
+ {
+  "name": "items.1.ordered",
+  "text": "100",
+  "type": "decimal"
+ },
+ {
+  "name": "items.2.sku",
+  "text": "774-43700",
+  "type": "text"
+ },
+ {
+  "name": "items.2.description",
+  "text": "Handcreme, 75 ml",
+  "type": "text"
+ },
+ {
+  "name": "items.3.sku",
+  "text": "2088314",
+  "type": "text"
+ },
+ {
+  "name": "items.3.description",
+  "text": "Gesichtscreme, 50 ml",
+  "type": "text"
+ },
+ {
+  "name": "items.4.sku",
+  "text": "9274895",
+  "type": "text"
+ },
+ {
+  "name": "items.4.description",
+  "text": "Lippenpflege",
+  "type": "text"
+ },
+ {
+  "name": "items.5.sku",
+  "text": "4656803",
+  "type": "text"
+ },
+ {
+  "name": "items.5.description",
+  "text": "Shampoo, 250 ml",
+  "type": "text"
+ },
+ {
+  "name": "items.5.variant",
+  "text": "Duft: Zeder",
+  "type": "text"
+ },
+ {
+  "name": "items.6.sku",
+  "text": "900-51618",
+  "type": "text"
+ },
+ {
+  "name": "items.7.sku",
+  "text": "9538347",
+  "type": "text"
+ },
+ {
+  "name": "items.7.variant",
+  "text": "Duft: Vanille",
+  "type": "text"
+ },
+ {
+  "name": "delivery.backorder_date",
+  "text": "20.07.2026",
+  "type": "date"
+ },
+ {
+  "name": "delivery.carrier",
+  "text": "Eigene Auslieferung",
+  "type": "text"
+ },
+ {
+  "name": "delivery.tracking_number",
+  "text": "SYN5636009000",
+  "type": "text"
+ },
+ {
+  "name": "issuer.website",
+  "text": "www.skincare-heinz.example",
+  "type": "url"
+ },
+ {
+  "name": "issuer.bank_name",
+  "text": "Falken Bank eG",
+  "type": "text"
+ },
+ {
+  "name": "issuer.iban",
+  "text": "DE37 3810 9329 0514 0643 95",
+  "type": "iban"
+ },
+ {
+  "name": "issuer.bic",
+  "text": "FALKDEX0XXX",
+  "type": "bic"
+ },
+ {
+  "name": "issuer.managing_directors",
+  "text": "Florian Heinz, André Mülichen, Caren Steuer",
+  "type": "list"
+ },
+ {
+  "name": "issuer.register_court",
+  "text": "Amtsgericht Flensburg",
+  "type": "text"
+ },
+ {
+  "name": "issuer.register_number",
+  "text": "HRA 25345",
+  "type": "text"
+ },
+ {
+  "name": "issuer.vat_id",
+  "text": "DE101081342",
+  "type": "vat_id"
+ },
+ {
+  "name": "issuer.tax_number",
+  "text": "28 952 84530",
+  "type": "text"
+ }
+]

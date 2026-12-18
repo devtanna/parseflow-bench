@@ -1,0 +1,542 @@
+[
+ {
+  "name": "issuer.name",
+  "text": "Elektroinstallation Kreusel",
+  "type": "text"
+ },
+ {
+  "name": "issuer.phone",
+  "text": "+49 421 056729",
+  "type": "phone"
+ },
+ {
+  "name": "issuer.email",
+  "text": "service@elektroinstallation.example",
+  "type": "email"
+ },
+ {
+  "name": "issuer.website",
+  "text": "www.elektroinstallation.example",
+  "type": "url"
+ },
+ {
+  "name": "issuer.street",
+  "text": "Haufferplatz 129",
+  "type": "text"
+ },
+ {
+  "name": "issuer.postal_code",
+  "text": "28279",
+  "type": "postal_code"
+ },
+ {
+  "name": "issuer.city",
+  "text": "Bremen",
+  "type": "text"
+ },
+ {
+  "name": "recipient.name",
+  "text": "Raphaela Trub",
+  "type": "text"
+ },
+ {
+  "name": "recipient.street",
+  "text": "Mühlegasse 7",
+  "type": "text"
+ },
+ {
+  "name": "recipient.postal_code",
+  "text": "93128",
+  "type": "postal_code"
+ },
+ {
+  "name": "recipient.city",
+  "text": "Regenstauf",
+  "type": "text"
+ },
+ {
+  "name": "invoice.number",
+  "text": "RE 2026/477",
+  "type": "text"
+ },
+ {
+  "name": "invoice.date",
+  "text": "2026-08-27",
+  "type": "date"
+ },
+ {
+  "name": "invoice.customer_number",
+  "text": "KD1128",
+  "type": "text"
+ },
+ {
+  "name": "items.group.1.title",
+  "text": "Labour and services",
+  "type": "text"
+ },
+ {
+  "name": "items.1.description",
+  "text": "Portable appliance testing (DGUV V3)",
+  "type": "text"
+ },
+ {
+  "name": "items.1.unit",
+  "text": "units",
+  "type": "unit"
+ },
+ {
+  "name": "items.1.unit_price",
+  "text": "8.77",
+  "type": "money"
+ },
+ {
+  "name": "items.1.total",
+  "text": "377.11",
+  "type": "money"
+ },
+ {
+  "name": "items.2.description",
+  "text": "Disposal of old material",
+  "type": "text"
+ },
+ {
+  "name": "items.2.unit",
+  "text": "flat",
+  "type": "unit"
+ },
+ {
+  "name": "items.2.unit_price",
+  "text": "49.99",
+  "type": "money"
+ },
+ {
+  "name": "items.3.description",
+  "text": "Labour – electrician",
+  "type": "text"
+ },
+ {
+  "name": "items.3.quantity",
+  "text": "17.5",
+  "type": "decimal"
+ },
+ {
+  "name": "items.3.unit_price",
+  "text": "56.00",
+  "type": "money"
+ },
+ {
+  "name": "items.3.total",
+  "text": "980.00",
+  "type": "money"
+ },
+ {
+  "name": "items.4.description",
+  "text": "Labour – master electrician",
+  "type": "text"
+ },
+ {
+  "name": "items.4.quantity",
+  "text": "3.5",
+  "type": "decimal"
+ },
+ {
+  "name": "items.4.unit_price",
+  "text": "80.00",
+  "type": "money"
+ },
+ {
+  "name": "items.4.total",
+  "text": "280.00",
+  "type": "money"
+ },
+ {
+  "name": "items.5.unit_price",
+  "text": "8.34",
+  "type": "money"
+ },
+ {
+  "name": "items.5.total",
+  "text": "83.40",
+  "type": "money"
+ },
+ {
+  "name": "items.6.unit_price",
+  "text": "23.66",
+  "type": "money"
+ },
+ {
+  "name": "items.7.quantity",
+  "text": "1.5",
+  "type": "decimal"
+ },
+ {
+  "name": "items.7.unit_price",
+  "text": "62.00",
+  "type": "money"
+ },
+ {
+  "name": "items.7.total",
+  "text": "93.00",
+  "type": "money"
+ },
+ {
+  "name": "items.8.quantity",
+  "text": "8.5",
+  "type": "decimal"
+ },
+ {
+  "name": "items.8.unit_price",
+  "text": "75.00",
+  "type": "money"
+ },
+ {
+  "name": "items.8.total",
+  "text": "637.50",
+  "type": "money"
+ },
+ {
+  "name": "items.9.unit_price",
+  "text": "6.95",
+  "type": "money"
+ },
+ {
+  "name": "items.9.total",
+  "text": "180.70",
+  "type": "money"
+ },
+ {
+  "name": "items.10.unit_price",
+  "text": "16.00",
+  "type": "money"
+ },
+ {
+  "name": "items.11.unit_price",
+  "text": "72.00",
+  "type": "money"
+ },
+ {
+  "name": "items.11.total",
+  "text": "1,152.00",
+  "type": "money"
+ },
+ {
+  "name": "items.12.quantity",
+  "text": "10.5",
+  "type": "decimal"
+ },
+ {
+  "name": "items.12.unit_price",
+  "text": "78.00",
+  "type": "money"
+ },
+ {
+  "name": "items.12.total",
+  "text": "819.00",
+  "type": "money"
+ },
+ {
+  "name": "items.13.unit_price",
+  "text": "8.90",
+  "type": "money"
+ },
+ {
+  "name": "items.13.total",
+  "text": "133.50",
+  "type": "money"
+ },
+ {
+  "name": "items.14.unit_price",
+  "text": "34.14",
+  "type": "money"
+ },
+ {
+  "name": "items.15.total",
+  "text": "1,364.00",
+  "type": "money"
+ },
+ {
+  "name": "items.16.unit_price",
+  "text": "82.72",
+  "type": "money"
+ },
+ {
+  "name": "items.17.description",
+  "text": "Call-out charge",
+  "type": "text"
+ },
+ {
+  "name": "items.17.unit_price",
+  "text": "60.00",
+  "type": "money"
+ },
+ {
+  "name": "items.group.1.subtotal",
+  "text": "6,366.72",
+  "type": "money"
+ },
+ {
+  "name": "items.group.2.title",
+  "text": "Parts and materials",
+  "type": "text"
+ },
+ {
+  "name": "items.18.description",
+  "text": "RCBO 30 mA B16",
+  "type": "text"
+ },
+ {
+  "name": "items.18.unit_price",
+  "text": "47.95",
+  "type": "money"
+ },
+ {
+  "name": "items.19.description",
+  "text": "11 kW wallbox incl. installation",
+  "type": "text"
+ },
+ {
+  "name": "items.19.unit_price",
+  "text": "762.90",
+  "type": "money"
+ },
+ {
+  "name": "items.20.description",
+  "text": "Double socket, flush-mounted, pure white",
+  "type": "text"
+ },
+ {
+  "name": "items.20.unit_price",
+  "text": "14.99",
+  "type": "money"
+ },
+ {
+  "name": "items.20.total",
+  "text": "44.97",
+  "type": "money"
+ },
+ {
+  "name": "items.21.description",
+  "text": "LED recessed spotlight warm white 6 W",
+  "type": "text"
+ },
+ {
+  "name": "items.21.unit_price",
+  "text": "25.00",
+  "type": "money"
+ },
+ {
+  "name": "items.21.total",
+  "text": "250.00",
+  "type": "money"
+ },
+ {
+  "name": "items.22.description",
+  "text": "Installation cable NYM-J 3x1.5 mm²",
+  "type": "text"
+ },
+ {
+  "name": "items.22.unit",
+  "text": "lin. m",
+  "type": "unit"
+ },
+ {
+  "name": "items.22.unit_price",
+  "text": "1.99",
+  "type": "money"
+ },
+ {
+  "name": "items.22.total",
+  "text": "35.82",
+  "type": "money"
+ },
+ {
+  "name": "items.23.description",
+  "text": "Small parts, fixings, terminals",
+  "type": "text"
+ },
+ {
+  "name": "items.23.unit_price",
+  "text": "45.00",
+  "type": "money"
+ },
+ {
+  "name": "items.24.unit_price",
+  "text": "59.99",
+  "type": "money"
+ },
+ {
+  "name": "items.24.total",
+  "text": "179.97",
+  "type": "money"
+ },
+ {
+  "name": "items.25.unit_price",
+  "text": "768.15",
+  "type": "money"
+ },
+ {
+  "name": "items.26.unit_price",
+  "text": "21.55",
+  "type": "money"
+ },
+ {
+  "name": "items.26.total",
+  "text": "129.30",
+  "type": "money"
+ },
+ {
+  "name": "items.27.unit_price",
+  "text": "20.00",
+  "type": "money"
+ },
+ {
+  "name": "items.27.total",
+  "text": "140.00",
+  "type": "money"
+ },
+ {
+  "name": "items.28.unit_price",
+  "text": "1.00",
+  "type": "money"
+ },
+ {
+  "name": "items.28.total",
+  "text": "7.00",
+  "type": "money"
+ },
+ {
+  "name": "items.29.unit_price",
+  "text": "18.90",
+  "type": "money"
+ },
+ {
+  "name": "items.30.unit_price",
+  "text": "40.00",
+  "type": "money"
+ },
+ {
+  "name": "items.31.unit_price",
+  "text": "919.95",
+  "type": "money"
+ },
+ {
+  "name": "items.32.unit_price",
+  "text": "17.82",
+  "type": "money"
+ },
+ {
+  "name": "items.32.total",
+  "text": "35.64",
+  "type": "money"
+ },
+ {
+  "name": "items.33.unit_price",
+  "text": "25.99",
+  "type": "money"
+ },
+ {
+  "name": "items.33.total",
+  "text": "155.94",
+  "type": "money"
+ },
+ {
+  "name": "items.34.unit_price",
+  "text": "1.6089",
+  "type": "money"
+ },
+ {
+  "name": "items.34.total",
+  "text": "8.04",
+  "type": "money"
+ },
+ {
+  "name": "items.35.unit_price",
+  "text": "40.95",
+  "type": "money"
+ },
+ {
+  "name": "items.36.unit_price",
+  "text": "65.05",
+  "type": "money"
+ },
+ {
+  "name": "items.37.unit_price",
+  "text": "1,200.39",
+  "type": "money"
+ },
+ {
+  "name": "items.38.unit_price",
+  "text": "22.99",
+  "type": "money"
+ },
+ {
+  "name": "items.39.unit_price",
+  "text": "17.10",
+  "type": "money"
+ },
+ {
+  "name": "items.39.total",
+  "text": "34.20",
+  "type": "money"
+ },
+ {
+  "name": "items.40.unit_price",
+  "text": "1.10",
+  "type": "money"
+ },
+ {
+  "name": "items.40.total",
+  "text": "9.90",
+  "type": "money"
+ },
+ {
+  "name": "items.group.2.subtotal",
+  "text": "4,963.01",
+  "type": "money"
+ },
+ {
+  "name": "totals.gross",
+  "text": "11,329.73 EUR",
+  "type": "money"
+ },
+ {
+  "name": "payment.due_date",
+  "text": "2026-09-10",
+  "type": "date"
+ },
+ {
+  "name": "payment.mandate_reference",
+  "text": "SEPA-361135",
+  "type": "text"
+ },
+ {
+  "name": "issuer.creditor_id",
+  "text": "DE67ZZZ08052451796",
+  "type": "text"
+ },
+ {
+  "name": "issuer.bank_name",
+  "text": "Falken Kreditbank",
+  "type": "text"
+ },
+ {
+  "name": "issuer.iban",
+  "text": "DE72 5262 4221 7181 7425 81",
+  "type": "iban"
+ },
+ {
+  "name": "issuer.bic",
+  "text": "FALKDE60XXX",
+  "type": "bic"
+ },
+ {
+  "name": "issuer.owner",
+  "text": "Janet Kreusel",
+  "type": "text"
+ },
+ {
+  "name": "issuer.tax_number",
+  "text": "21 355 48870",
+  "type": "text"
+ }
+]

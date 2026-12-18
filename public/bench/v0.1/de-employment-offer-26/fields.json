@@ -1,0 +1,157 @@
+[
+ {
+  "name": "issuer.name",
+  "text": "Gurisa Raumgestaltung GmbH",
+  "type": "text"
+ },
+ {
+  "name": "issuer.phone",
+  "text": "0431 061326-0",
+  "type": "phone"
+ },
+ {
+  "name": "issuer.email",
+  "text": "mail@gurisa-raumgestaltung.example.org",
+  "type": "email"
+ },
+ {
+  "name": "issuer.website",
+  "text": "www.gurisa-raumgestaltung.example.org",
+  "type": "url"
+ },
+ {
+  "name": "issuer.street",
+  "text": "Gröttnerallee 118",
+  "type": "text"
+ },
+ {
+  "name": "issuer.postal_code",
+  "text": "24109",
+  "type": "postal_code"
+ },
+ {
+  "name": "issuer.city",
+  "text": "Kiel",
+  "type": "text"
+ },
+ {
+  "name": "recipient.name",
+  "text": "Petar Matijaš",
+  "type": "text"
+ },
+ {
+  "name": "recipient.street",
+  "text": "Maja-Kuhl-Platz 32",
+  "type": "text"
+ },
+ {
+  "name": "recipient.postal_code",
+  "text": "97506",
+  "type": "postal_code"
+ },
+ {
+  "name": "recipient.city",
+  "text": "Grafenrheinfeld",
+  "type": "text"
+ },
+ {
+  "name": "employment.reference",
+  "text": "8181",
+  "type": "text"
+ },
+ {
+  "name": "letter.your_message_date",
+  "text": "20.07.2026",
+  "type": "date"
+ },
+ {
+  "name": "letter.date",
+  "text": "01.09.2026",
+  "type": "date"
+ },
+ {
+  "name": "employment.job_title",
+  "text": "Werkstudent Controlling",
+  "type": "text"
+ },
+ {
+  "name": "employment.start_date",
+  "text": "01.11.2026",
+  "type": "date"
+ },
+ {
+  "name": "employment.end_date",
+  "text": "30.04.2027",
+  "type": "date"
+ },
+ {
+  "name": "employment.hourly_rate",
+  "text": "18,50 €",
+  "type": "money"
+ },
+ {
+  "name": "employment.notice",
+  "text": "vier Wochen zum Fünfzehnten oder zum Ende eines Kalendermonats (§ 622 Abs. 1 BGB)",
+  "type": "code"
+ },
+ {
+  "name": "employment.department",
+  "text": "Finanzen",
+  "type": "text"
+ },
+ {
+  "name": "employment.interview_date",
+  "text": "27.08.2026",
+  "type": "date"
+ },
+ {
+  "name": "employment.reply_deadline",
+  "text": "15.09.2026",
+  "type": "date"
+ },
+ {
+  "name": "signer.name",
+  "text": "Micael Morais",
+  "type": "text"
+ },
+ {
+  "name": "issuer.bank_name",
+  "text": "Bankhaus Stahr & Co.",
+  "type": "text"
+ },
+ {
+  "name": "issuer.iban",
+  "text": "DE17 7987 9302 7270 5041 09",
+  "type": "iban"
+ },
+ {
+  "name": "issuer.bic",
+  "text": "STAHDE20B48",
+  "type": "bic"
+ },
+ {
+  "name": "issuer.managing_directors",
+  "text": "Mathilde Tlustek",
+  "type": "list"
+ },
+ {
+  "name": "issuer.register_court",
+  "text": "Amtsgericht Flensburg",
+  "type": "text"
+ },
+ {
+  "name": "issuer.register_number",
+  "text": "HRB 164641",
+  "type": "text"
+ },
+ {
+  "name": "issuer.vat_id",
+  "text": "DE951716588",
+  "type": "vat_id"
+ },
+ {
+  "name": "issuer.tax_number",
+  "text": "92 475 90846",
+  "type": "text"
+ }
+]

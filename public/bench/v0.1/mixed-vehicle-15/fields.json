@@ -1,0 +1,112 @@
+[
+ {
+  "name": "issuer.name",
+  "text": "Transporte Trommler GmbH",
+  "type": "text"
+ },
+ {
+  "name": "issuer.street",
+  "text": "Hedwig-Scholz-Straße 42",
+  "type": "text"
+ },
+ {
+  "name": "issuer.phone",
+  "text": "0511 009969",
+  "type": "phone"
+ },
+ {
+  "name": "issuer.email",
+  "text": "office@transporte-trommler.example",
+  "type": "email"
+ },
+ {
+  "name": "issuer.website",
+  "text": "www.transporte-trommler.example",
+  "type": "url"
+ },
+ {
+  "name": "issuer.postal_code",
+  "text": "31079",
+  "type": "postal_code"
+ },
+ {
+  "name": "issuer.city",
+  "text": "Westfeld",
+  "type": "text"
+ },
+ {
+  "name": "recipient.name",
+  "text": "Catering Anders",
+  "type": "text"
+ },
+ {
+  "name": "recipient.street",
+  "text": "Benderstraße 99",
+  "type": "text"
+ },
+ {
+  "name": "recipient.postal_code",
+  "text": "95460",
+  "type": "postal_code"
+ },
+ {
+  "name": "recipient.city",
+  "text": "Bad Berneck im Fichtelgebirge",
+  "type": "text"
+ },
+ {
+  "name": "vehicle.document_number",
+  "text": "FR-2026-171738",
+  "type": "text"
+ },
+ {
+  "name": "letter.date",
+  "text": "29.10.2026",
+  "type": "date"
+ },
+ {
+  "name": "vehicle.due_date",
+  "text": "28.11.2026",
+  "type": "date"
+ },
+ {
+  "name": "signer.name",
+  "text": "Inken Birnbaum",
+  "type": "text"
+ },
+ {
+  "name": "issuer.bank_name",
+  "text": "Rosen Handelsbank",
+  "type": "text"
+ },
+ {
+  "name": "issuer.iban",
+  "text": "DE96 3278 9092 3055 8429 56",
+  "type": "iban"
+ },
+ {
+  "name": "issuer.bic",
+  "text": "ROSEDEI0XXX",
+  "type": "bic"
+ },
+ {
+  "name": "issuer.managing_directors",
+  "text": "Kazim Trommler, Sybille Jopich",
+  "type": "list"
+ },
+ {
+  "name": "issuer.register_court",
+  "text": "Amtsgericht Oldenburg (Oldenburg)",
+  "type": "text"
+ },
+ {
+  "name": "issuer.register_number",
+  "text": "HRB 100452",
+  "type": "text"
+ },
+ {
+  "name": "issuer.vat_id",
+  "text": "DE295127633",
+  "type": "vat_id"
+ }
+]

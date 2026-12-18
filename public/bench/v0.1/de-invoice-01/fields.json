@@ -1,0 +1,852 @@
+[
+ {
+  "name": "issuer.name",
+  "text": "Doven Bürowelt GmbH",
+  "type": "text"
+ },
+ {
+  "name": "issuer.phone",
+  "text": "+49 241 080142",
+  "type": "phone"
+ },
+ {
+  "name": "issuer.email",
+  "text": "office@doven-buerowelt.example",
+  "type": "email"
+ },
+ {
+  "name": "issuer.website",
+  "text": "www.doven-buerowelt.example",
+  "type": "url"
+ },
+ {
+  "name": "issuer.street",
+  "text": "Kranzgasse 74",
+  "type": "text"
+ },
+ {
+  "name": "issuer.postal_code",
+  "text": "52068",
+  "type": "postal_code"
+ },
+ {
+  "name": "issuer.city",
+  "text": "Aachen",
+  "type": "text"
+ },
+ {
+  "name": "recipient.name",
+  "text": "Cathleen Kraus",
+  "type": "text"
+ },
+ {
+  "name": "recipient.street",
+  "text": "Möchlichenstr. 136c",
+  "type": "text"
+ },
+ {
+  "name": "recipient.postal_code",
+  "text": "82069",
+  "type": "postal_code"
+ },
+ {
+  "name": "recipient.city",
+  "text": "Schäftlarn",
+  "type": "text"
+ },
+ {
+  "name": "invoice.number",
+  "text": "2024-0569",
+  "type": "text"
+ },
+ {
+  "name": "invoice.date",
+  "text": "11.10.2024",
+  "type": "date"
+ },
+ {
+  "name": "invoice.customer_number",
+  "text": "D6363",
+  "type": "text"
+ },
+ {
+  "name": "invoice.delivery_date",
+  "text": "20.09.2024",
+  "type": "date"
+ },
+ {
+  "name": "items.1.sku",
+  "text": "768-0460",
+  "type": "text"
+ },
+ {
+  "name": "items.1.description",
+  "text": "Kopierpapier A4, 80 g/m², 500 Blatt",
+  "type": "text"
+ },
+ {
+  "name": "items.1.quantity",
+  "text": "41,00",
+  "type": "decimal"
+ },
+ {
+  "name": "items.1.unit",
+  "text": "Stk",
+  "type": "unit"
+ },
+ {
+  "name": "items.1.unit_price",
+  "text": "5,00",
+  "type": "money"
+ },
+ {
+  "name": "items.1.vat_rate",
+  "text": "19 %",
+  "type": "percent"
+ },
+ {
+  "name": "items.1.total",
+  "text": "205,00",
+  "type": "money"
+ },
+ {
+  "name": "items.2.sku",
+  "text": "386-9774",
+  "type": "text"
+ },
+ {
+  "name": "items.2.description",
+  "text": "Whiteboard-Marker, 4 Farben",
+  "type": "text"
+ },
+ {
+  "name": "items.2.quantity",
+  "text": "16,00",
+  "type": "decimal"
+ },
+ {
+  "name": "items.2.unit",
+  "text": "Satz",
+  "type": "unit"
+ },
+ {
+  "name": "items.2.unit_price",
+  "text": "5,25",
+  "type": "money"
+ },
+ {
+  "name": "items.2.total",
+  "text": "84,00",
+  "type": "money"
+ },
+ {
+  "name": "items.3.sku",
+  "text": "894-8811",
+  "type": "text"
+ },
+ {
+  "name": "items.3.description",
+  "text": "Schreibtischstuhl ergonomisch, Netzrücken",
+  "type": "text"
+ },
+ {
+  "name": "items.3.unit_price",
+  "text": "227,00",
+  "type": "money"
+ },
+ {
+  "name": "items.3.total",
+  "text": "1.135,00",
+  "type": "money"
+ },
+ {
+  "name": "items.4.sku",
+  "text": "785-4223",
+  "type": "text"
+ },
+ {
+  "name": "items.4.description",
+  "text": "Fachbuch Projektmanagement (gebunden)",
+  "type": "text"
+ },
+ {
+  "name": "items.4.quantity",
+  "text": "1,00",
+  "type": "decimal"
+ },
+ {
+  "name": "items.4.unit_price",
+  "text": "30,91",
+  "type": "money"
+ },
+ {
+  "name": "items.4.vat_rate",
+  "text": "7 %",
+  "type": "percent"
+ },
+ {
+  "name": "items.5.sku",
+  "text": "112-0725",
+  "type": "text"
+ },
+ {
+  "name": "items.5.description",
+  "text": "Erste-Hilfe-Koffer Büro (DIN 13157)",
+  "type": "text"
+ },
+ {
+  "name": "items.5.components.1",
+  "text": "Verbandpäckchen",
+  "type": "object"
+ },
+ {
+  "name": "items.5.components.2",
+  "text": "Pflasterstrips",
+  "type": "object"
+ },
+ {
+  "name": "items.5.components.3",
+  "text": "Rettungsdecke",
+  "type": "object"
+ },
+ {
+  "name": "items.5.components.4",
+  "text": "Einmalhandschuhe",
+  "type": "object"
+ },
+ {
+  "name": "items.5.unit_price",
+  "text": "35,22",
+  "type": "money"
+ },
+ {
+  "name": "items.6.sku",
+  "text": "722-8469",
+  "type": "text"
+ },
+ {
+  "name": "items.6.description",
+  "text": "Briefumschläge DIN lang mit Fenster, haftklebend (1.000 St.)",
+  "type": "text"
+ },
+ {
+  "name": "items.6.unit_price",
+  "text": "32,43",
+  "type": "money"
+ },
+ {
+  "name": "items.7.sku",
+  "text": "148-6932",
+  "type": "text"
+ },
+ {
+  "name": "items.7.description",
+  "text": "Haftnotizen 76 x 76 mm, gelb (12 Blöcke)",
+  "type": "text"
+ },
+ {
+  "name": "items.7.quantity",
+  "text": "6,00",
+  "type": "decimal"
+ },
+ {
+  "name": "items.7.unit_price",
+  "text": "11,99",
+  "type": "money"
+ },
+ {
+  "name": "items.7.total",
+  "text": "71,94",
+  "type": "money"
+ },
+ {
+  "name": "items.8.sku",
+  "text": "323-6762",
+  "type": "text"
+ },
+ {
+  "name": "items.8.description",
+  "text": "Starter-Set Arbeitsplatz",
+  "type": "text"
+ },
+ {
+  "name": "items.8.components.1",
+  "text": "Schreibtischunterlage",
+  "type": "object"
+ },
+ {
+  "name": "items.8.components.2",
+  "text": "Locher",
+  "type": "object"
+ },
+ {
+  "name": "items.8.components.3",
+  "text": "Heftgerät",
+  "type": "object"
+ },
+ {
+  "name": "items.8.components.4",
+  "text": "Kugelschreiber",
+  "type": "object"
+ },
+ {
+  "name": "items.8.unit_price",
+  "text": "74,99",
+  "type": "money"
+ },
+ {
+  "name": "items.9.sku",
+  "text": "417-5348",
+  "type": "text"
+ },
+ {
+  "name": "items.9.description",
+  "text": "Laminierfolien A4, 125 mic (100 St.)",
+  "type": "text"
+ },
+ {
+  "name": "items.9.unit_price",
+  "text": "15,99",
+  "type": "money"
+ },
+ {
+  "name": "items.10.sku",
+  "text": "621-5237",
+  "type": "text"
+ },
+ {
+  "name": "items.10.description",
+  "text": "Kaffeebohnen Crema, 1 kg",
+  "type": "text"
+ },
+ {
+  "name": "items.10.quantity",
+  "text": "9,00",
+  "type": "decimal"
+ },
+ {
+  "name": "items.10.unit_price",
+  "text": "16,44",
+  "type": "money"
+ },
+ {
+  "name": "items.10.total",
+  "text": "147,96",
+  "type": "money"
+ },
+ {
+  "name": "items.11.sku",
+  "text": "760-7737",
+  "type": "text"
+ },
+ {
+  "name": "items.11.description",
+  "text": "Ordner A4, 8 cm Rücken, blau",
+  "type": "text"
+ },
+ {
+  "name": "items.11.quantity",
+  "text": "32,00",
+  "type": "decimal"
+ },
+ {
+  "name": "items.11.unit_price",
+  "text": "2,44",
+  "type": "money"
+ },
+ {
+  "name": "items.11.total",
+  "text": "78,08",
+  "type": "money"
+ },
+ {
+  "name": "items.12.sku",
+  "text": "635-7325",
+  "type": "text"
+ },
+ {
+  "name": "items.12.description",
+  "text": "Toner schwarz, kompatibel, Reichweite ca. 3.000 Seiten",
+  "type": "text"
+ },
+ {
+  "name": "items.12.unit_price",
+  "text": "49,00",
+  "type": "money"
+ },
+ {
+  "name": "items.13.sku",
+  "text": "525-8676",
+  "type": "text"
+ },
+ {
+  "name": "items.13.description",
+  "text": "Moderationskoffer, komplett bestückt",
+  "type": "text"
+ },
+ {
+  "name": "items.13.components.1",
+  "text": "Moderationskarten, sortiert",
+  "type": "object"
+ },
+ {
+  "name": "items.13.components.2",
+  "text": "Pinnwandnadeln",
+  "type": "object"
+ },
+ {
+  "name": "items.13.components.3",
+  "text": "Moderationsmarker",
+  "type": "object"
+ },
+ {
+  "name": "items.13.components.4",
+  "text": "Klebepunkte",
+  "type": "object"
+ },
+ {
+  "name": "items.13.unit_price",
+  "text": "152,95",
+  "type": "money"
+ },
+ {
+  "name": "items.14.sku",
+  "text": "207-5859",
+  "type": "text"
+ },
+ {
+  "name": "items.14.description",
+  "text": "Kugelschreiber, Druckmechanik, schwarz (10er Pack)",
+  "type": "text"
+ },
+ {
+  "name": "items.14.quantity",
+  "text": "8,00",
+  "type": "decimal"
+ },
+ {
+  "name": "items.14.unit_price",
+  "text": "7,99",
+  "type": "money"
+ },
+ {
+  "name": "items.14.total",
+  "text": "63,92",
+  "type": "money"
+ },
+ {
+  "name": "items.15.sku",
+  "text": "876-5075",
+  "type": "text"
+ },
+ {
+  "name": "items.15.unit_price",
+  "text": "5,90",
+  "type": "money"
+ },
+ {
+  "name": "items.15.total",
+  "text": "29,50",
+  "type": "money"
+ },
+ {
+  "name": "items.16.sku",
+  "text": "345-0413",
+  "type": "text"
+ },
+ {
+  "name": "items.16.quantity",
+  "text": "2,00",
+  "type": "decimal"
+ },
+ {
+  "name": "items.16.unit_price",
+  "text": "5,99",
+  "type": "money"
+ },
+ {
+  "name": "items.16.total",
+  "text": "11,98",
+  "type": "money"
+ },
+ {
+  "name": "items.17.sku",
+  "text": "644-6780",
+  "type": "text"
+ },
+ {
+  "name": "items.17.unit_price",
+  "text": "462,90",
+  "type": "money"
+ },
+ {
+  "name": "items.18.sku",
+  "text": "397-7994",
+  "type": "text"
+ },
+ {
+  "name": "items.18.quantity",
+  "text": "4,00",
+  "type": "decimal"
+ },
+ {
+  "name": "items.18.unit_price",
+  "text": "41,79",
+  "type": "money"
+ },
+ {
+  "name": "items.18.total",
+  "text": "167,16",
+  "type": "money"
+ },
+ {
+  "name": "items.19.sku",
+  "text": "526-4730",
+  "type": "text"
+ },
+ {
+  "name": "items.19.unit_price",
+  "text": "48,99",
+  "type": "money"
+ },
+ {
+  "name": "items.20.sku",
+  "text": "930-4679",
+  "type": "text"
+ },
+ {
+  "name": "items.20.unit_price",
+  "text": "19,90",
+  "type": "money"
+ },
+ {
+  "name": "items.21.sku",
+  "text": "627-7423",
+  "type": "text"
+ },
+ {
+  "name": "items.21.unit_price",
+  "text": "8,16",
+  "type": "money"
+ },
+ {
+  "name": "items.21.total",
+  "text": "48,96",
+  "type": "money"
+ },
+ {
+  "name": "items.22.sku",
+  "text": "457-7068",
+  "type": "text"
+ },
+ {
+  "name": "items.22.unit_price",
+  "text": "78,99",
+  "type": "money"
+ },
+ {
+  "name": "items.23.sku",
+  "text": "753-9537",
+  "type": "text"
+ },
+ {
+  "name": "items.23.unit_price",
+  "text": "19,97",
+  "type": "money"
+ },
+ {
+  "name": "items.24.sku",
+  "text": "985-5811",
+  "type": "text"
+ },
+ {
+  "name": "items.24.unit_price",
+  "text": "20,90",
+  "type": "money"
+ },
+ {
+  "name": "items.24.total",
+  "text": "41,80",
+  "type": "money"
+ },
+ {
+  "name": "items.25.sku",
+  "text": "209-1235",
+  "type": "text"
+ },
+ {
+  "name": "items.25.quantity",
+  "text": "7,00",
+  "type": "decimal"
+ },
+ {
+  "name": "items.25.total",
+  "text": "17,08",
+  "type": "money"
+ },
+ {
+  "name": "items.26.sku",
+  "text": "710-8283",
+  "type": "text"
+ },
+ {
+  "name": "items.26.unit_price",
+  "text": "31,95",
+  "type": "money"
+ },
+ {
+  "name": "items.27.sku",
+  "text": "857-3101",
+  "type": "text"
+ },
+ {
+  "name": "items.27.unit_price",
+  "text": "167,99",
+  "type": "money"
+ },
+ {
+  "name": "items.27.total",
+  "text": "335,98",
+  "type": "money"
+ },
+ {
+  "name": "items.28.sku",
+  "text": "824-9548",
+  "type": "text"
+ },
+ {
+  "name": "items.28.unit_price",
+  "text": "5,95",
+  "type": "money"
+ },
+ {
+  "name": "items.28.total",
+  "text": "11,90",
+  "type": "money"
+ },
+ {
+  "name": "items.29.sku",
+  "text": "426-0805",
+  "type": "text"
+ },
+ {
+  "name": "items.29.quantity",
+  "text": "13,00",
+  "type": "decimal"
+ },
+ {
+  "name": "items.29.total",
+  "text": "78,00",
+  "type": "money"
+ },
+ {
+  "name": "items.30.sku",
+  "text": "991-4988",
+  "type": "text"
+ },
+ {
+  "name": "items.30.unit_price",
+  "text": "8,99",
+  "type": "money"
+ },
+ {
+  "name": "items.30.total",
+  "text": "53,94",
+  "type": "money"
+ },
+ {
+  "name": "items.31.sku",
+  "text": "269-0085",
+  "type": "text"
+ },
+ {
+  "name": "items.31.unit_price",
+  "text": "316,90",
+  "type": "money"
+ },
+ {
+  "name": "items.32.sku",
+  "text": "300-7385",
+  "type": "text"
+ },
+ {
+  "name": "items.32.quantity",
+  "text": "3,00",
+  "type": "decimal"
+ },
+ {
+  "name": "items.32.unit_price",
+  "text": "33,99",
+  "type": "money"
+ },
+ {
+  "name": "items.32.total",
+  "text": "101,97",
+  "type": "money"
+ },
+ {
+  "name": "items.33.sku",
+  "text": "295-7178",
+  "type": "text"
+ },
+ {
+  "name": "items.33.unit_price",
+  "text": "31,99",
+  "type": "money"
+ },
+ {
+  "name": "items.33.total",
+  "text": "95,97",
+  "type": "money"
+ },
+ {
+  "name": "items.34.sku",
+  "text": "140-0094",
+  "type": "text"
+ },
+ {
+  "name": "items.34.unit_price",
+  "text": "33,95",
+  "type": "money"
+ },
+ {
+  "name": "items.34.total",
+  "text": "169,75",
+  "type": "money"
+ },
+ {
+  "name": "items.35.sku",
+  "text": "635-7581",
+  "type": "text"
+ },
+ {
+  "name": "items.35.total",
+  "text": "62,93",
+  "type": "money"
+ },
+ {
+  "name": "items.36.sku",
+  "text": "941-6782",
+  "type": "text"
+ },
+ {
+  "name": "items.36.unit_price",
+  "text": "49,95",
+  "type": "money"
+ },
+ {
+  "name": "items.36.total",
+  "text": "449,55",
+  "type": "money"
+ },
+ {
+  "name": "items.37.sku",
+  "text": "644-9010",
+  "type": "text"
+ },
+ {
+  "name": "items.37.unit_price",
+  "text": "18,99",
+  "type": "money"
+ },
+ {
+  "name": "items.38.sku",
+  "text": "538-0058",
+  "type": "text"
+ },
+ {
+  "name": "items.38.unit_price",
+  "text": "14,78",
+  "type": "money"
+ },
+ {
+  "name": "items.38.total",
+  "text": "29,56",
+  "type": "money"
+ },
+ {
+  "name": "items.39.sku",
+  "text": "540-5084",
+  "type": "text"
+ },
+ {
+  "name": "items.39.unit_price",
+  "text": "2,95",
+  "type": "money"
+ },
+ {
+  "name": "items.39.total",
+  "text": "47,20",
+  "type": "money"
+ },
+ {
+  "name": "items.40.sku",
+  "text": "863-6725",
+  "type": "text"
+ },
+ {
+  "name": "items.40.unit_price",
+  "text": "75,99",
+  "type": "money"
+ },
+ {
+  "name": "items.40.total",
+  "text": "151,98",
+  "type": "money"
+ },
+ {
+  "name": "totals.net",
+  "text": "5.081,19 €",
+  "type": "money"
+ },
+ {
+  "name": "totals.tax.19",
+  "text": "866,75 €",
+  "type": "money"
+ },
+ {
+  "name": "totals.tax.7",
+  "text": "36,36 €",
+  "type": "money"
+ },
+ {
+  "name": "totals.gross",
+  "text": "5.984,30 €",
+  "type": "money"
+ },
+ {
+  "name": "issuer.bank_name",
+  "text": "Rosen Kreditbank",
+  "type": "text"
+ },
+ {
+  "name": "issuer.iban",
+  "text": "DE11 4675 4832 0566 1481 14",
+  "type": "iban"
+ },
+ {
+  "name": "issuer.bic",
+  "text": "ROSEDEL0B96",
+  "type": "bic"
+ },
+ {
+  "name": "issuer.managing_directors",
+  "text": "Martha Heuser, Linus Kade, Axel Ullmann",
+  "type": "list"
+ },
+ {
+  "name": "issuer.register_court",
+  "text": "Amtsgericht Münster",
+  "type": "text"
+ },
+ {
+  "name": "issuer.register_number",
+  "text": "HRB 34643",
+  "type": "text"
+ },
+ {
+  "name": "issuer.vat_id",
+  "text": "DE437734609",
+  "type": "vat_id"
+ }
+]

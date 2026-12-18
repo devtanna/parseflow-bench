@@ -1,0 +1,357 @@
+[
+ {
+  "name": "issuer.name",
+  "text": "Quelis GmbH",
+  "type": "text"
+ },
+ {
+  "name": "receipt.branch",
+  "text": "1032",
+  "type": "text"
+ },
+ {
+  "name": "issuer.street",
+  "text": "Fritschweg 72",
+  "type": "text"
+ },
+ {
+  "name": "issuer.postal_code",
+  "text": "22589",
+  "type": "postal_code"
+ },
+ {
+  "name": "issuer.city",
+  "text": "Hamburg",
+  "type": "text"
+ },
+ {
+  "name": "issuer.phone",
+  "text": "040 66969000",
+  "type": "phone"
+ },
+ {
+  "name": "issuer.website",
+  "text": "www.quelis.example.org",
+  "type": "url"
+ },
+ {
+  "name": "receipt.date",
+  "text": "21.10.2024",
+  "type": "date"
+ },
+ {
+  "name": "receipt.time",
+  "text": "08:48",
+  "type": "time"
+ },
+ {
+  "name": "receipt.number",
+  "text": "19413",
+  "type": "text"
+ },
+ {
+  "name": "receipt.cashier",
+  "text": "Cemiyle",
+  "type": "text"
+ },
+ {
+  "name": "items.1.description",
+  "text": "GOUDA SCHEIBEN",
+  "type": "text"
+ },
+ {
+  "name": "items.1.total",
+  "text": "1,95",
+  "type": "money"
+ },
+ {
+  "name": "items.2.description",
+  "text": "EIER FREILAND 10ST",
+  "type": "text"
+ },
+ {
+  "name": "items.2.total",
+  "text": "2,99",
+  "type": "money"
+ },
+ {
+  "name": "items.3.description",
+  "text": "BANANEN",
+  "type": "text"
+ },
+ {
+  "name": "items.3.quantity",
+  "text": "1,180",
+  "type": "decimal"
+ },
+ {
+  "name": "items.3.unit_price",
+  "text": "1,99",
+  "type": "money"
+ },
+ {
+  "name": "items.3.total",
+  "text": "2,35",
+  "type": "money"
+ },
+ {
+  "name": "items.4.description",
+  "text": "SPAGHETTI 500G",
+  "type": "text"
+ },
+ {
+  "name": "items.4.total",
+  "text": "1,23",
+  "type": "money"
+ },
+ {
+  "name": "items.5.description",
+  "text": "BIO VOLLMILCH 3.8%",
+  "type": "text"
+ },
+ {
+  "name": "items.5.total",
+  "text": "1,62",
+  "type": "money"
+ },
+ {
+  "name": "items.6.description",
+  "text": "APFELSCHORLE 1L",
+  "type": "text"
+ },
+ {
+  "name": "items.6.total",
+  "text": "3,98",
+  "type": "money"
+ },
+ {
+  "name": "items.7.description",
+  "text": "Einwegpfand",
+  "type": "text"
+ },
+ {
+  "name": "items.7.unit_price",
+  "text": "0,25",
+  "type": "money"
+ },
+ {
+  "name": "items.7.total",
+  "text": "0,50",
+  "type": "money"
+ },
+ {
+  "name": "items.8.description",
+  "text": "BUTTER 250G",
+  "type": "text"
+ },
+ {
+  "name": "items.8.total",
+  "text": "2,14",
+  "type": "money"
+ },
+ {
+  "name": "items.9.description",
+  "text": "AEPFEL ROT",
+  "type": "text"
+ },
+ {
+  "name": "items.9.quantity",
+  "text": "2,089",
+  "type": "decimal"
+ },
+ {
+  "name": "items.9.unit_price",
+  "text": "3,15",
+  "type": "money"
+ },
+ {
+  "name": "items.9.total",
+  "text": "6,58",
+  "type": "money"
+ },
+ {
+  "name": "items.10.description",
+  "text": "HAEHNCHENBRUSTFILET",
+  "type": "text"
+ },
+ {
+  "name": "items.10.total",
+  "text": "5,47",
+  "type": "money"
+ },
+ {
+  "name": "items.11.description",
+  "text": "MINERALWASSER 1.5L",
+  "type": "text"
+ },
+ {
+  "name": "items.11.total",
+  "text": "0,99",
+  "type": "money"
+ },
+ {
+  "name": "items.13.description",
+  "text": "TOMATEN RISPE",
+  "type": "text"
+ },
+ {
+  "name": "items.13.quantity",
+  "text": "1,983",
+  "type": "decimal"
+ },
+ {
+  "name": "items.13.unit_price",
+  "text": "3,99",
+  "type": "money"
+ },
+ {
+  "name": "items.13.total",
+  "text": "7,91",
+  "type": "money"
+ },
+ {
+  "name": "items.14.description",
+  "text": "COLA 1.5L",
+  "type": "text"
+ },
+ {
+  "name": "items.16.description",
+  "text": "TOAST WEIZEN",
+  "type": "text"
+ },
+ {
+  "name": "items.17.description",
+  "text": "SCHOKOLADE VOLLM.",
+  "type": "text"
+ },
+ {
+  "name": "items.18.description",
+  "text": "REIS LANGKORN",
+  "type": "text"
+ },
+ {
+  "name": "items.19.description",
+  "text": "H-MILCH 1.5%",
+  "type": "text"
+ },
+ {
+  "name": "items.19.unit_price",
+  "text": "1,02",
+  "type": "money"
+ },
+ {
+  "name": "items.19.total",
+  "text": "3,06",
+  "type": "money"
+ },
+ {
+  "name": "items.20.description",
+  "text": "ORANGENSAFT 1L",
+  "type": "text"
+ },
+ {
+  "name": "items.20.total",
+  "text": "6,42",
+  "type": "money"
+ },
+ {
+  "name": "items.21.description",
+  "text": "JOGHURT NATUR",
+  "type": "text"
+ },
+ {
+  "name": "items.22.description",
+  "text": "LEERGUT",
+  "type": "text"
+ },
+ {
+  "name": "items.22.total",
+  "text": "-1,00",
+  "type": "money"
+ },
+ {
+  "name": "totals.gross",
+  "text": "57,88",
+  "type": "money"
+ },
+ {
+  "name": "payment.given",
+  "text": "100,00",
+  "type": "money"
+ },
+ {
+  "name": "payment.change",
+  "text": "42,12",
+  "type": "money"
+ },
+ {
+  "name": "totals.tax.19.rate",
+  "text": "19%",
+  "type": "percent"
+ },
+ {
+  "name": "totals.tax.19.net",
+  "text": "13,13",
+  "type": "money"
+ },
+ {
+  "name": "totals.tax.19.tax",
+  "text": "2,49",
+  "type": "money"
+ },
+ {
+  "name": "totals.tax.19.gross",
+  "text": "15,62",
+  "type": "money"
+ },
+ {
+  "name": "totals.tax.7.net",
+  "text": "39,50",
+  "type": "money"
+ },
+ {
+  "name": "totals.tax.7.tax",
+  "text": "2,76",
+  "type": "money"
+ },
+ {
+  "name": "totals.tax.7.gross",
+  "text": "42,26",
+  "type": "money"
+ },
+ {
+  "name": "tse.transaction",
+  "text": "917883",
+  "type": "int"
+ },
+ {
+  "name": "tse.counter",
+  "text": "1204459",
+  "type": "int"
+ },
+ {
+  "name": "tse.start",
+  "text": "21.10.2024 08:48:14",
+  "type": "datetime"
+ },
+ {
+  "name": "tse.stop",
+  "text": "21.10.2024 08:51:16",
+  "type": "datetime"
+ },
+ {
+  "name": "tse.serial",
+  "text": "7a05fe3e6aa69f9e8f563d20d5f87334f7b45146b3eea0f2f13f789cd106f9fb",
+  "type": "text"
+ },
+ {
+  "name": "tse.signature",
+  "text": "oTXB7fiXHWpfkYkeGzzezkdeSx/DuoFcdBm7HDrI3SLHs2oc2EUfmvZFZpuPrvpmbLPA2c+RTNgQVKJKj1r8k+Q3AsumrfYMHcBboNnWbf7X53wY5RLwe9e9JFeyRGdR",
+  "type": "text"
+ },
+ {
+  "name": "tse.register_serial",
+  "text": "7445D8EC66632882",
+  "type": "text"
+ }
+]

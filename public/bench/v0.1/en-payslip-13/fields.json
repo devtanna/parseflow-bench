@@ -1,0 +1,252 @@
+[
+ {
+  "name": "issuer.name",
+  "text": "Cichorius Datentechnik GmbH",
+  "type": "text"
+ },
+ {
+  "name": "issuer.phone",
+  "text": "+49 6131 08037-0",
+  "type": "phone"
+ },
+ {
+  "name": "issuer.fax",
+  "text": "+49 6131 08037-9",
+  "type": "phone"
+ },
+ {
+  "name": "issuer.email",
+  "text": "mail@cichorius-datentechnik.example.com",
+  "type": "email"
+ },
+ {
+  "name": "issuer.website",
+  "text": "www.cichorius-datentechnik.example.com",
+  "type": "url"
+ },
+ {
+  "name": "issuer.street",
+  "text": "Marietta-Eigenwillig-Weg 36",
+  "type": "text"
+ },
+ {
+  "name": "issuer.postal_code",
+  "text": "55128",
+  "type": "postal_code"
+ },
+ {
+  "name": "issuer.city",
+  "text": "Mainz",
+  "type": "text"
+ },
+ {
+  "name": "recipient.name",
+  "text": "Bernard Jacob",
+  "type": "text"
+ },
+ {
+  "name": "recipient.street",
+  "text": "Wilmsenallee 84",
+  "type": "text"
+ },
+ {
+  "name": "recipient.postal_code",
+  "text": "10965",
+  "type": "postal_code"
+ },
+ {
+  "name": "recipient.city",
+  "text": "Berlin",
+  "type": "text"
+ },
+ {
+  "name": "payslip.period",
+  "text": "August 2025",
+  "type": "text"
+ },
+ {
+  "name": "employee.personnel_number",
+  "text": "558-46",
+  "type": "text"
+ },
+ {
+  "name": "employee.birth_date",
+  "text": "14 February 1984",
+  "type": "date"
+ },
+ {
+  "name": "employee.start",
+  "text": "01 March 2024",
+  "type": "date"
+ },
+ {
+  "name": "letter.date",
+  "text": "29 August 2025",
+  "type": "date"
+ },
+ {
+  "name": "payslip.child_allowances",
+  "text": "2,0",
+  "type": "decimal"
+ },
+ {
+  "name": "employee.tax_id",
+  "text": "94 459 863 390",
+  "type": "code"
+ },
+ {
+  "name": "employee.sv_number",
+  "text": "78 140284 J 367",
+  "type": "code"
+ },
+ {
+  "name": "payslip.health_fund",
+  "text": "BKK Sonnenhof",
+  "type": "text"
+ },
+ {
+  "name": "payslip.contribution_group",
+  "text": "1111",
+  "type": "code"
+ },
+ {
+  "name": "payslip.person_group",
+  "text": "101",
+  "type": "code"
+ },
+ {
+  "name": "payslip.zusatz",
+  "text": "2,40 %",
+  "type": "percent"
+ },
+ {
+  "name": "payslip.hours",
+  "text": "167,20",
+  "type": "quantity"
+ },
+ {
+  "name": "earnings.1.amount",
+  "text": "4.581,28",
+  "type": "money"
+ },
+ {
+  "name": "earnings.2.amount",
+  "text": "82,20",
+  "type": "money"
+ },
+ {
+  "name": "earnings.3.amount",
+  "text": "20,55",
+  "type": "money"
+ },
+ {
+  "name": "earnings.4.amount",
+  "text": "50,00",
+  "type": "money"
+ },
+ {
+  "name": "payslip.gross_total",
+  "text": "4.734,03",
+  "type": "money"
+ },
+ {
+  "name": "payslip.tax_gross_current",
+  "text": "4.684,03",
+  "type": "money"
+ },
+ {
+  "name": "deductions.lohnsteuer",
+  "text": "609,33",
+  "type": "money"
+ },
+ {
+  "name": "deductions.soli",
+  "text": "0,00",
+  "type": "money"
+ },
+ {
+  "name": "deductions.kv",
+  "text": "398,14",
+  "type": "money"
+ },
+ {
+  "name": "deductions.rv",
+  "text": "435,61",
+  "type": "money"
+ },
+ {
+  "name": "deductions.av",
+  "text": "60,89",
+  "type": "money"
+ },
+ {
+  "name": "deductions.pv",
+  "text": "72,60",
+  "type": "money"
+ },
+ {
+  "name": "payslip.legal_deductions",
+  "text": "1.576,57",
+  "type": "money"
+ },
+ {
+  "name": "payslip.net",
+  "text": "3.157,46",
+  "type": "money"
+ },
+ {
+  "name": "other.1.amount",
+  "text": "-50,00",
+  "type": "money"
+ },
+ {
+  "name": "payslip.payout",
+  "text": "3.107,46",
+  "type": "money"
+ },
+ {
+  "name": "employee.iban",
+  "text": "DE58 4852 4167 5317 8639 58",
+  "type": "code"
+ },
+ {
+  "name": "ytd.gross",
+  "text": "37.872,24",
+  "type": "money"
+ },
+ {
+  "name": "ytd.lohnsteuer",
+  "text": "4.874,64",
+  "type": "money"
+ },
+ {
+  "name": "ytd.social",
+  "text": "7.737,92",
+  "type": "money"
+ },
+ {
+  "name": "issuer.managing_directors",
+  "text": "Bianka Cichorius",
+  "type": "list"
+ },
+ {
+  "name": "issuer.register_court",
+  "text": "Amtsgericht Mainz",
+  "type": "text"
+ },
+ {
+  "name": "issuer.register_number",
+  "text": "HRB 12233",
+  "type": "text"
+ },
+ {
+  "name": "issuer.vat_id",
+  "text": "DE165415242",
+  "type": "vat_id"
+ },
+ {
+  "name": "issuer.tax_number",
+  "text": "65/984/0812/6",
+  "type": "text"
+ }
+]

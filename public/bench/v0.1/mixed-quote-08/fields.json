@@ -1,0 +1,242 @@
+[
+ {
+  "name": "issuer.name",
+  "text": "Pravos Kommunikation GmbH",
+  "type": "text"
+ },
+ {
+  "name": "issuer.street",
+  "text": "Jäntschring 70",
+  "type": "text"
+ },
+ {
+  "name": "issuer.phone",
+  "text": "069 90009214",
+  "type": "phone"
+ },
+ {
+  "name": "issuer.email",
+  "text": "service@pravos.example",
+  "type": "email"
+ },
+ {
+  "name": "issuer.website",
+  "text": "www.pravos.example",
+  "type": "url"
+ },
+ {
+  "name": "issuer.postal_code",
+  "text": "60308",
+  "type": "postal_code"
+ },
+ {
+  "name": "issuer.city",
+  "text": "Frankfurt am Main",
+  "type": "text"
+ },
+ {
+  "name": "recipient.name",
+  "text": "Speer Physiotherapie",
+  "type": "text"
+ },
+ {
+  "name": "recipient.contact",
+  "text": "Natasza Byra",
+  "type": "text"
+ },
+ {
+  "name": "recipient.street",
+  "text": "Mehmet-Roskoth-Allee 97-98",
+  "type": "text"
+ },
+ {
+  "name": "recipient.postal_code",
+  "text": "97640",
+  "type": "postal_code"
+ },
+ {
+  "name": "recipient.city",
+  "text": "Stockheim",
+  "type": "text"
+ },
+ {
+  "name": "quote.number",
+  "text": "AN26-00923",
+  "type": "text"
+ },
+ {
+  "name": "quote.date",
+  "text": "19.08.2026",
+  "type": "date"
+ },
+ {
+  "name": "items.1.description",
+  "text": "Social-Media-Betreuung",
+  "type": "text"
+ },
+ {
+  "name": "items.1.quantity",
+  "text": "2,00",
+  "type": "decimal"
+ },
+ {
+  "name": "items.1.unit",
+  "text": "Mon.",
+  "type": "unit"
+ },
+ {
+  "name": "items.1.unit_price",
+  "text": "1.496,00",
+  "type": "money"
+ },
+ {
+  "name": "items.1.total",
+  "text": "2.992,00",
+  "type": "money"
+ },
+ {
+  "name": "items.2.description",
+  "text": "Mediaplanung und Buchung",
+  "type": "text"
+ },
+ {
+  "name": "items.2.quantity",
+  "text": "1,00",
+  "type": "decimal"
+ },
+ {
+  "name": "items.2.unit_price",
+  "text": "2.904,00",
+  "type": "money"
+ },
+ {
+  "name": "items.3.description",
+  "text": "Druck Flyer DIN A5, 4/4-farbig, 2.500 St.",
+  "type": "text"
+ },
+ {
+  "name": "items.3.unit_price",
+  "text": "160,00",
+  "type": "money"
+ },
+ {
+  "name": "items.4.description",
+  "text": "Logoentwicklung inkl. 3 Entwürfe",
+  "type": "text"
+ },
+ {
+  "name": "items.4.unit_price",
+  "text": "965,00",
+  "type": "money"
+ },
+ {
+  "name": "items.5.description",
+  "text": "Texterstellung Website (je Seite)",
+  "type": "text"
+ },
+ {
+  "name": "items.5.unit",
+  "text": "St.",
+  "type": "unit"
+ },
+ {
+  "name": "items.5.unit_price",
+  "text": "284,00",
+  "type": "money"
+ },
+ {
+  "name": "items.5.total",
+  "text": "568,00",
+  "type": "money"
+ },
+ {
+  "name": "totals.net",
+  "text": "7.589,00 €",
+  "type": "money"
+ },
+ {
+  "name": "totals.tax.19",
+  "text": "1.441,91 €",
+  "type": "money"
+ },
+ {
+  "name": "totals.gross",
+  "text": "9.030,91 €",
+  "type": "money"
+ },
+ {
+  "name": "items.6.description",
+  "text": "Nutzungsrechte Bildmaterial (1 Jahr)",
+  "type": "text"
+ },
+ {
+  "name": "items.6.unit_price",
+  "text": "190,00",
+  "type": "money"
+ },
+ {
+  "name": "items.7.description",
+  "text": "Konzeption Kampagne",
+  "type": "text"
+ },
+ {
+  "name": "items.7.unit_price",
+  "text": "1.236,00",
+  "type": "money"
+ },
+ {
+  "name": "quote.lead_time_weeks",
+  "text": "ca. 6 Wochen nach Auftragseingang",
+  "type": "object"
+ },
+ {
+  "name": "quote.valid_until",
+  "text": "02.09.2026",
+  "type": "date"
+ },
+ {
+  "name": "signer.name",
+  "text": "Albano Aller",
+  "type": "text"
+ },
+ {
+  "name": "issuer.bank_name",
+  "text": "Hafen Handelsbank",
+  "type": "text"
+ },
+ {
+  "name": "issuer.iban",
+  "text": "DE19 7208 0215 1788 1479 04",
+  "type": "iban"
+ },
+ {
+  "name": "issuer.bic",
+  "text": "HAFEDEF0XXX",
+  "type": "bic"
+ },
+ {
+  "name": "issuer.managing_directors",
+  "text": "Hansjörg Hoffmann",
+  "type": "list"
+ },
+ {
+  "name": "issuer.register_court",
+  "text": "Amtsgericht Frankfurt am Main",
+  "type": "text"
+ },
+ {
+  "name": "issuer.register_number",
+  "text": "HRB 107746",
+  "type": "text"
+ },
+ {
+  "name": "issuer.vat_id",
+  "text": "DE386167016",
+  "type": "vat_id"
+ },
+ {
+  "name": "issuer.tax_number",
+  "text": "077 482 05517",
+  "type": "text"
+ }
+]

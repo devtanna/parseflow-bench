@@ -1,0 +1,202 @@
+[
+ {
+  "name": "issuer.name",
+  "text": "Gulos Living GmbH",
+  "type": "text"
+ },
+ {
+  "name": "issuer.phone",
+  "text": "+49 711 028231",
+  "type": "phone"
+ },
+ {
+  "name": "issuer.email",
+  "text": "rechnung@gulos-living.example",
+  "type": "email"
+ },
+ {
+  "name": "issuer.street",
+  "text": "Ansgar-Noack-Weg 17",
+  "type": "text"
+ },
+ {
+  "name": "issuer.postal_code",
+  "text": "70435",
+  "type": "postal_code"
+ },
+ {
+  "name": "issuer.city",
+  "text": "Stuttgart",
+  "type": "text"
+ },
+ {
+  "name": "recipient.name",
+  "text": "Mattias Zänker",
+  "type": "text"
+ },
+ {
+  "name": "recipient.street",
+  "text": "Egbert-Schinke-Weg 36",
+  "type": "text"
+ },
+ {
+  "name": "recipient.postal_code",
+  "text": "24116",
+  "type": "postal_code"
+ },
+ {
+  "name": "recipient.city",
+  "text": "Kiel",
+  "type": "text"
+ },
+ {
+  "name": "invoice.number",
+  "text": "002943",
+  "type": "text"
+ },
+ {
+  "name": "invoice.date",
+  "text": "18. September 2023",
+  "type": "date"
+ },
+ {
+  "name": "invoice.order_number",
+  "text": "GU67346535",
+  "type": "text"
+ },
+ {
+  "name": "invoice.order_date",
+  "text": "14. September 2023",
+  "type": "date"
+ },
+ {
+  "name": "payment.method",
+  "text": "PayPal",
+  "type": "enum"
+ },
+ {
+  "name": "items.1.sku",
+  "text": "7760899",
+  "type": "text"
+ },
+ {
+  "name": "items.1.description",
+  "text": "Duftkerze im Glas",
+  "type": "text"
+ },
+ {
+  "name": "items.1.unit",
+  "text": "Stk.",
+  "type": "unit"
+ },
+ {
+  "name": "items.1.unit_price",
+  "text": "13,90",
+  "type": "money"
+ },
+ {
+  "name": "items.1.total",
+  "text": "27,80",
+  "type": "money"
+ },
+ {
+  "name": "items.2.sku",
+  "text": "A107248",
+  "type": "text"
+ },
+ {
+  "name": "items.2.description",
+  "text": "Gusseisenpfanne 28 cm",
+  "type": "text"
+ },
+ {
+  "name": "items.2.unit_price",
+  "text": "47,95",
+  "type": "money"
+ },
+ {
+  "name": "items.3.sku",
+  "text": "2910270",
+  "type": "text"
+ },
+ {
+  "name": "items.3.description",
+  "text": "Tischleuchte mit Stoffschirm",
+  "type": "text"
+ },
+ {
+  "name": "items.3.unit_price",
+  "text": "53,00",
+  "type": "money"
+ },
+ {
+  "name": "items.4.sku",
+  "text": "A079659",
+  "type": "text"
+ },
+ {
+  "name": "items.4.description",
+  "text": "Kissenbezug Leinen 50 × 50 cm",
+  "type": "text"
+ },
+ {
+  "name": "items.4.unit_price",
+  "text": "16,00",
+  "type": "money"
+ },
+ {
+  "name": "totals.line_sum",
+  "text": "144,75 EUR",
+  "type": "money"
+ },
+ {
+  "name": "totals.allowance.1",
+  "text": "-21,71 EUR",
+  "type": "money"
+ },
+ {
+  "name": "totals.allowance.2",
+  "text": "9,90 EUR",
+  "type": "money"
+ },
+ {
+  "name": "totals.gross",
+  "text": "132,94 EUR",
+  "type": "money"
+ },
+ {
+  "name": "totals.tax.19",
+  "text": "21,23 EUR",
+  "type": "money"
+ },
+ {
+  "name": "totals.net",
+  "text": "111,71 EUR",
+  "type": "money"
+ },
+ {
+  "name": "issuer.website",
+  "text": "www.gulos-living.example",
+  "type": "url"
+ },
+ {
+  "name": "issuer.managing_directors",
+  "text": "Selma Wesack",
+  "type": "list"
+ },
+ {
+  "name": "issuer.register_court",
+  "text": "Amtsgericht Ulm",
+  "type": "text"
+ },
+ {
+  "name": "issuer.register_number",
+  "text": "HRB 138260",
+  "type": "text"
+ },
+ {
+  "name": "issuer.vat_id",
+  "text": "DE382844386",
+  "type": "vat_id"
+ }
+]

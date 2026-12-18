@@ -1,0 +1,107 @@
+[
+ {
+  "name": "issuer.name",
+  "text": "Lodora Digitalberatung GmbH",
+  "type": "text"
+ },
+ {
+  "name": "issuer.phone",
+  "text": "0381 096191",
+  "type": "phone"
+ },
+ {
+  "name": "issuer.email",
+  "text": "mail@lodora.example",
+  "type": "email"
+ },
+ {
+  "name": "issuer.website",
+  "text": "www.lodora.example",
+  "type": "url"
+ },
+ {
+  "name": "issuer.street",
+  "text": "Budigweg 55",
+  "type": "text"
+ },
+ {
+  "name": "issuer.postal_code",
+  "text": "17111",
+  "type": "postal_code"
+ },
+ {
+  "name": "issuer.city",
+  "text": "Upost",
+  "type": "text"
+ },
+ {
+  "name": "recipient.name",
+  "text": "Dr. Utz Speer",
+  "type": "text"
+ },
+ {
+  "name": "recipient.street",
+  "text": "Bolanderstraße 139",
+  "type": "text"
+ },
+ {
+  "name": "recipient.postal_code",
+  "text": "39517",
+  "type": "postal_code"
+ },
+ {
+  "name": "recipient.city",
+  "text": "Ringfurth",
+  "type": "text"
+ },
+ {
+  "name": "employee.personnel_number",
+  "text": "P86041",
+  "type": "text"
+ },
+ {
+  "name": "letter.contact_name",
+  "text": "Nuran Nerger",
+  "type": "text"
+ },
+ {
+  "name": "letter.date",
+  "text": "16 March 2026",
+  "type": "date"
+ },
+ {
+  "name": "payroll.child_allowances",
+  "text": "0.0",
+  "type": "decimal"
+ },
+ {
+  "name": "payroll.health_insurer",
+  "text": "Hansekasse Nord",
+  "type": "text"
+ },
+ {
+  "name": "signer.name",
+  "text": "Eleonora Köhler",
+  "type": "text"
+ },
+ {
+  "name": "issuer.register_court",
+  "text": "Amtsgericht Neubrandenburg",
+  "type": "text"
+ },
+ {
+  "name": "issuer.register_number",
+  "text": "HRB 69655",
+  "type": "text"
+ },
+ {
+  "name": "issuer.vat_id",
+  "text": "DE402298224",
+  "type": "vat_id"
+ },
+ {
+  "name": "issuer.tax_number",
+  "text": "015/642/90561",
+  "type": "text"
+ }
+]

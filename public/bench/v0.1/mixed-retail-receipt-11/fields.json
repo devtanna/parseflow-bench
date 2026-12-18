@@ -1,0 +1,367 @@
+[
+ {
+  "name": "issuer.name",
+  "text": "Queraa GmbH",
+  "type": "text"
+ },
+ {
+  "name": "receipt.branch",
+  "text": "0974",
+  "type": "text"
+ },
+ {
+  "name": "issuer.street",
+  "text": "Ingelore-Beer-Weg 75",
+  "type": "text"
+ },
+ {
+  "name": "issuer.postal_code",
+  "text": "38836",
+  "type": "postal_code"
+ },
+ {
+  "name": "issuer.city",
+  "text": "Rohrsheim",
+  "type": "text"
+ },
+ {
+  "name": "receipt.date",
+  "text": "10.09.2026",
+  "type": "date"
+ },
+ {
+  "name": "receipt.time",
+  "text": "08:58:08",
+  "type": "time"
+ },
+ {
+  "name": "receipt.number",
+  "text": "48282",
+  "type": "text"
+ },
+ {
+  "name": "items.1.description",
+  "text": "KUECHENROLLE 4ER",
+  "type": "text"
+ },
+ {
+  "name": "items.1.total",
+  "text": "2,99",
+  "type": "money"
+ },
+ {
+  "name": "items.2.description",
+  "text": "REIS LANGKORN",
+  "type": "text"
+ },
+ {
+  "name": "items.2.total",
+  "text": "8,97",
+  "type": "money"
+ },
+ {
+  "name": "items.3.description",
+  "text": "SPUELMITTEL",
+  "type": "text"
+ },
+ {
+  "name": "items.3.total",
+  "text": "2,01",
+  "type": "money"
+ },
+ {
+  "name": "items.4.description",
+  "text": "GOUDA SCHEIBEN",
+  "type": "text"
+ },
+ {
+  "name": "items.4.total",
+  "text": "1,67",
+  "type": "money"
+ },
+ {
+  "name": "items.5.description",
+  "text": "APFELSCHORLE 1L",
+  "type": "text"
+ },
+ {
+  "name": "items.5.unit_price",
+  "text": "1,99",
+  "type": "money"
+ },
+ {
+  "name": "items.5.total",
+  "text": "3,98",
+  "type": "money"
+ },
+ {
+  "name": "items.6.description",
+  "text": "PFAND / Deposit",
+  "type": "text"
+ },
+ {
+  "name": "items.6.unit_price",
+  "text": "0,25",
+  "type": "money"
+ },
+ {
+  "name": "items.6.total",
+  "text": "0,50",
+  "type": "money"
+ },
+ {
+  "name": "items.7.description",
+  "text": "MINERALWASSER 1.5L",
+  "type": "text"
+ },
+ {
+  "name": "items.7.total",
+  "text": "0,99",
+  "type": "money"
+ },
+ {
+  "name": "items.9.description",
+  "text": "TOMATEN RISPE",
+  "type": "text"
+ },
+ {
+  "name": "items.9.quantity",
+  "text": "1,034",
+  "type": "decimal"
+ },
+ {
+  "name": "items.9.unit_price",
+  "text": "4,99",
+  "type": "money"
+ },
+ {
+  "name": "items.9.total",
+  "text": "5,16",
+  "type": "money"
+ },
+ {
+  "name": "items.10.description",
+  "text": "JOGHURT NATUR",
+  "type": "text"
+ },
+ {
+  "name": "items.10.total",
+  "text": "1,23",
+  "type": "money"
+ },
+ {
+  "name": "items.11.description",
+  "text": "KAFFEE GEMAHLEN",
+  "type": "text"
+ },
+ {
+  "name": "items.11.total",
+  "text": "5,99",
+  "type": "money"
+ },
+ {
+  "name": "items.12.description",
+  "text": "GURKE",
+  "type": "text"
+ },
+ {
+  "name": "items.12.total",
+  "text": "1,12",
+  "type": "money"
+ },
+ {
+  "name": "items.13.description",
+  "text": "TOAST WEIZEN",
+  "type": "text"
+ },
+ {
+  "name": "items.13.total",
+  "text": "1,09",
+  "type": "money"
+ },
+ {
+  "name": "items.14.description",
+  "text": "HAEHNCHENBRUSTFILET",
+  "type": "text"
+ },
+ {
+  "name": "items.14.total",
+  "text": "8,16",
+  "type": "money"
+ },
+ {
+  "name": "items.15.description",
+  "text": "BUTTER 250G",
+  "type": "text"
+ },
+ {
+  "name": "items.15.total",
+  "text": "1,96",
+  "type": "money"
+ },
+ {
+  "name": "items.16.description",
+  "text": "BANANEN",
+  "type": "text"
+ },
+ {
+  "name": "items.16.quantity",
+  "text": "1,714",
+  "type": "decimal"
+ },
+ {
+  "name": "items.16.total",
+  "text": "3,41",
+  "type": "money"
+ },
+ {
+  "name": "items.17.description",
+  "text": "TRAGETASCHE",
+  "type": "text"
+ },
+ {
+  "name": "items.17.total",
+  "text": "2,97",
+  "type": "money"
+ },
+ {
+  "name": "items.18.description",
+  "text": "COLA 1.5L",
+  "type": "text"
+ },
+ {
+  "name": "items.18.total",
+  "text": "1,14",
+  "type": "money"
+ },
+ {
+  "name": "items.20.description",
+  "text": "AEPFEL ROT",
+  "type": "text"
+ },
+ {
+  "name": "items.20.quantity",
+  "text": "2,326",
+  "type": "decimal"
+ },
+ {
+  "name": "items.20.total",
+  "text": "6,95",
+  "type": "money"
+ },
+ {
+  "name": "items.21.description",
+  "text": "BIO VOLLMILCH 3.8%",
+  "type": "text"
+ },
+ {
+  "name": "totals.gross",
+  "text": "62,78",
+  "type": "money"
+ },
+ {
+  "name": "payment.card_type",
+  "text": "girocard",
+  "type": "text"
+ },
+ {
+  "name": "payment.card_pan",
+  "text": "**** **** **** 4311",
+  "type": "text"
+ },
+ {
+  "name": "payment.terminal",
+  "text": "23087064",
+  "type": "text"
+ },
+ {
+  "name": "payment.trace",
+  "text": "267037",
+  "type": "text"
+ },
+ {
+  "name": "payment.auth",
+  "text": "246387",
+  "type": "text"
+ },
+ {
+  "name": "totals.tax.19.rate",
+  "text": "19 %",
+  "type": "percent"
+ },
+ {
+  "name": "totals.tax.19.net",
+  "text": "12,67",
+  "type": "money"
+ },
+ {
+  "name": "totals.tax.19.tax",
+  "text": "2,41",
+  "type": "money"
+ },
+ {
+  "name": "totals.tax.19.gross",
+  "text": "15,08",
+  "type": "money"
+ },
+ {
+  "name": "totals.tax.7.rate",
+  "text": "7 %",
+  "type": "percent"
+ },
+ {
+  "name": "totals.tax.7.net",
+  "text": "44,58",
+  "type": "money"
+ },
+ {
+  "name": "totals.tax.7.tax",
+  "text": "3,12",
+  "type": "money"
+ },
+ {
+  "name": "totals.tax.7.gross",
+  "text": "47,70",
+  "type": "money"
+ },
+ {
+  "name": "tse.transaction",
+  "text": "903523",
+  "type": "int"
+ },
+ {
+  "name": "tse.counter",
+  "text": "3171578",
+  "type": "int"
+ },
+ {
+  "name": "tse.start",
+  "text": "10.09.2026 08:58:08",
+  "type": "datetime"
+ },
+ {
+  "name": "tse.stop",
+  "text": "10.09.2026 09:00:45",
+  "type": "datetime"
+ },
+ {
+  "name": "tse.serial",
+  "text": "41b19e120962274f6940de67733fe658776c3c1e40c845643fdc197eaf68e077",
+  "type": "text"
+ },
+ {
+  "name": "tse.signature",
+  "text": "8wB2Cdymmb3xCLi2D5mLvC7NAt7fRS0aDQMgtu1q41tRY3EEPzpfLhBHe7/YF8pDlFZl6iFZlo5CcTQ+xPiGDp1tJXEFNMNd4tFkIdKjscAghH50M/0KZUsq7wreG5Vu",
+  "type": "text"
+ },
+ {
+  "name": "tse.register_serial",
+  "text": "QUE-K11-545313",
+  "type": "text"
+ },
+ {
+  "name": "issuer.vat_id",
+  "text": "DE751410710",
+  "type": "vat_id"
+ }
+]

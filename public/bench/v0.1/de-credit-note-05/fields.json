@@ -1,0 +1,622 @@
+[
+ {
+  "name": "issuer.name",
+  "text": "Elektroinstallation Dragica Mans",
+  "type": "text"
+ },
+ {
+  "name": "issuer.phone",
+  "text": "0621 096215-0",
+  "type": "phone"
+ },
+ {
+  "name": "issuer.email",
+  "text": "service@elektroinstallation-dragica-mans.example",
+  "type": "email"
+ },
+ {
+  "name": "issuer.website",
+  "text": "www.elektroinstallation-dragica-mans.example",
+  "type": "url"
+ },
+ {
+  "name": "issuer.street",
+  "text": "Schönlandallee 14b",
+  "type": "text"
+ },
+ {
+  "name": "issuer.postal_code",
+  "text": "68519",
+  "type": "postal_code"
+ },
+ {
+  "name": "issuer.city",
+  "text": "Viernheim",
+  "type": "text"
+ },
+ {
+  "name": "recipient.name",
+  "text": "Georgiana Ene",
+  "type": "text"
+ },
+ {
+  "name": "recipient.street",
+  "text": "Jakob-Hentschel-Weg 43",
+  "type": "text"
+ },
+ {
+  "name": "recipient.postal_code",
+  "text": "30521",
+  "type": "postal_code"
+ },
+ {
+  "name": "recipient.city",
+  "text": "Hannover",
+  "type": "text"
+ },
+ {
+  "name": "credit.date",
+  "text": "02.02.2023",
+  "type": "date"
+ },
+ {
+  "name": "credit.number",
+  "text": "CN-2023-0399",
+  "type": "text"
+ },
+ {
+  "name": "credit.original_number",
+  "text": "RE787425",
+  "type": "text"
+ },
+ {
+  "name": "credit.original_date",
+  "text": "06.01.2023",
+  "type": "date"
+ },
+ {
+  "name": "items.1.description",
+  "text": "Wallbox 11 kW inkl. Montage",
+  "type": "text"
+ },
+ {
+  "name": "items.1.unit",
+  "text": "St.",
+  "type": "unit"
+ },
+ {
+  "name": "items.1.unit_price",
+  "text": "787,49",
+  "type": "money"
+ },
+ {
+  "name": "items.1.total",
+  "text": "-787,49",
+  "type": "money"
+ },
+ {
+  "name": "items.2.description",
+  "text": "Entsorgung Altmaterial",
+  "type": "text"
+ },
+ {
+  "name": "items.2.unit",
+  "text": "pauschal",
+  "type": "unit"
+ },
+ {
+  "name": "items.2.unit_price",
+  "text": "60,00",
+  "type": "money"
+ },
+ {
+  "name": "items.2.total",
+  "text": "-60,00",
+  "type": "money"
+ },
+ {
+  "name": "items.3.description",
+  "text": "Prüfung ortsveränderlicher Geräte (DGUV V3)",
+  "type": "text"
+ },
+ {
+  "name": "items.3.quantity",
+  "text": "-41",
+  "type": "decimal"
+ },
+ {
+  "name": "items.3.unit_price",
+  "text": "8,49",
+  "type": "money"
+ },
+ {
+  "name": "items.3.total",
+  "text": "-348,09",
+  "type": "money"
+ },
+ {
+  "name": "items.4.description",
+  "text": "Arbeitszeit Elektroniker/in",
+  "type": "text"
+ },
+ {
+  "name": "items.4.quantity",
+  "text": "-3,5",
+  "type": "decimal"
+ },
+ {
+  "name": "items.4.unit",
+  "text": "Std.",
+  "type": "unit"
+ },
+ {
+  "name": "items.4.unit_price",
+  "text": "55,13",
+  "type": "money"
+ },
+ {
+  "name": "items.4.total",
+  "text": "-192,96",
+  "type": "money"
+ },
+ {
+  "name": "items.5.description",
+  "text": "Steckdose 2-fach, Unterputz, reinweiß",
+  "type": "text"
+ },
+ {
+  "name": "items.5.unit_price",
+  "text": "15,99",
+  "type": "money"
+ },
+ {
+  "name": "items.5.total",
+  "text": "-47,97",
+  "type": "money"
+ },
+ {
+  "name": "items.6.description",
+  "text": "Arbeitszeit Elektromeister",
+  "type": "text"
+ },
+ {
+  "name": "items.6.quantity",
+  "text": "-10,5",
+  "type": "decimal"
+ },
+ {
+  "name": "items.6.unit_price",
+  "text": "78,41",
+  "type": "money"
+ },
+ {
+  "name": "items.6.total",
+  "text": "-823,31",
+  "type": "money"
+ },
+ {
+  "name": "items.7.description",
+  "text": "FI/LS-Schalter 30 mA B16",
+  "type": "text"
+ },
+ {
+  "name": "items.7.unit_price",
+  "text": "47,53",
+  "type": "money"
+ },
+ {
+  "name": "items.7.total",
+  "text": "-190,12",
+  "type": "money"
+ },
+ {
+  "name": "items.8.description",
+  "text": "Kleinmaterial, Befestigung, Klemmen",
+  "type": "text"
+ },
+ {
+  "name": "items.8.unit_price",
+  "text": "15,90",
+  "type": "money"
+ },
+ {
+  "name": "items.8.total",
+  "text": "-15,90",
+  "type": "money"
+ },
+ {
+  "name": "items.9.description",
+  "text": "Installationskabel NYM-J 3x1,5 mm²",
+  "type": "text"
+ },
+ {
+  "name": "items.9.quantity",
+  "text": "-34",
+  "type": "decimal"
+ },
+ {
+  "name": "items.9.unit",
+  "text": "lfd. m",
+  "type": "unit"
+ },
+ {
+  "name": "items.9.unit_price",
+  "text": "1,02",
+  "type": "money"
+ },
+ {
+  "name": "items.9.total",
+  "text": "-34,68",
+  "type": "money"
+ },
+ {
+  "name": "items.10.description",
+  "text": "LED-Einbaustrahler warmweiß 6 W",
+  "type": "text"
+ },
+ {
+  "name": "items.10.unit_price",
+  "text": "32,00",
+  "type": "money"
+ },
+ {
+  "name": "items.10.total",
+  "text": "-96,00",
+  "type": "money"
+ },
+ {
+  "name": "items.11.unit_price",
+  "text": "723,95",
+  "type": "money"
+ },
+ {
+  "name": "items.11.total",
+  "text": "-723,95",
+  "type": "money"
+ },
+ {
+  "name": "items.12.unit_price",
+  "text": "16,95",
+  "type": "money"
+ },
+ {
+  "name": "items.12.total",
+  "text": "-16,95",
+  "type": "money"
+ },
+ {
+  "name": "items.13.quantity",
+  "text": "-99",
+  "type": "decimal"
+ },
+ {
+  "name": "items.13.unit_price",
+  "text": "5,50",
+  "type": "money"
+ },
+ {
+  "name": "items.13.total",
+  "text": "-544,50",
+  "type": "money"
+ },
+ {
+  "name": "items.14.unit_price",
+  "text": "55,00",
+  "type": "money"
+ },
+ {
+  "name": "items.14.total",
+  "text": "-440,00",
+  "type": "money"
+ },
+ {
+  "name": "items.15.unit_price",
+  "text": "13,02",
+  "type": "money"
+ },
+ {
+  "name": "items.15.total",
+  "text": "-13,02",
+  "type": "money"
+ },
+ {
+  "name": "items.16.quantity",
+  "text": "-15,5",
+  "type": "decimal"
+ },
+ {
+  "name": "items.16.unit_price",
+  "text": "85,00",
+  "type": "money"
+ },
+ {
+  "name": "items.16.total",
+  "text": "-1.317,50",
+  "type": "money"
+ },
+ {
+  "name": "items.17.unit_price",
+  "text": "57,00",
+  "type": "money"
+ },
+ {
+  "name": "items.17.total",
+  "text": "-171,00",
+  "type": "money"
+ },
+ {
+  "name": "items.18.unit_price",
+  "text": "20,90",
+  "type": "money"
+ },
+ {
+  "name": "items.18.total",
+  "text": "-20,90",
+  "type": "money"
+ },
+ {
+  "name": "items.19.unit_price",
+  "text": "1,05",
+  "type": "money"
+ },
+ {
+  "name": "items.19.total",
+  "text": "-6,30",
+  "type": "money"
+ },
+ {
+  "name": "items.20.unit_price",
+  "text": "20,95",
+  "type": "money"
+ },
+ {
+  "name": "items.20.total",
+  "text": "-62,85",
+  "type": "money"
+ },
+ {
+  "name": "items.21.unit_price",
+  "text": "1.483,95",
+  "type": "money"
+ },
+ {
+  "name": "items.21.total",
+  "text": "-1.483,95",
+  "type": "money"
+ },
+ {
+  "name": "items.22.unit_price",
+  "text": "32,90",
+  "type": "money"
+ },
+ {
+  "name": "items.22.total",
+  "text": "-32,90",
+  "type": "money"
+ },
+ {
+  "name": "items.23.quantity",
+  "text": "-17",
+  "type": "decimal"
+ },
+ {
+  "name": "items.23.unit_price",
+  "text": "7,93",
+  "type": "money"
+ },
+ {
+  "name": "items.23.total",
+  "text": "-134,81",
+  "type": "money"
+ },
+ {
+  "name": "items.24.quantity",
+  "text": "-1,5",
+  "type": "decimal"
+ },
+ {
+  "name": "items.24.unit_price",
+  "text": "54,00",
+  "type": "money"
+ },
+ {
+  "name": "items.24.total",
+  "text": "-81,00",
+  "type": "money"
+ },
+ {
+  "name": "items.25.unit_price",
+  "text": "21,95",
+  "type": "money"
+ },
+ {
+  "name": "items.25.total",
+  "text": "-131,70",
+  "type": "money"
+ },
+ {
+  "name": "items.26.unit_price",
+  "text": "80,00",
+  "type": "money"
+ },
+ {
+  "name": "items.26.total",
+  "text": "-240,00",
+  "type": "money"
+ },
+ {
+  "name": "items.27.unit_price",
+  "text": "45,00",
+  "type": "money"
+ },
+ {
+  "name": "items.27.total",
+  "text": "-45,00",
+  "type": "money"
+ },
+ {
+  "name": "items.28.unit_price",
+  "text": "10,59",
+  "type": "money"
+ },
+ {
+  "name": "items.28.total",
+  "text": "-10,59",
+  "type": "money"
+ },
+ {
+  "name": "items.29.quantity",
+  "text": "-51",
+  "type": "decimal"
+ },
+ {
+  "name": "items.29.unit_price",
+  "text": "0,96",
+  "type": "money"
+ },
+ {
+  "name": "items.29.total",
+  "text": "-48,96",
+  "type": "money"
+ },
+ {
+  "name": "items.30.unit_price",
+  "text": "24,00",
+  "type": "money"
+ },
+ {
+  "name": "items.30.total",
+  "text": "-120,00",
+  "type": "money"
+ },
+ {
+  "name": "items.31.unit_price",
+  "text": "1.144,90",
+  "type": "money"
+ },
+ {
+  "name": "items.31.total",
+  "text": "-1.144,90",
+  "type": "money"
+ },
+ {
+  "name": "items.32.unit_price",
+  "text": "56,00",
+  "type": "money"
+ },
+ {
+  "name": "items.32.total",
+  "text": "-56,00",
+  "type": "money"
+ },
+ {
+  "name": "items.33.quantity",
+  "text": "-11",
+  "type": "decimal"
+ },
+ {
+  "name": "items.33.unit_price",
+  "text": "9,05",
+  "type": "money"
+ },
+ {
+  "name": "items.33.total",
+  "text": "-99,55",
+  "type": "money"
+ },
+ {
+  "name": "items.34.unit_price",
+  "text": "50,00",
+  "type": "money"
+ },
+ {
+  "name": "items.34.total",
+  "text": "-150,00",
+  "type": "money"
+ },
+ {
+  "name": "items.35.unit_price",
+  "text": "20,42",
+  "type": "money"
+ },
+ {
+  "name": "items.35.total",
+  "text": "-61,26",
+  "type": "money"
+ },
+ {
+  "name": "items.36.quantity",
+  "text": "-4,5",
+  "type": "decimal"
+ },
+ {
+  "name": "items.36.unit_price",
+  "text": "75,42",
+  "type": "money"
+ },
+ {
+  "name": "items.36.total",
+  "text": "-339,39",
+  "type": "money"
+ },
+ {
+  "name": "items.37.unit_price",
+  "text": "47,99",
+  "type": "money"
+ },
+ {
+  "name": "items.37.total",
+  "text": "-47,99",
+  "type": "money"
+ },
+ {
+  "name": "items.38.unit_price",
+  "text": "27,58",
+  "type": "money"
+ },
+ {
+  "name": "items.38.total",
+  "text": "-27,58",
+  "type": "money"
+ },
+ {
+  "name": "items.39.unit_price",
+  "text": "1,99",
+  "type": "money"
+ },
+ {
+  "name": "items.39.total",
+  "text": "-9,95",
+  "type": "money"
+ },
+ {
+  "name": "items.40.unit_price",
+  "text": "21,00",
+  "type": "money"
+ },
+ {
+  "name": "items.40.total",
+  "text": "-147,00",
+  "type": "money"
+ },
+ {
+  "name": "totals.gross",
+  "text": "-10.326,02 €",
+  "type": "money"
+ },
+ {
+  "name": "payment.refund_amount",
+  "text": "10.326,02 €",
+  "type": "money"
+ },
+ {
+  "name": "issuer.owner",
+  "text": "Dragica Mans",
+  "type": "text"
+ },
+ {
+  "name": "issuer.tax_number",
+  "text": "054 758 15870",
+  "type": "text"
+ }
+]

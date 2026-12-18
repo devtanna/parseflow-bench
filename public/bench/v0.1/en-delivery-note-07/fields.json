@@ -1,0 +1,252 @@
+[
+ {
+  "name": "issuer.name",
+  "text": "Kleidung Haering GmbH",
+  "type": "text"
+ },
+ {
+  "name": "issuer.phone",
+  "text": "0821/048305-10",
+  "type": "phone"
+ },
+ {
+  "name": "issuer.email",
+  "text": "info@kleidung-haering.example",
+  "type": "email"
+ },
+ {
+  "name": "issuer.street",
+  "text": "Saskia-Pergande-Platz 25",
+  "type": "text"
+ },
+ {
+  "name": "issuer.postal_code",
+  "text": "86161",
+  "type": "postal_code"
+ },
+ {
+  "name": "issuer.city",
+  "text": "Augsburg",
+  "type": "text"
+ },
+ {
+  "name": "recipient.name",
+  "text": "Quelux Office Direct GmbH",
+  "type": "text"
+ },
+ {
+  "name": "recipient.street",
+  "text": "Schülerallee 65",
+  "type": "text"
+ },
+ {
+  "name": "recipient.postal_code",
+  "text": "03249",
+  "type": "postal_code"
+ },
+ {
+  "name": "recipient.city",
+  "text": "Großkrausnik",
+  "type": "text"
+ },
+ {
+  "name": "delivery.number",
+  "text": "L-03241",
+  "type": "text"
+ },
+ {
+  "name": "delivery.date",
+  "text": "08.07.2026",
+  "type": "date"
+ },
+ {
+  "name": "delivery.order_number",
+  "text": "4508479387",
+  "type": "text"
+ },
+ {
+  "name": "delivery.customer_number",
+  "text": "19411",
+  "type": "text"
+ },
+ {
+  "name": "items.1.sku",
+  "text": "383-88797",
+  "type": "text"
+ },
+ {
+  "name": "items.1.description",
+  "text": "Leather trainers",
+  "type": "text"
+ },
+ {
+  "name": "items.1.variant",
+  "text": "Size: 41 · Colour: Light blue",
+  "type": "text"
+ },
+ {
+  "name": "items.1.ordered",
+  "text": "100",
+  "type": "decimal"
+ },
+ {
+  "name": "items.2.sku",
+  "text": "774-43700",
+  "type": "text"
+ },
+ {
+  "name": "items.2.description",
+  "text": "Organic cotton basic T-shirt",
+  "type": "text"
+ },
+ {
+  "name": "items.2.variant",
+  "text": "Size: M · Colour: Burgundy",
+  "type": "text"
+ },
+ {
+  "name": "items.3.sku",
+  "text": "2088314",
+  "type": "text"
+ },
+ {
+  "name": "items.3.description",
+  "text": "Slim fit jeans",
+  "type": "text"
+ },
+ {
+  "name": "items.3.variant",
+  "text": "Size: XXL · Colour: Olive",
+  "type": "text"
+ },
+ {
+  "name": "items.4.sku",
+  "text": "9274895",
+  "type": "text"
+ },
+ {
+  "name": "items.4.description",
+  "text": "Light jacket",
+  "type": "text"
+ },
+ {
+  "name": "items.4.variant",
+  "text": "Size: L · Colour: Olive",
+  "type": "text"
+ },
+ {
+  "name": "items.5.sku",
+  "text": "4656803",
+  "type": "text"
+ },
+ {
+  "name": "items.5.description",
+  "text": "Wool scarf",
+  "type": "text"
+ },
+ {
+  "name": "items.5.variant",
+  "text": "Colour: Navy",
+  "type": "text"
+ },
+ {
+  "name": "items.6.sku",
+  "text": "900-51618",
+  "type": "text"
+ },
+ {
+  "name": "items.6.description",
+  "text": "Socks, pack of 3",
+  "type": "text"
+ },
+ {
+  "name": "items.6.variant",
+  "text": "Size: 41",
+  "type": "text"
+ },
+ {
+  "name": "items.7.sku",
+  "text": "9538347",
+  "type": "text"
+ },
+ {
+  "name": "items.7.description",
+  "text": "Hooded sweatshirt",
+  "type": "text"
+ },
+ {
+  "name": "items.7.variant",
+  "text": "Size: M · Colour: Light blue",
+  "type": "text"
+ },
+ {
+  "name": "items.8.sku",
+  "text": "182-99143",
+  "type": "text"
+ },
+ {
+  "name": "items.8.variant",
+  "text": "Size: 44 · Colour: Light blue",
+  "type": "text"
+ },
+ {
+  "name": "delivery.backorder_date",
+  "text": "20.07.2026",
+  "type": "date"
+ },
+ {
+  "name": "delivery.carrier",
+  "text": "Own delivery",
+  "type": "text"
+ },
+ {
+  "name": "delivery.tracking_number",
+  "text": "SYN5636009000",
+  "type": "text"
+ },
+ {
+  "name": "issuer.website",
+  "text": "www.kleidung-haering.example",
+  "type": "url"
+ },
+ {
+  "name": "issuer.bank_name",
+  "text": "Brückenbank",
+  "type": "text"
+ },
+ {
+  "name": "issuer.iban",
+  "text": "DE14 5352 6654 3688 4275 76",
+  "type": "iban"
+ },
+ {
+  "name": "issuer.bic",
+  "text": "BRUCDEE0XXX",
+  "type": "bic"
+ },
+ {
+  "name": "issuer.managing_directors",
+  "text": "Dietmar Haering, Annegret Ernst",
+  "type": "list"
+ },
+ {
+  "name": "issuer.register_court",
+  "text": "Amtsgericht Regensburg",
+  "type": "text"
+ },
+ {
+  "name": "issuer.register_number",
+  "text": "HRB 74015",
+  "type": "text"
+ },
+ {
+  "name": "issuer.vat_id",
+  "text": "DE847771770",
+  "type": "vat_id"
+ },
+ {
+  "name": "issuer.tax_number",
+  "text": "976/822/86576",
+  "type": "text"
+ }
+]

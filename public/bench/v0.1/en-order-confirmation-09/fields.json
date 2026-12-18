@@ -1,0 +1,377 @@
+[
+ {
+  "name": "issuer.name",
+  "text": "Gertraud Rogge",
+  "type": "text"
+ },
+ {
+  "name": "issuer.phone",
+  "text": "+49 381 089420-10",
+  "type": "phone"
+ },
+ {
+  "name": "issuer.email",
+  "text": "rechnung@gertraud-rogge.example",
+  "type": "email"
+ },
+ {
+  "name": "issuer.street",
+  "text": "Beckmannstr. 132",
+  "type": "text"
+ },
+ {
+  "name": "issuer.postal_code",
+  "text": "18106",
+  "type": "postal_code"
+ },
+ {
+  "name": "issuer.city",
+  "text": "Rostock",
+  "type": "text"
+ },
+ {
+  "name": "recipient.name",
+  "text": "Solar Niemeier GmbH",
+  "type": "text"
+ },
+ {
+  "name": "recipient.street",
+  "text": "Benthinstraße 77",
+  "type": "text"
+ },
+ {
+  "name": "recipient.postal_code",
+  "text": "29410",
+  "type": "postal_code"
+ },
+ {
+  "name": "recipient.city",
+  "text": "Chüden",
+  "type": "text"
+ },
+ {
+  "name": "order.number",
+  "text": "B-2024-4195",
+  "type": "text"
+ },
+ {
+  "name": "order.date",
+  "text": "05.03.2024",
+  "type": "date"
+ },
+ {
+  "name": "order.customer_number",
+  "text": "332670",
+  "type": "text"
+ },
+ {
+  "name": "order.customer_order",
+  "text": "B24-6090",
+  "type": "text"
+ },
+ {
+  "name": "items.1.description",
+  "text": "Logo design incl. 3 drafts",
+  "type": "text"
+ },
+ {
+  "name": "items.1.quantity",
+  "text": "1,00",
+  "type": "decimal"
+ },
+ {
+  "name": "items.1.unit",
+  "text": "flat",
+  "type": "unit"
+ },
+ {
+  "name": "items.1.unit_price",
+  "text": "2.084,20 €",
+  "type": "money"
+ },
+ {
+  "name": "items.2.description",
+  "text": "Website copywriting (per page)",
+  "type": "text"
+ },
+ {
+  "name": "items.2.unit",
+  "text": "pcs",
+  "type": "unit"
+ },
+ {
+  "name": "items.2.unit_price",
+  "text": "124,99 €",
+  "type": "money"
+ },
+ {
+  "name": "items.3.description",
+  "text": "Graphic design",
+  "type": "text"
+ },
+ {
+  "name": "items.3.quantity",
+  "text": "21,50",
+  "type": "decimal"
+ },
+ {
+  "name": "items.3.unit",
+  "text": "hours",
+  "type": "unit"
+ },
+ {
+  "name": "items.3.unit_price",
+  "text": "87,00 €",
+  "type": "money"
+ },
+ {
+  "name": "items.3.total",
+  "text": "1.870,50 €",
+  "type": "money"
+ },
+ {
+  "name": "items.4.description",
+  "text": "Campaign concept",
+  "type": "text"
+ },
+ {
+  "name": "items.4.unit_price",
+  "text": "2.975,00 €",
+  "type": "money"
+ },
+ {
+  "name": "items.5.description",
+  "text": "Media planning and booking",
+  "type": "text"
+ },
+ {
+  "name": "items.5.unit_price",
+  "text": "1.946,00 €",
+  "type": "money"
+ },
+ {
+  "name": "items.5.discount",
+  "text": "15%",
+  "type": "percent"
+ },
+ {
+  "name": "items.5.total",
+  "text": "1.654,10 €",
+  "type": "money"
+ },
+ {
+  "name": "items.6.description",
+  "text": "Revision round",
+  "type": "text"
+ },
+ {
+  "name": "items.6.quantity",
+  "text": "1,50",
+  "type": "decimal"
+ },
+ {
+  "name": "items.6.unit_price",
+  "text": "88,00 €",
+  "type": "money"
+ },
+ {
+  "name": "items.6.total",
+  "text": "132,00 €",
+  "type": "money"
+ },
+ {
+  "name": "items.7.description",
+  "text": "Social media management",
+  "type": "text"
+ },
+ {
+  "name": "items.7.unit",
+  "text": "month",
+  "type": "unit"
+ },
+ {
+  "name": "items.7.unit_price",
+  "text": "2.300,00 €",
+  "type": "money"
+ },
+ {
+  "name": "items.7.discount",
+  "text": "20%",
+  "type": "percent"
+ },
+ {
+  "name": "items.7.total",
+  "text": "1.840,00 €",
+  "type": "money"
+ },
+ {
+  "name": "items.8.description",
+  "text": "Image usage rights (1 year)",
+  "type": "text"
+ },
+ {
+  "name": "items.8.unit_price",
+  "text": "420,00 €",
+  "type": "money"
+ },
+ {
+  "name": "items.9.description",
+  "text": "Print A5 flyers, 4/4 colour, 2,500",
+  "type": "text"
+ },
+ {
+  "name": "items.9.unit_price",
+  "text": "141,00 €",
+  "type": "money"
+ },
+ {
+  "name": "items.10.description",
+  "text": "Product photo shoot (half day)",
+  "type": "text"
+ },
+ {
+  "name": "items.10.unit_price",
+  "text": "525,00 €",
+  "type": "money"
+ },
+ {
+  "name": "items.11.unit_price",
+  "text": "3.778,00 €",
+  "type": "money"
+ },
+ {
+  "name": "items.12.quantity",
+  "text": "6,00",
+  "type": "decimal"
+ },
+ {
+  "name": "items.12.unit_price",
+  "text": "244,05 €",
+  "type": "money"
+ },
+ {
+  "name": "items.12.total",
+  "text": "1.464,30 €",
+  "type": "money"
+ },
+ {
+  "name": "items.13.quantity",
+  "text": "38,50",
+  "type": "decimal"
+ },
+ {
+  "name": "items.13.unit_price",
+  "text": "111,00 €",
+  "type": "money"
+ },
+ {
+  "name": "items.13.total",
+  "text": "4.273,50 €",
+  "type": "money"
+ },
+ {
+  "name": "items.14.unit_price",
+  "text": "5.792,01 €",
+  "type": "money"
+ },
+ {
+  "name": "items.15.unit_price",
+  "text": "1.650,00 €",
+  "type": "money"
+ },
+ {
+  "name": "items.16.quantity",
+  "text": "4,00",
+  "type": "decimal"
+ },
+ {
+  "name": "items.16.unit_price",
+  "text": "85,00 €",
+  "type": "money"
+ },
+ {
+  "name": "items.16.total",
+  "text": "340,00 €",
+  "type": "money"
+ },
+ {
+  "name": "items.17.quantity",
+  "text": "2,00",
+  "type": "decimal"
+ },
+ {
+  "name": "items.17.unit_price",
+  "text": "1.449,00 €",
+  "type": "money"
+ },
+ {
+  "name": "items.17.total",
+  "text": "2.898,00 €",
+  "type": "money"
+ },
+ {
+  "name": "items.18.unit_price",
+  "text": "283,36 €",
+  "type": "money"
+ },
+ {
+  "name": "items.19.unit_price",
+  "text": "145,00 €",
+  "type": "money"
+ },
+ {
+  "name": "items.20.unit_price",
+  "text": "860,00 €",
+  "type": "money"
+ },
+ {
+  "name": "totals.net",
+  "text": "33.250,96 €",
+  "type": "money"
+ },
+ {
+  "name": "totals.tax.19",
+  "text": "6.317,68 €",
+  "type": "money"
+ },
+ {
+  "name": "totals.gross",
+  "text": "39.568,64 €",
+  "type": "money"
+ },
+ {
+  "name": "order.delivery_date",
+  "text": "27.03.2024",
+  "type": "date"
+ },
+ {
+  "name": "payment.terms_text",
+  "text": "net 14 days",
+  "type": "enum"
+ },
+ {
+  "name": "issuer.website",
+  "text": "www.gertraud-rogge.example",
+  "type": "url"
+ },
+ {
+  "name": "issuer.bank_name",
+  "text": "Sonnen Bank eG",
+  "type": "text"
+ },
+ {
+  "name": "issuer.iban",
+  "text": "DE65 6840 3367 2573 5705 44",
+  "type": "iban"
+ },
+ {
+  "name": "issuer.bic",
+  "text": "SONNDED0",
+  "type": "bic"
+ },
+ {
+  "name": "issuer.vat_id",
+  "text": "DE510249191",
+  "type": "vat_id"
+ }
+]

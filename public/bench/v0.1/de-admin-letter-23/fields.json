@@ -1,0 +1,167 @@
+[
+ {
+  "name": "admin.file_number",
+  "text": "II/2-34604",
+  "type": "text"
+ },
+ {
+  "name": "fees.1.amount",
+  "text": "44,00 EUR",
+  "type": "money"
+ },
+ {
+  "name": "fees.2.amount",
+  "text": "232,50 EUR",
+  "type": "money"
+ },
+ {
+  "name": "fees.3.amount",
+  "text": "50,50 EUR",
+  "type": "money"
+ },
+ {
+  "name": "fees.4.amount",
+  "text": "6,00 EUR",
+  "type": "money"
+ },
+ {
+  "name": "fees.total",
+  "text": "333,00 EUR",
+  "type": "money"
+ },
+ {
+  "name": "admin.cash_reference",
+  "text": "691776578247",
+  "type": "text"
+ },
+ {
+  "name": "admin.property",
+  "text": "Meyerring 35, 00954 Bad Mispelberg",
+  "type": "text"
+ },
+ {
+  "name": "installments.1.due",
+  "text": "15.02.2026",
+  "type": "date"
+ },
+ {
+  "name": "installments.1.amount",
+  "text": "83,25 EUR",
+  "type": "money"
+ },
+ {
+  "name": "installments.2.due",
+  "text": "15.05.2026",
+  "type": "date"
+ },
+ {
+  "name": "installments.3.due",
+  "text": "15.08.2026",
+  "type": "date"
+ },
+ {
+  "name": "installments.4.due",
+  "text": "15.11.2026",
+  "type": "date"
+ },
+ {
+  "name": "payment.holder",
+  "text": "Stadtkasse Bad Mispelberg",
+  "type": "text"
+ },
+ {
+  "name": "payment.bank",
+  "text": "Silber Bank eG",
+  "type": "text"
+ },
+ {
+  "name": "payment.iban",
+  "text": "DE03 5341 5081 7880 1687 06",
+  "type": "iban"
+ },
+ {
+  "name": "payment.bic",
+  "text": "SILBDE40XXX",
+  "type": "bic"
+ },
+ {
+  "name": "issuer.name",
+  "text": "Stadt Bad Mispelberg",
+  "type": "text"
+ },
+ {
+  "name": "issuer.department",
+  "text": "Abfallwirtschaft und Stadtreinigung",
+  "type": "text"
+ },
+ {
+  "name": "issuer.phone",
+  "text": "0611 039971-0",
+  "type": "phone"
+ },
+ {
+  "name": "issuer.fax",
+  "text": "0611 039971-50",
+  "type": "phone"
+ },
+ {
+  "name": "issuer.email",
+  "text": "abfall@bad-mispelberg.example",
+  "type": "email"
+ },
+ {
+  "name": "issuer.website",
+  "text": "www.bad-mispelberg.example",
+  "type": "url"
+ },
+ {
+  "name": "issuer.street",
+  "text": "Lindenallee 25",
+  "type": "text"
+ },
+ {
+  "name": "issuer.postal_code",
+  "text": "00955",
+  "type": "postal_code"
+ },
+ {
+  "name": "issuer.city",
+  "text": "Bad Mispelberg",
+  "type": "text"
+ },
+ {
+  "name": "recipient.name",
+  "text": "Suse Hettner",
+  "type": "text"
+ },
+ {
+  "name": "recipient.street",
+  "text": "Liebeltallee 83",
+  "type": "text"
+ },
+ {
+  "name": "letter.contact_name",
+  "text": "Hans-Ludwig Junitz",
+  "type": "text"
+ },
+ {
+  "name": "letter.contact_phone",
+  "text": "0611 039971-23",
+  "type": "phone"
+ },
+ {
+  "name": "letter.contact_email",
+  "text": "hans.ludwig.junitz@bad-mispelberg.example",
+  "type": "email"
+ },
+ {
+  "name": "letter.date",
+  "text": "22.01.2026",
+  "type": "date"
+ },
+ {
+  "name": "issuer.iban",
+  "text": "DE03534150817880168706",
+  "type": "iban"
+ }
+]

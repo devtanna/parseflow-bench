@@ -1,0 +1,916 @@
+{
+ "version": "v0.1",
+ "created": "2026-12-18",
+ "generator": "Parseflow Synth",
+ "generator_versions": {
+  "generator": "0.2.0",
+  "schema": "0.3.0",
+  "content_library": "0.2.0",
+  "faker": "40.69.0",
+  "renderer": "chromium 159.0.8154.6"
+ },
+ "selection": {
+  "count": 30,
+  "quota": {
+   "de": 12,
+   "en": 10,
+   "mixed": 8
+  },
+  "max_pages": 4,
+  "dpi": 150
+ },
+ "documents": [
+  {
+   "id": "de-invoice-01",
+   "source_id": "germany-009871",
+   "family": "invoice",
+   "subtype": "b2c_standard",
+   "title": "Rechnung 2024-0569",
+   "lang": "de",
+   "template": "letter.compact_dense",
+   "pages": 3,
+   "tables": 10,
+   "cells": 404,
+   "spans": 0,
+   "nested": 8,
+   "fields": 338,
+   "chars": 9849,
+   "complexity": 240.5,
+   "source_dataset": "germany",
+   "key_fields": 170,
+   "page_sizes": [
+    {
+     "w": 1240,
+     "h": 1754
+    },
+    {
+     "w": 1240,
+     "h": 1754
+    },
+    {
+     "w": 1240,
+     "h": 1754
+    }
+   ],
+   "seed": "16780315052247831815"
+  },
+  {
+   "id": "en-invoice-02",
+   "source_id": "germany-005309",
+   "family": "invoice",
+   "subtype": "small_business_19",
+   "title": "Invoice RE 2026/477",
+   "lang": "en",
+   "template": "letter.international_minimal",
+   "pages": 3,
+   "tables": 1,
+   "cells": 252,
+   "spans": 4,
+   "nested": 0,
+   "fields": 227,
+   "chars": 6487,
+   "complexity": 119.3,
+   "source_dataset": "germany",
+   "key_fields": 108,
+   "page_sizes": [
+    {
+     "w": 1275,
+     "h": 1651
+    },
+    {
+     "w": 1275,
+     "h": 1651
+    },
+    {
+     "w": 1275,
+     "h": 1651
+    }
+   ],
+   "seed": "17906207946613579976"
+  },
+  {
+   "id": "mixed-employment-contract-03",
+   "source_id": "germany-008230",
+   "family": "employment_contract",
+   "subtype": "working_student",
+   "title": "Arbeitsvertrag für Werkstudierende / Working Student Employment Contract – Anica Peroš",
+   "lang": "mixed",
+   "template": "contract.structured",
+   "pages": 4,
+   "tables": 17,
+   "cells": 66,
+   "spans": 0,
+   "nested": 0,
+   "fields": 23,
+   "chars": 10851,
+   "complexity": 118.1,
+   "source_dataset": "germany",
+   "key_fields": 16,
+   "page_sizes": [
+    {
+     "w": 1240,
+     "h": 1754
+    },
+    {
+     "w": 1240,
+     "h": 1754
+    },
+    {
+     "w": 1240,
+     "h": 1754
+    },
+    {
+     "w": 1240,
+     "h": 1754
+    }
+   ],
+   "seed": "1246190150244552565"
+  },
+  {
+   "id": "en-credit-note-04",
+   "source_id": "germany-001679",
+   "family": "credit_note",
+   "subtype": "cancellation",
+   "title": "Credit Note KR-2023-0636",
+   "lang": "en",
+   "template": "letter.international_minimal",
+   "pages": 3,
+   "tables": 4,
+   "cells": 171,
+   "spans": 0,
+   "nested": 3,
+   "fields": 183,
+   "chars": 4810,
+   "complexity": 114.3,
+   "source_dataset": "germany",
+   "key_fields": 122,
+   "page_sizes": [
+    {
+     "w": 1275,
+     "h": 1651
+    },
+    {
+     "w": 1275,
+     "h": 1651
+    },
+    {
+     "w": 1275,
+     "h": 1651
+    }
+   ],
+   "seed": "122264800925927537"
+  },
+  {
+   "id": "de-credit-note-05",
+   "source_id": "germany-003774",
+   "family": "credit_note",
+   "subtype": "cancellation",
+   "title": "Stornorechnung CN-2023-0399",
+   "lang": "de",
+   "template": "letter.modern_sidebar",
+   "pages": 3,
+   "tables": 1,
+   "cells": 246,
+   "spans": 0,
+   "nested": 0,
+   "fields": 219,
+   "chars": 4782,
+   "complexity": 102.7,
+   "source_dataset": "germany",
+   "key_fields": 124,
+   "page_sizes": [
+    {
+     "w": 1240,
+     "h": 1754
+    },
+    {
+     "w": 1240,
+     "h": 1754
+    },
+    {
+     "w": 1240,
+     "h": 1754
+    }
+   ],
+   "seed": "13538001209585814227"
+  },
+  {
+   "id": "mixed-order-confirmation-06",
+   "source_id": "germany-004590",
+   "family": "order_confirmation",
+   "subtype": "b2b_confirmation",
+   "title": "Order confirmation 2023-0811",
+   "lang": "mixed",
+   "template": "letter.din5008_classic",
+   "pages": 3,
+   "tables": 1,
+   "cells": 232,
+   "spans": 0,
+   "nested": 0,
+   "fields": 202,
+   "chars": 4020,
+   "complexity": 100.2,
+   "source_dataset": "germany",
+   "key_fields": 94,
+   "page_sizes": [
+    {
+     "w": 1240,
+     "h": 1754
+    },
+    {
+     "w": 1240,
+     "h": 1754
+    },
+    {
+     "w": 1240,
+     "h": 1754
+    }
+   ],
+   "seed": "11409562039800099974"
+  },
+  {
+   "id": "en-delivery-note-07",
+   "source_id": "dataset-000110",
+   "family": "delivery_note",
+   "subtype": "partial_delivery",
+   "title": "Delivery slip L-03241",
+   "lang": "en",
+   "template": "letter.compact_dense",
+   "pages": 1,
+   "tables": 1,
+   "cells": 63,
+   "spans": 0,
+   "nested": 8,
+   "fields": 75,
+   "chars": 2585,
+   "complexity": 79.7,
+   "source_dataset": "bench_pool_en",
+   "key_fields": 50,
+   "page_sizes": [
+    {
+     "w": 1240,
+     "h": 1754
+    }
+   ],
+   "seed": "4348470573490299796"
+  },
+  {
+   "id": "mixed-quote-08",
+   "source_id": "dataset-000086",
+   "family": "quote",
+   "subtype": "b2b_quote",
+   "title": "Angebot / Offer AN26-00923",
+   "lang": "mixed",
+   "template": "letter.modern_sidebar",
+   "pages": 1,
+   "tables": 2,
+   "cells": 56,
+   "spans": 10,
+   "nested": 0,
+   "fields": 63,
+   "chars": 2956,
+   "complexity": 66.7,
+   "source_dataset": "bench_pool_mixed",
+   "key_fields": 48,
+   "page_sizes": [
+    {
+     "w": 1240,
+     "h": 1754
+    }
+   ],
+   "seed": "17261020924366818818"
+  },
+  {
+   "id": "en-order-confirmation-09",
+   "source_id": "germany-009782",
+   "family": "order_confirmation",
+   "subtype": "b2b_confirmation",
+   "title": "Order acknowledgement B-2024-4195",
+   "lang": "en",
+   "template": "letter.modern_sidebar",
+   "pages": 2,
+   "tables": 1,
+   "cells": 147,
+   "spans": 0,
+   "nested": 0,
+   "fields": 128,
+   "chars": 2808,
+   "complexity": 61.2,
+   "source_dataset": "germany",
+   "key_fields": 75,
+   "page_sizes": [
+    {
+     "w": 1240,
+     "h": 1754
+    },
+    {
+     "w": 1240,
+     "h": 1754
+    }
+   ],
+   "seed": "4479953103610052090"
+  },
+  {
+   "id": "de-delivery-note-10",
+   "source_id": "dataset-000110",
+   "family": "delivery_note",
+   "subtype": "partial_delivery",
+   "title": "Lieferschein LS 2026/113",
+   "lang": "de",
+   "template": "letter.modern_sidebar",
+   "pages": 1,
+   "tables": 1,
+   "cells": 56,
+   "spans": 0,
+   "nested": 5,
+   "fields": 67,
+   "chars": 2367,
+   "complexity": 58.8,
+   "source_dataset": "bench_pool_de",
+   "key_fields": 42,
+   "page_sizes": [
+    {
+     "w": 1240,
+     "h": 1754
+    }
+   ],
+   "seed": "4348470573490299796"
+  },
+  {
+   "id": "mixed-retail-receipt-11",
+   "source_id": "germany-002882",
+   "family": "retail_receipt",
+   "subtype": "supermarket",
+   "title": "Kassenbon Queraa",
+   "lang": "mixed",
+   "template": "receipt.thermal_classic",
+   "pages": 1,
+   "tables": 2,
+   "cells": 99,
+   "spans": 0,
+   "nested": 0,
+   "fields": 110,
+   "chars": 2691,
+   "complexity": 55.2,
+   "source_dataset": "germany",
+   "key_fields": 73,
+   "page_sizes": [
+    {
+     "w": 343,
+     "h": 1870
+    }
+   ],
+   "seed": "13993526417251478353"
+  },
+  {
+   "id": "de-retail-receipt-12",
+   "source_id": "dev-000448",
+   "family": "retail_receipt",
+   "subtype": "supermarket",
+   "title": "Kassenbon Quelis",
+   "lang": "de",
+   "template": "receipt.thermal_modern",
+   "pages": 1,
+   "tables": 2,
+   "cells": 103,
+   "spans": 0,
+   "nested": 0,
+   "fields": 117,
+   "chars": 2367,
+   "complexity": 52.8,
+   "source_dataset": "dev",
+   "key_fields": 71,
+   "page_sizes": [
+    {
+     "w": 473,
+     "h": 1767
+    }
+   ],
+   "seed": "12171639383051068787"
+  },
+  {
+   "id": "en-payslip-13",
+   "source_id": "dataset-000195",
+   "family": "payslip",
+   "subtype": "hourly_wage",
+   "title": "Payslip August 2025",
+   "lang": "en",
+   "template": "letter.compact_dense",
+   "pages": 2,
+   "tables": 3,
+   "cells": 66,
+   "spans": 2,
+   "nested": 0,
+   "fields": 58,
+   "chars": 2915,
+   "complexity": 49.1,
+   "source_dataset": "bench_pool_en",
+   "key_fields": 50,
+   "page_sizes": [
+    {
+     "w": 1240,
+     "h": 1754
+    },
+    {
+     "w": 1240,
+     "h": 1754
+    }
+   ],
+   "seed": "13636702187403279978"
+  },
+  {
+   "id": "en-quote-14",
+   "source_id": "dataset-000126",
+   "family": "quote",
+   "subtype": "b2b_quote",
+   "title": "Offer AN-01105",
+   "lang": "en",
+   "template": "letter.compact_dense",
+   "pages": 2,
+   "tables": 1,
+   "cells": 78,
+   "spans": 0,
+   "nested": 0,
+   "fields": 101,
+   "chars": 2395,
+   "complexity": 44.9,
+   "source_dataset": "bench_pool_en",
+   "key_fields": 66,
+   "page_sizes": [
+    {
+     "w": 1240,
+     "h": 1754
+    },
+    {
+     "w": 1240,
+     "h": 1754
+    }
+   ],
+   "seed": "10354191064890155614"
+  },
+  {
+   "id": "mixed-vehicle-15",
+   "source_id": "dataset-000262",
+   "family": "vehicle",
+   "subtype": "freight_invoice",
+   "title": "Frachtrechnung",
+   "lang": "mixed",
+   "template": "letter.modern_sidebar",
+   "pages": 2,
+   "tables": 1,
+   "cells": 36,
+   "spans": 6,
+   "nested": 0,
+   "fields": 22,
+   "chars": 1983,
+   "complexity": 44.3,
+   "source_dataset": "bench_pool_mixed",
+   "key_fields": 22,
+   "page_sizes": [
+    {
+     "w": 1240,
+     "h": 1754
+    },
+    {
+     "w": 1240,
+     "h": 1754
+    }
+   ],
+   "seed": "17333118091805673658"
+  },
+  {
+   "id": "de-online-invoice-16",
+   "source_id": "dataset-000306",
+   "family": "online_invoice",
+   "subtype": "webshop_b2c",
+   "title": "Rechnung 002943",
+   "lang": "de",
+   "template": "letter.international_minimal",
+   "pages": 1,
+   "tables": 1,
+   "cells": 36,
+   "spans": 6,
+   "nested": 0,
+   "fields": 52,
+   "chars": 1695,
+   "complexity": 39.9,
+   "source_dataset": "bench_pool_de",
+   "key_fields": 40,
+   "page_sizes": [
+    {
+     "w": 1240,
+     "h": 1754
+    }
+   ],
+   "seed": "6249372934159156087"
+  },
+  {
+   "id": "en-utility-bill-17",
+   "source_id": "dataset-000012",
+   "family": "utility_bill",
+   "subtype": "gas",
+   "title": "Annual gas bill INV-2025-3609",
+   "lang": "en",
+   "template": "letter.din5008_classic",
+   "pages": 2,
+   "tables": 3,
+   "cells": 51,
+   "spans": 0,
+   "nested": 0,
+   "fields": 53,
+   "chars": 2643,
+   "complexity": 39.6,
+   "source_dataset": "bench_pool_en",
+   "key_fields": 51,
+   "page_sizes": [
+    {
+     "w": 1240,
+     "h": 1754
+    },
+    {
+     "w": 1240,
+     "h": 1754
+    }
+   ],
+   "seed": "12226404799281593958"
+  },
+  {
+   "id": "de-tenancy-18",
+   "source_id": "dataset-000039",
+   "family": "tenancy",
+   "subtype": "operating_costs",
+   "title": "Betriebskostenabrechnung 2023",
+   "lang": "de",
+   "template": "letter.din5008_classic",
+   "pages": 2,
+   "tables": 1,
+   "cells": 62,
+   "spans": 1,
+   "nested": 0,
+   "fields": 64,
+   "chars": 3101,
+   "complexity": 39.0,
+   "source_dataset": "bench_pool_de",
+   "key_fields": 62,
+   "page_sizes": [
+    {
+     "w": 1240,
+     "h": 1754
+    },
+    {
+     "w": 1240,
+     "h": 1754
+    }
+   ],
+   "seed": "212454145873283506"
+  },
+  {
+   "id": "mixed-travel-19",
+   "source_id": "dataset-000187",
+   "family": "travel",
+   "subtype": "travel_expense_statement",
+   "title": "Reisekostenabrechnung",
+   "lang": "mixed",
+   "template": "letter.din5008_classic",
+   "pages": 2,
+   "tables": 2,
+   "cells": 41,
+   "spans": 2,
+   "nested": 0,
+   "fields": 18,
+   "chars": 2354,
+   "complexity": 36.7,
+   "source_dataset": "bench_pool_mixed",
+   "key_fields": 17,
+   "page_sizes": [
+    {
+     "w": 1240,
+     "h": 1754
+    },
+    {
+     "w": 1240,
+     "h": 1754
+    }
+   ],
+   "seed": "2613434641534937715"
+  },
+  {
+   "id": "en-hr-letter-20",
+   "source_id": "dataset-000201",
+   "family": "hr_letter",
+   "subtype": "annual_salary_summary",
+   "title": "Annual pay summary 2025",
+   "lang": "en",
+   "template": "letter.din5008_classic",
+   "pages": 2,
+   "tables": 1,
+   "cells": 98,
+   "spans": 0,
+   "nested": 0,
+   "fields": 24,
+   "chars": 2068,
+   "complexity": 32.1,
+   "source_dataset": "bench_pool_en",
+   "key_fields": 21,
+   "page_sizes": [
+    {
+     "w": 1240,
+     "h": 1754
+    },
+    {
+     "w": 1240,
+     "h": 1754
+    }
+   ],
+   "seed": "2260297852029365733"
+  },
+  {
+   "id": "de-employment-contract-21",
+   "source_id": "germany-000584",
+   "family": "employment_contract",
+   "subtype": "permanent",
+   "title": "Arbeitsvertrag (unbefristet) – Jamie Kloiber",
+   "lang": "de",
+   "template": "contract.classic",
+   "pages": 4,
+   "tables": 0,
+   "cells": 0,
+   "spans": 0,
+   "nested": 0,
+   "fields": 22,
+   "chars": 6127,
+   "complexity": 30.1,
+   "source_dataset": "germany",
+   "key_fields": 15,
+   "page_sizes": [
+    {
+     "w": 1240,
+     "h": 1754
+    },
+    {
+     "w": 1240,
+     "h": 1754
+    },
+    {
+     "w": 1240,
+     "h": 1754
+    },
+    {
+     "w": 1240,
+     "h": 1754
+    }
+   ],
+   "seed": "477305514176918673"
+  },
+  {
+   "id": "de-insurance-22",
+   "source_id": "dataset-000142",
+   "family": "insurance",
+   "subtype": "policy_schedule",
+   "title": "Versicherungsschein – Reiseversicherung (Jahresvertrag)",
+   "lang": "de",
+   "template": "letter.din5008_classic",
+   "pages": 2,
+   "tables": 1,
+   "cells": 18,
+   "spans": 3,
+   "nested": 0,
+   "fields": 25,
+   "chars": 1963,
+   "complexity": 29.2,
+   "source_dataset": "bench_pool_de",
+   "key_fields": 23,
+   "page_sizes": [
+    {
+     "w": 1240,
+     "h": 1754
+    },
+    {
+     "w": 1240,
+     "h": 1754
+    }
+   ],
+   "seed": "3626168898326564139"
+  },
+  {
+   "id": "de-admin-letter-23",
+   "source_id": "germany-005152",
+   "family": "admin_letter",
+   "subtype": "fee_notice",
+   "title": "Gebührenbescheid 2026 – Abfallgebühren",
+   "lang": "de",
+   "template": "letter.international_minimal",
+   "pages": 2,
+   "tables": 2,
+   "cells": 28,
+   "spans": 0,
+   "nested": 0,
+   "fields": 41,
+   "chars": 2065,
+   "complexity": 29.0,
+   "source_dataset": "germany",
+   "key_fields": 33,
+   "page_sizes": [
+    {
+     "w": 1240,
+     "h": 1754
+    },
+    {
+     "w": 1240,
+     "h": 1754
+    }
+   ],
+   "seed": "12531651775332280743"
+  },
+  {
+   "id": "mixed-education-24",
+   "source_id": "dataset-000045",
+   "family": "education",
+   "subtype": "course_booking",
+   "title": "Anmeldebestätigung",
+   "lang": "mixed",
+   "template": "letter.international_minimal",
+   "pages": 1,
+   "tables": 1,
+   "cells": 14,
+   "spans": 3,
+   "nested": 0,
+   "fields": 30,
+   "chars": 2029,
+   "complexity": 27.6,
+   "source_dataset": "bench_pool_mixed",
+   "key_fields": 29,
+   "page_sizes": [
+    {
+     "w": 1240,
+     "h": 1754
+    }
+   ],
+   "seed": "12075647326764305106"
+  },
+  {
+   "id": "en-medical-25",
+   "source_id": "dataset-000295",
+   "family": "medical",
+   "subtype": "medical_invoice",
+   "title": "Private medical invoice",
+   "lang": "en",
+   "template": "letter.compact_dense",
+   "pages": 1,
+   "tables": 1,
+   "cells": 60,
+   "spans": 0,
+   "nested": 0,
+   "fields": 22,
+   "chars": 1951,
+   "complexity": 19.8,
+   "source_dataset": "bench_pool_en",
+   "key_fields": 20,
+   "page_sizes": [
+    {
+     "w": 1240,
+     "h": 1754
+    }
+   ],
+   "seed": "10580533720934754442"
+  },
+  {
+   "id": "de-employment-offer-26",
+   "source_id": "germany-003581",
+   "family": "employment_offer",
+   "subtype": "working_student",
+   "title": "Vertragsangebot – Werkstudent Controlling",
+   "lang": "de",
+   "template": "letter.compact_dense",
+   "pages": 2,
+   "tables": 0,
+   "cells": 0,
+   "spans": 0,
+   "nested": 0,
+   "fields": 36,
+   "chars": 2535,
+   "complexity": 16.4,
+   "source_dataset": "germany",
+   "key_fields": 31,
+   "page_sizes": [
+    {
+     "w": 1240,
+     "h": 1754
+    },
+    {
+     "w": 1240,
+     "h": 1754
+    }
+   ],
+   "seed": "2927589006177362244"
+  },
+  {
+   "id": "mixed-shop-notification-27",
+   "source_id": "smoke-000029",
+   "family": "shop_notification",
+   "subtype": "shipping_confirmation",
+   "title": "Your order is on its way",
+   "lang": "mixed",
+   "template": "web.account_print",
+   "pages": 1,
+   "tables": 1,
+   "cells": 8,
+   "spans": 0,
+   "nested": 0,
+   "fields": 22,
+   "chars": 942,
+   "complexity": 14.8,
+   "source_dataset": "smoke",
+   "key_fields": 18,
+   "page_sizes": [
+    {
+     "w": 1240,
+     "h": 1754
+    }
+   ],
+   "seed": "6368778133689282125"
+  },
+  {
+   "id": "en-business-letter-28",
+   "source_id": "germany-004734",
+   "family": "business_letter",
+   "subtype": "payment_reminder",
+   "title": "First demand for payment: invoice R-2023-0052",
+   "lang": "en",
+   "template": "letter.international_minimal",
+   "pages": 2,
+   "tables": 0,
+   "cells": 0,
+   "spans": 0,
+   "nested": 0,
+   "fields": 34,
+   "chars": 1254,
+   "complexity": 14.4,
+   "source_dataset": "germany",
+   "key_fields": 31,
+   "page_sizes": [
+    {
+     "w": 876,
+     "h": 1240
+    },
+    {
+     "w": 876,
+     "h": 1240
+    }
+   ],
+   "seed": "9065001283883845896"
+  },
+  {
+   "id": "de-shop-notification-29",
+   "source_id": "smoke-000014",
+   "family": "shop_notification",
+   "subtype": "shipping_confirmation",
+   "title": "Versandbestätigung",
+   "lang": "de",
+   "template": "web.shop_email",
+   "pages": 1,
+   "tables": 1,
+   "cells": 6,
+   "spans": 0,
+   "nested": 0,
+   "fields": 23,
+   "chars": 1053,
+   "complexity": 10.8,
+   "source_dataset": "smoke",
+   "key_fields": 21,
+   "page_sizes": [
+    {
+     "w": 1240,
+     "h": 1754
+    }
+   ],
+   "seed": "2582880180019256173"
+  },
+  {
+   "id": "de-termination-letter-30",
+   "source_id": "smoke-000022",
+   "family": "termination_letter",
+   "subtype": "employer_extraordinary",
+   "title": "Fristlose Kündigung Ihres Arbeitsverhältnisses, hilfsweise ordentliche Kündigung",
+   "lang": "de",
+   "template": "letter.modern_sidebar",
+   "pages": 1,
+   "tables": 0,
+   "cells": 0,
+   "spans": 0,
+   "nested": 0,
+   "fields": 20,
+   "chars": 1032,
+   "complexity": 5.3,
+   "source_dataset": "smoke",
+   "key_fields": 20,
+   "page_sizes": [
+    {
+     "w": 1240,
+     "h": 1754
+    }
+   ],
+   "seed": "6844241360565756487"
+  }
+ ]
+}

@@ -1,0 +1,472 @@
+[
+ {
+  "name": "issuer.name",
+  "text": "Event-Catering Sager",
+  "type": "text"
+ },
+ {
+  "name": "issuer.phone",
+  "text": "+49 351 099897",
+  "type": "phone"
+ },
+ {
+  "name": "issuer.email",
+  "text": "office@sager.example.net",
+  "type": "email"
+ },
+ {
+  "name": "issuer.website",
+  "text": "www.sager.example.net",
+  "type": "url"
+ },
+ {
+  "name": "issuer.street",
+  "text": "Kabusplatz 95",
+  "type": "text"
+ },
+ {
+  "name": "issuer.postal_code",
+  "text": "01904",
+  "type": "postal_code"
+ },
+ {
+  "name": "issuer.city",
+  "text": "Neukirch/Lausitz",
+  "type": "text"
+ },
+ {
+  "name": "recipient.name",
+  "text": "Facility Services Klaus-D. Thanel",
+  "type": "text"
+ },
+ {
+  "name": "recipient.contact",
+  "text": "Fabian Stern",
+  "type": "text"
+ },
+ {
+  "name": "recipient.street",
+  "text": "Fiebigplatz 116",
+  "type": "text"
+ },
+ {
+  "name": "recipient.postal_code",
+  "text": "86980",
+  "type": "postal_code"
+ },
+ {
+  "name": "recipient.city",
+  "text": "Ingenried",
+  "type": "text"
+ },
+ {
+  "name": "order.number",
+  "text": "2023-0811",
+  "type": "text"
+ },
+ {
+  "name": "order.date",
+  "text": "21 June 2023",
+  "type": "date"
+ },
+ {
+  "name": "order.customer_number",
+  "text": "99509",
+  "type": "text"
+ },
+ {
+  "name": "order.customer_order",
+  "text": "PO-54623",
+  "type": "text"
+ },
+ {
+  "name": "items.1.description",
+  "text": "Coffee and tea in flasks (per litre)",
+  "type": "text"
+ },
+ {
+  "name": "items.1.unit",
+  "text": "litre",
+  "type": "unit"
+ },
+ {
+  "name": "items.1.unit_price",
+  "text": "6.79",
+  "type": "money"
+ },
+ {
+  "name": "items.1.total",
+  "text": "81.48",
+  "type": "money"
+ },
+ {
+  "name": "items.2.description",
+  "text": "Dessert selection (per person)",
+  "type": "text"
+ },
+ {
+  "name": "items.2.unit",
+  "text": "pc.",
+  "type": "unit"
+ },
+ {
+  "name": "items.2.unit_price",
+  "text": "9.48",
+  "type": "money"
+ },
+ {
+  "name": "items.2.total",
+  "text": "445.56",
+  "type": "money"
+ },
+ {
+  "name": "items.3.description",
+  "text": "Soft drinks package (per person)",
+  "type": "text"
+ },
+ {
+  "name": "items.3.unit_price",
+  "text": "4.99",
+  "type": "money"
+ },
+ {
+  "name": "items.3.vat_rate",
+  "text": "19%",
+  "type": "percent"
+ },
+ {
+  "name": "items.3.total",
+  "text": "314.37",
+  "type": "money"
+ },
+ {
+  "name": "items.4.description",
+  "text": "Finger food buffet (per person)",
+  "type": "text"
+ },
+ {
+  "name": "items.4.unit_price",
+  "text": "25.90",
+  "type": "money"
+ },
+ {
+  "name": "items.4.total",
+  "text": "1,372.70",
+  "type": "money"
+ },
+ {
+  "name": "items.5.description",
+  "text": "Hot lunch buffet (per person)",
+  "type": "text"
+ },
+ {
+  "name": "items.5.unit_price",
+  "text": "17.99",
+  "type": "money"
+ },
+ {
+  "name": "items.5.total",
+  "text": "413.77",
+  "type": "money"
+ },
+ {
+  "name": "items.6.description",
+  "text": "Crockery and cutlery hire",
+  "type": "text"
+ },
+ {
+  "name": "items.6.unit",
+  "text": "flat",
+  "type": "unit"
+ },
+ {
+  "name": "items.6.unit_price",
+  "text": "100.00",
+  "type": "money"
+ },
+ {
+  "name": "items.7.description",
+  "text": "Delivery and collection",
+  "type": "text"
+ },
+ {
+  "name": "items.7.unit_price",
+  "text": "91.00",
+  "type": "money"
+ },
+ {
+  "name": "items.8.description",
+  "text": "Service staff",
+  "type": "text"
+ },
+ {
+  "name": "items.8.quantity",
+  "text": "12.5",
+  "type": "decimal"
+ },
+ {
+  "name": "items.8.unit_price",
+  "text": "44.95",
+  "type": "money"
+ },
+ {
+  "name": "items.8.discount",
+  "text": "20%",
+  "type": "percent"
+ },
+ {
+  "name": "items.8.total",
+  "text": "449.50",
+  "type": "money"
+ },
+ {
+  "name": "items.9.unit_price",
+  "text": "10.00",
+  "type": "money"
+ },
+ {
+  "name": "items.9.total",
+  "text": "110.00",
+  "type": "money"
+ },
+ {
+  "name": "items.10.quantity",
+  "text": "143",
+  "type": "decimal"
+ },
+ {
+  "name": "items.10.unit_price",
+  "text": "6.99",
+  "type": "money"
+ },
+ {
+  "name": "items.10.discount",
+  "text": "10%",
+  "type": "percent"
+ },
+ {
+  "name": "items.10.total",
+  "text": "899.61",
+  "type": "money"
+ },
+ {
+  "name": "items.11.total",
+  "text": "64.87",
+  "type": "money"
+ },
+ {
+  "name": "items.12.unit_price",
+  "text": "29.61",
+  "type": "money"
+ },
+ {
+  "name": "items.12.total",
+  "text": "829.08",
+  "type": "money"
+ },
+ {
+  "name": "items.13.unit_price",
+  "text": "18.37",
+  "type": "money"
+ },
+ {
+  "name": "items.13.total",
+  "text": "181.86",
+  "type": "money"
+ },
+ {
+  "name": "items.14.unit_price",
+  "text": "141.23",
+  "type": "money"
+ },
+ {
+  "name": "items.15.unit_price",
+  "text": "86.00",
+  "type": "money"
+ },
+ {
+  "name": "items.16.unit_price",
+  "text": "41.99",
+  "type": "money"
+ },
+ {
+  "name": "items.16.total",
+  "text": "167.96",
+  "type": "money"
+ },
+ {
+  "name": "items.17.unit_price",
+  "text": "6.95",
+  "type": "money"
+ },
+ {
+  "name": "items.17.total",
+  "text": "77.84",
+  "type": "money"
+ },
+ {
+  "name": "items.18.unit_price",
+  "text": "6.50",
+  "type": "money"
+ },
+ {
+  "name": "items.18.total",
+  "text": "481.00",
+  "type": "money"
+ },
+ {
+  "name": "items.19.unit_price",
+  "text": "8.00",
+  "type": "money"
+ },
+ {
+  "name": "items.19.total",
+  "text": "128.00",
+  "type": "money"
+ },
+ {
+  "name": "items.20.quantity",
+  "text": "142",
+  "type": "decimal"
+ },
+ {
+  "name": "items.20.unit_price",
+  "text": "16.62",
+  "type": "money"
+ },
+ {
+  "name": "items.20.total",
+  "text": "2,360.04",
+  "type": "money"
+ },
+ {
+  "name": "items.21.unit_price",
+  "text": "29.99",
+  "type": "money"
+ },
+ {
+  "name": "items.21.total",
+  "text": "1,199.60",
+  "type": "money"
+ },
+ {
+  "name": "items.22.unit_price",
+  "text": "216.00",
+  "type": "money"
+ },
+ {
+  "name": "items.23.unit_price",
+  "text": "62.00",
+  "type": "money"
+ },
+ {
+  "name": "items.24.unit_price",
+  "text": "42.90",
+  "type": "money"
+ },
+ {
+  "name": "items.24.total",
+  "text": "407.55",
+  "type": "money"
+ },
+ {
+  "name": "items.25.unit_price",
+  "text": "6.00",
+  "type": "money"
+ },
+ {
+  "name": "items.25.total",
+  "text": "66.00",
+  "type": "money"
+ },
+ {
+  "name": "items.26.unit_price",
+  "text": "5.99",
+  "type": "money"
+ },
+ {
+  "name": "items.26.total",
+  "text": "371.38",
+  "type": "money"
+ },
+ {
+  "name": "items.27.unit_price",
+  "text": "5.90",
+  "type": "money"
+ },
+ {
+  "name": "items.27.total",
+  "text": "106.20",
+  "type": "money"
+ },
+ {
+  "name": "items.28.unit_price",
+  "text": "26.79",
+  "type": "money"
+ },
+ {
+  "name": "items.28.total",
+  "text": "455.43",
+  "type": "money"
+ },
+ {
+  "name": "totals.net",
+  "text": "EUR 11,680.03",
+  "type": "money"
+ },
+ {
+  "name": "totals.tax.19",
+  "text": "EUR 443.59",
+  "type": "money"
+ },
+ {
+  "name": "totals.tax.7",
+  "text": "EUR 654.17",
+  "type": "money"
+ },
+ {
+  "name": "totals.gross",
+  "text": "EUR 12,777.79",
+  "type": "money"
+ },
+ {
+  "name": "order.delivery_date",
+  "text": "CW 26/2023",
+  "type": "date"
+ },
+ {
+  "name": "order.incoterm",
+  "text": "DDP Ingenried (Incoterms® 2020)",
+  "type": "enum"
+ },
+ {
+  "name": "payment.terms_text",
+  "text": "net 30 days",
+  "type": "enum"
+ },
+ {
+  "name": "signer.name",
+  "text": "Sibilla Sager",
+  "type": "text"
+ },
+ {
+  "name": "issuer.bank_name",
+  "text": "Rosen Spar- und Kreditbank",
+  "type": "text"
+ },
+ {
+  "name": "issuer.iban",
+  "text": "DE90 7542 0147 6588 2617 79",
+  "type": "iban"
+ },
+ {
+  "name": "issuer.bic",
+  "text": "ROSEDEI0XXX",
+  "type": "bic"
+ },
+ {
+  "name": "issuer.vat_id",
+  "text": "DE525420929",
+  "type": "vat_id"
+ }
+]

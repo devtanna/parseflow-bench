@@ -1,0 +1,92 @@
+[
+ {
+  "name": "issuer.name",
+  "text": "Wohnideen Freudenberger",
+  "type": "text"
+ },
+ {
+  "name": "issuer.phone",
+  "text": "030/0450446",
+  "type": "phone"
+ },
+ {
+  "name": "issuer.email",
+  "text": "mail@wohnideen-freudenberger.example.com",
+  "type": "email"
+ },
+ {
+  "name": "issuer.website",
+  "text": "www.wohnideen-freudenberger.example.com",
+  "type": "url"
+ },
+ {
+  "name": "order.number",
+  "text": "B202313846",
+  "type": "text"
+ },
+ {
+  "name": "order.date",
+  "text": "31.08.2023",
+  "type": "date"
+ },
+ {
+  "name": "shipping.carrier",
+  "text": "Express-Ring",
+  "type": "text"
+ },
+ {
+  "name": "shipping.tracking.1",
+  "text": "ER8923-283559",
+  "type": "text"
+ },
+ {
+  "name": "shipping.tracking.2",
+  "text": "ER3548-569438",
+  "type": "text"
+ },
+ {
+  "name": "shipping.eta",
+  "text": "01.09.2023 – 04.09.2023",
+  "type": "date_range"
+ },
+ {
+  "name": "notification.items.1.description",
+  "text": "Gusseisenpfanne 28 cm",
+  "type": "text"
+ },
+ {
+  "name": "notification.items.2.description",
+  "text": "Geschirrtücher, 2er-Set",
+  "type": "text"
+ },
+ {
+  "name": "notification.items.3.description",
+  "text": "Tischleuchte mit Stoffschirm",
+  "type": "text"
+ },
+ {
+  "name": "issuer.street",
+  "text": "Ruppersbergerstraße 56",
+  "type": "text"
+ },
+ {
+  "name": "issuer.postal_code",
+  "text": "16259",
+  "type": "postal_code"
+ },
+ {
+  "name": "issuer.city",
+  "text": "Oderaue",
+  "type": "text"
+ },
+ {
+  "name": "issuer.owner",
+  "text": "Süleyman Freudenberger",
+  "type": "text"
+ },
+ {
+  "name": "issuer.vat_id",
+  "text": "DE458754089",
+  "type": "vat_id"
+ }
+]

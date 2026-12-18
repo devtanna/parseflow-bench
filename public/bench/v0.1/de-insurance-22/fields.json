@@ -1,0 +1,117 @@
+[
+ {
+  "name": "issuer.name",
+  "text": "Assekuranz Barkholz AG",
+  "type": "text"
+ },
+ {
+  "name": "issuer.phone",
+  "text": "0228 082414-0",
+  "type": "phone"
+ },
+ {
+  "name": "issuer.email",
+  "text": "office@assekuranz-barkholz.example",
+  "type": "email"
+ },
+ {
+  "name": "issuer.website",
+  "text": "www.assekuranz-barkholz.example",
+  "type": "url"
+ },
+ {
+  "name": "issuer.street",
+  "text": "Kästergasse 29",
+  "type": "text"
+ },
+ {
+  "name": "issuer.postal_code",
+  "text": "53113",
+  "type": "postal_code"
+ },
+ {
+  "name": "issuer.city",
+  "text": "Bonn",
+  "type": "text"
+ },
+ {
+  "name": "recipient.name",
+  "text": "Vinko Kade",
+  "type": "text"
+ },
+ {
+  "name": "recipient.street",
+  "text": "Marieluise-Mosemann-Gasse 25",
+  "type": "text"
+ },
+ {
+  "name": "recipient.postal_code",
+  "text": "04319",
+  "type": "postal_code"
+ },
+ {
+  "name": "recipient.city",
+  "text": "Leipzig",
+  "type": "text"
+ },
+ {
+  "name": "insurance.policy_number",
+  "text": "RV-87-332168-7",
+  "type": "text"
+ },
+ {
+  "name": "letter.date",
+  "text": "26.04.2024",
+  "type": "date"
+ },
+ {
+  "name": "insurance.start",
+  "text": "01.05.2024",
+  "type": "date"
+ },
+ {
+  "name": "insurance.instalment_gross",
+  "text": "205,74 EUR",
+  "type": "money"
+ },
+ {
+  "name": "insurance.first_debit",
+  "text": "12.05.2024",
+  "type": "date"
+ },
+ {
+  "name": "signer.name",
+  "text": "Jenny Säuberlich",
+  "type": "text"
+ },
+ {
+  "name": "issuer.board",
+  "text": "Albertine Barkholz",
+  "type": "list"
+ },
+ {
+  "name": "issuer.supervisory_chair",
+  "text": "Jay Taylor",
+  "type": "text"
+ },
+ {
+  "name": "issuer.register_court",
+  "text": "Amtsgericht Düsseldorf",
+  "type": "text"
+ },
+ {
+  "name": "issuer.register_number",
+  "text": "HRB 52343",
+  "type": "text"
+ },
+ {
+  "name": "issuer.vat_id",
+  "text": "DE129450307",
+  "type": "vat_id"
+ },
+ {
+  "name": "issuer.tax_number",
+  "text": "126/9040/7222",
+  "type": "text"
+ }
+]

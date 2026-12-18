@@ -1,0 +1,102 @@
+[
+ {
+  "name": "issuer.name",
+  "text": "Praxis Dr. med. Gerda Krein",
+  "type": "text"
+ },
+ {
+  "name": "issuer.phone",
+  "text": "0731 089792",
+  "type": "phone"
+ },
+ {
+  "name": "issuer.email",
+  "text": "praxis@praxis-krein.example.org",
+  "type": "email"
+ },
+ {
+  "name": "issuer.website",
+  "text": "www.praxis-krein.example.org",
+  "type": "url"
+ },
+ {
+  "name": "issuer.street",
+  "text": "Fliegnerweg 29",
+  "type": "text"
+ },
+ {
+  "name": "issuer.postal_code",
+  "text": "88499",
+  "type": "postal_code"
+ },
+ {
+  "name": "issuer.city",
+  "text": "Altheim",
+  "type": "text"
+ },
+ {
+  "name": "recipient.name",
+  "text": "Güçlüer Zengin",
+  "type": "text"
+ },
+ {
+  "name": "recipient.street",
+  "text": "Wanda-Gotthard-Ring 126",
+  "type": "text"
+ },
+ {
+  "name": "recipient.postal_code",
+  "text": "18146",
+  "type": "postal_code"
+ },
+ {
+  "name": "recipient.city",
+  "text": "Rostock",
+  "type": "text"
+ },
+ {
+  "name": "medical.document_number",
+  "text": "2024-95036",
+  "type": "text"
+ },
+ {
+  "name": "letter.date",
+  "text": "10.04.2024",
+  "type": "date"
+ },
+ {
+  "name": "medical.diagnosis",
+  "text": "M54.5 Low back pain; Z00.0 General examination",
+  "type": "text"
+ },
+ {
+  "name": "medical.total",
+  "text": "128,99 €",
+  "type": "money"
+ },
+ {
+  "name": "medical.due_date",
+  "text": "10.05.2024",
+  "type": "date"
+ },
+ {
+  "name": "signer.name",
+  "text": "Dr. med. Gerda Krein",
+  "type": "text"
+ },
+ {
+  "name": "issuer.bank_name",
+  "text": "Bankhaus Butte & Co.",
+  "type": "text"
+ },
+ {
+  "name": "issuer.iban",
+  "text": "DE16 3882 6852 7583 3559 79",
+  "type": "iban"
+ },
+ {
+  "name": "issuer.bic",
+  "text": "BUTTDEB0XXX",
+  "type": "bic"
+ }
+]

@@ -1,0 +1,612 @@
+[
+ {
+  "name": "issuer.name",
+  "text": "Nora Office Direct GmbH",
+  "type": "text"
+ },
+ {
+  "name": "issuer.phone",
+  "text": "+49 345 003936",
+  "type": "phone"
+ },
+ {
+  "name": "issuer.fax",
+  "text": "+49 345 003932",
+  "type": "phone"
+ },
+ {
+  "name": "issuer.email",
+  "text": "mail@nora-office-direct.example.org",
+  "type": "email"
+ },
+ {
+  "name": "issuer.website",
+  "text": "www.nora-office-direct.example.org",
+  "type": "url"
+ },
+ {
+  "name": "issuer.street",
+  "text": "Schlosserstr. 91b",
+  "type": "text"
+ },
+ {
+  "name": "issuer.postal_code",
+  "text": "06463",
+  "type": "postal_code"
+ },
+ {
+  "name": "issuer.city",
+  "text": "Reinstedt",
+  "type": "text"
+ },
+ {
+  "name": "recipient.name",
+  "text": "Glas- und Gebäudereinigung Liebelt GmbH",
+  "type": "text"
+ },
+ {
+  "name": "recipient.street",
+  "text": "Rüdiger-Steuer-Straße 121",
+  "type": "text"
+ },
+ {
+  "name": "recipient.postal_code",
+  "text": "33659",
+  "type": "postal_code"
+ },
+ {
+  "name": "recipient.city",
+  "text": "Bielefeld",
+  "type": "text"
+ },
+ {
+  "name": "credit.date",
+  "text": "June 2, 2023",
+  "type": "date"
+ },
+ {
+  "name": "credit.original_number",
+  "text": "RE-23-03573",
+  "type": "text"
+ },
+ {
+  "name": "credit.original_date",
+  "text": "May 31, 2023",
+  "type": "date"
+ },
+ {
+  "name": "credit.customer_number",
+  "text": "403 272",
+  "type": "text"
+ },
+ {
+  "name": "credit.number",
+  "text": "KR-2023-0636",
+  "type": "text"
+ },
+ {
+  "name": "items.1.sku",
+  "text": "320358",
+  "type": "text"
+ },
+ {
+  "name": "items.1.description",
+  "text": "DL window envelopes, self-seal (1,000)",
+  "type": "text"
+ },
+ {
+  "name": "items.1.unit",
+  "text": "units",
+  "type": "unit"
+ },
+ {
+  "name": "items.1.unit_price",
+  "text": "27.00",
+  "type": "money"
+ },
+ {
+  "name": "items.1.vat_rate",
+  "text": "19%",
+  "type": "percent"
+ },
+ {
+  "name": "items.1.total",
+  "text": "-27.00",
+  "type": "money"
+ },
+ {
+  "name": "items.2.sku",
+  "text": "659208",
+  "type": "text"
+ },
+ {
+  "name": "items.2.description",
+  "text": "Ergonomic desk chair, mesh back",
+  "type": "text"
+ },
+ {
+  "name": "items.2.unit_price",
+  "text": "411.90",
+  "type": "money"
+ },
+ {
+  "name": "items.2.total",
+  "text": "-411.90",
+  "type": "money"
+ },
+ {
+  "name": "items.3.sku",
+  "text": "700163",
+  "type": "text"
+ },
+ {
+  "name": "items.3.description",
+  "text": "Coffee beans crema, 1 kg",
+  "type": "text"
+ },
+ {
+  "name": "items.3.unit_price",
+  "text": "15.90",
+  "type": "money"
+ },
+ {
+  "name": "items.3.total",
+  "text": "-31.80",
+  "type": "money"
+ },
+ {
+  "name": "items.4.sku",
+  "text": "676810",
+  "type": "text"
+ },
+ {
+  "name": "items.4.description",
+  "text": "Whiteboard markers, 4 colours",
+  "type": "text"
+ },
+ {
+  "name": "items.4.unit",
+  "text": "set",
+  "type": "unit"
+ },
+ {
+  "name": "items.4.unit_price",
+  "text": "8.95",
+  "type": "money"
+ },
+ {
+  "name": "items.4.total",
+  "text": "-8.95",
+  "type": "money"
+ },
+ {
+  "name": "items.5.sku",
+  "text": "972732",
+  "type": "text"
+ },
+ {
+  "name": "items.5.description",
+  "text": "Black toner, compatible, approx. 3,000 pages",
+  "type": "text"
+ },
+ {
+  "name": "items.5.unit_price",
+  "text": "63.00",
+  "type": "money"
+ },
+ {
+  "name": "items.5.total",
+  "text": "-126.00",
+  "type": "money"
+ },
+ {
+  "name": "items.6.sku",
+  "text": "875440",
+  "type": "text"
+ },
+ {
+  "name": "items.6.description",
+  "text": "Laminating pouches A4, 125 mic (100)",
+  "type": "text"
+ },
+ {
+  "name": "items.6.unit_price",
+  "text": "16.00",
+  "type": "money"
+ },
+ {
+  "name": "items.6.total",
+  "text": "-64.00",
+  "type": "money"
+ },
+ {
+  "name": "items.7.sku",
+  "text": "844959",
+  "type": "text"
+ },
+ {
+  "name": "items.7.description",
+  "text": "Sticky notes 76 x 76 mm, yellow (12 pads)",
+  "type": "text"
+ },
+ {
+  "name": "items.7.quantity",
+  "text": "-14",
+  "type": "decimal"
+ },
+ {
+  "name": "items.7.unit_price",
+  "text": "8.21",
+  "type": "money"
+ },
+ {
+  "name": "items.7.total",
+  "text": "-114.94",
+  "type": "money"
+ },
+ {
+  "name": "items.8.sku",
+  "text": "679432",
+  "type": "text"
+ },
+ {
+  "name": "items.8.description",
+  "text": "Lever arch file A4, 80 mm, blue",
+  "type": "text"
+ },
+ {
+  "name": "items.8.quantity",
+  "text": "-44",
+  "type": "decimal"
+ },
+ {
+  "name": "items.8.unit_price",
+  "text": "2.99",
+  "type": "money"
+ },
+ {
+  "name": "items.8.total",
+  "text": "-131.56",
+  "type": "money"
+ },
+ {
+  "name": "items.9.sku",
+  "text": "149735",
+  "type": "text"
+ },
+ {
+  "name": "items.9.description",
+  "text": "Workstation starter kit",
+  "type": "text"
+ },
+ {
+  "name": "items.9.components.1",
+  "text": "Desk pad",
+  "type": "object"
+ },
+ {
+  "name": "items.9.components.2",
+  "text": "Hole punch",
+  "type": "object"
+ },
+ {
+  "name": "items.9.components.3",
+  "text": "Stapler",
+  "type": "object"
+ },
+ {
+  "name": "items.9.components.4",
+  "text": "Ballpoint pens",
+  "type": "object"
+ },
+ {
+  "name": "items.9.unit_price",
+  "text": "45.00",
+  "type": "money"
+ },
+ {
+  "name": "items.9.total",
+  "text": "-90.00",
+  "type": "money"
+ },
+ {
+  "name": "items.10.sku",
+  "text": "856165",
+  "type": "text"
+ },
+ {
+  "name": "items.10.description",
+  "text": "Copy paper A4, 80 gsm, 500 sheets",
+  "type": "text"
+ },
+ {
+  "name": "items.10.quantity",
+  "text": "-47",
+  "type": "decimal"
+ },
+ {
+  "name": "items.10.unit_price",
+  "text": "4.95",
+  "type": "money"
+ },
+ {
+  "name": "items.10.total",
+  "text": "-232.65",
+  "type": "money"
+ },
+ {
+  "name": "items.11.sku",
+  "text": "115501",
+  "type": "text"
+ },
+ {
+  "name": "items.11.description",
+  "text": "Office first-aid kit (DIN 13157)",
+  "type": "text"
+ },
+ {
+  "name": "items.11.components.1",
+  "text": "Dressing packs",
+  "type": "object"
+ },
+ {
+  "name": "items.11.components.2",
+  "text": "Plaster strips",
+  "type": "object"
+ },
+ {
+  "name": "items.11.components.3",
+  "text": "Rescue blanket",
+  "type": "object"
+ },
+ {
+  "name": "items.11.components.4",
+  "text": "Disposable gloves",
+  "type": "object"
+ },
+ {
+  "name": "items.11.unit_price",
+  "text": "45.62",
+  "type": "money"
+ },
+ {
+  "name": "items.11.total",
+  "text": "-45.62",
+  "type": "money"
+ },
+ {
+  "name": "items.12.sku",
+  "text": "247726",
+  "type": "text"
+ },
+ {
+  "name": "items.12.description",
+  "text": "Ballpoint pens, retractable, black (pack of 10)",
+  "type": "text"
+ },
+ {
+  "name": "items.12.quantity",
+  "text": "-10",
+  "type": "decimal"
+ },
+ {
+  "name": "items.12.unit_price",
+  "text": "6.99",
+  "type": "money"
+ },
+ {
+  "name": "items.12.total",
+  "text": "-69.90",
+  "type": "money"
+ },
+ {
+  "name": "items.13.sku",
+  "text": "355081",
+  "type": "text"
+ },
+ {
+  "name": "items.13.description",
+  "text": "Facilitation case, fully equipped",
+  "type": "text"
+ },
+ {
+  "name": "items.13.components.1",
+  "text": "Facilitation cards, assorted",
+  "type": "object"
+ },
+ {
+  "name": "items.13.components.2",
+  "text": "Pin board pins",
+  "type": "object"
+ },
+ {
+  "name": "items.13.components.3",
+  "text": "Facilitation markers",
+  "type": "object"
+ },
+ {
+  "name": "items.13.components.4",
+  "text": "Sticky dots",
+  "type": "object"
+ },
+ {
+  "name": "items.13.unit_price",
+  "text": "124.00",
+  "type": "money"
+ },
+ {
+  "name": "items.13.total",
+  "text": "-124.00",
+  "type": "money"
+ },
+ {
+  "name": "items.14.sku",
+  "text": "484297",
+  "type": "text"
+ },
+ {
+  "name": "items.14.description",
+  "text": "Project management handbook (hardcover)",
+  "type": "text"
+ },
+ {
+  "name": "items.14.unit_price",
+  "text": "38.50",
+  "type": "money"
+ },
+ {
+  "name": "items.14.total",
+  "text": "-154.00",
+  "type": "money"
+ },
+ {
+  "name": "items.15.sku",
+  "text": "759732",
+  "type": "text"
+ },
+ {
+  "name": "items.15.unit_price",
+  "text": "19.05",
+  "type": "money"
+ },
+ {
+  "name": "items.15.total",
+  "text": "-38.10",
+  "type": "money"
+ },
+ {
+  "name": "items.16.sku",
+  "text": "676451",
+  "type": "text"
+ },
+ {
+  "name": "items.16.unit_price",
+  "text": "488.90",
+  "type": "money"
+ },
+ {
+  "name": "items.16.total",
+  "text": "-977.80",
+  "type": "money"
+ },
+ {
+  "name": "items.17.sku",
+  "text": "882088",
+  "type": "text"
+ },
+ {
+  "name": "items.17.total",
+  "text": "-15.90",
+  "type": "money"
+ },
+ {
+  "name": "items.18.sku",
+  "text": "726369",
+  "type": "text"
+ },
+ {
+  "name": "items.18.unit_price",
+  "text": "5.32",
+  "type": "money"
+ },
+ {
+  "name": "items.18.total",
+  "text": "-26.60",
+  "type": "money"
+ },
+ {
+  "name": "items.19.sku",
+  "text": "715576",
+  "type": "text"
+ },
+ {
+  "name": "items.19.unit_price",
+  "text": "24.99",
+  "type": "money"
+ },
+ {
+  "name": "items.19.total",
+  "text": "-24.99",
+  "type": "money"
+ },
+ {
+  "name": "items.20.sku",
+  "text": "713644",
+  "type": "text"
+ },
+ {
+  "name": "items.20.total",
+  "text": "-32.00",
+  "type": "money"
+ },
+ {
+  "name": "totals.line_sum",
+  "text": "-2,747.71 EUR",
+  "type": "money"
+ },
+ {
+  "name": "totals.allowance.1",
+  "text": "-5.90 EUR",
+  "type": "money"
+ },
+ {
+  "name": "totals.allowance.1.rate.19",
+  "text": "-5.47 EUR",
+  "type": "money"
+ },
+ {
+  "name": "totals.allowance.1.rate.7",
+  "text": "-0.43 EUR",
+  "type": "money"
+ },
+ {
+  "name": "totals.net",
+  "text": "-2,753.61 EUR",
+  "type": "money"
+ },
+ {
+  "name": "totals.tax.19",
+  "text": "-484.78 EUR",
+  "type": "money"
+ },
+ {
+  "name": "totals.tax.7",
+  "text": "-14.15 EUR",
+  "type": "money"
+ },
+ {
+  "name": "totals.gross",
+  "text": "-3,252.54 EUR",
+  "type": "money"
+ },
+ {
+  "name": "payment.refund_amount",
+  "text": "3,252.54 EUR",
+  "type": "money"
+ },
+ {
+  "name": "signer.name",
+  "text": "Gereon Meister",
+  "type": "text"
+ },
+ {
+  "name": "issuer.managing_directors",
+  "text": "Gretchen Roht",
+  "type": "list"
+ },
+ {
+  "name": "issuer.register_court",
+  "text": "Amtsgericht Stendal",
+  "type": "text"
+ },
+ {
+  "name": "issuer.register_number",
+  "text": "HRB 87716",
+  "type": "text"
+ },
+ {
+  "name": "issuer.vat_id",
+  "text": "DE564517450",
+  "type": "vat_id"
+ }
+]

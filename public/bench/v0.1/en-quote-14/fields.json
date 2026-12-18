@@ -1,0 +1,332 @@
+[
+ {
+  "name": "issuer.name",
+  "text": "Guven GmbH",
+  "type": "text"
+ },
+ {
+  "name": "issuer.phone",
+  "text": "0345/087288-0",
+  "type": "phone"
+ },
+ {
+  "name": "issuer.email",
+  "text": "mail@guven.example.org",
+  "type": "email"
+ },
+ {
+  "name": "issuer.website",
+  "text": "www.guven.example.org",
+  "type": "url"
+ },
+ {
+  "name": "issuer.street",
+  "text": "Sylvia-Carsten-Allee 22",
+  "type": "text"
+ },
+ {
+  "name": "issuer.postal_code",
+  "text": "07768",
+  "type": "postal_code"
+ },
+ {
+  "name": "issuer.city",
+  "text": "Kahla",
+  "type": "text"
+ },
+ {
+  "name": "recipient.name",
+  "text": "Vera Aumann",
+  "type": "text"
+ },
+ {
+  "name": "recipient.contact",
+  "text": "Roberto Meyer",
+  "type": "text"
+ },
+ {
+  "name": "recipient.street",
+  "text": "Helge-Schleich-Allee 127",
+  "type": "text"
+ },
+ {
+  "name": "recipient.postal_code",
+  "text": "55122",
+  "type": "postal_code"
+ },
+ {
+  "name": "recipient.city",
+  "text": "Mainz",
+  "type": "text"
+ },
+ {
+  "name": "quote.number",
+  "text": "AN-01105",
+  "type": "text"
+ },
+ {
+  "name": "quote.date",
+  "text": "04.12.2024",
+  "type": "date"
+ },
+ {
+  "name": "quote.inquiry_date",
+  "text": "18.11.2024",
+  "type": "date"
+ },
+ {
+  "name": "items.1.description",
+  "text": "Requirements workshop (remote)",
+  "type": "text"
+ },
+ {
+  "name": "items.1.unit",
+  "text": "days",
+  "type": "unit"
+ },
+ {
+  "name": "items.1.unit_price",
+  "text": "1.570,00 €",
+  "type": "money"
+ },
+ {
+  "name": "items.1.vat_rate",
+  "text": "19 %",
+  "type": "percent"
+ },
+ {
+  "name": "items.2.description",
+  "text": "Legacy data migration",
+  "type": "text"
+ },
+ {
+  "name": "items.2.unit",
+  "text": "lump sum",
+  "type": "unit"
+ },
+ {
+  "name": "items.2.unit_price",
+  "text": "845,00 €",
+  "type": "money"
+ },
+ {
+  "name": "items.3.description",
+  "text": "Code review and documentation",
+  "type": "text"
+ },
+ {
+  "name": "items.3.unit_price",
+  "text": "103,00 €",
+  "type": "money"
+ },
+ {
+  "name": "items.3.total",
+  "text": "206,00 €",
+  "type": "money"
+ },
+ {
+  "name": "items.4.description",
+  "text": "Web application penetration test",
+  "type": "text"
+ },
+ {
+  "name": "items.4.unit_price",
+  "text": "1.540,00 €",
+  "type": "money"
+ },
+ {
+  "name": "items.4.total",
+  "text": "3.080,00 €",
+  "type": "money"
+ },
+ {
+  "name": "items.5.description",
+  "text": "Project management software licence (12 months)",
+  "type": "text"
+ },
+ {
+  "name": "items.5.unit",
+  "text": "licence",
+  "type": "unit"
+ },
+ {
+  "name": "items.5.unit_price",
+  "text": "49,95 €",
+  "type": "money"
+ },
+ {
+  "name": "items.5.total",
+  "text": "599,40 €",
+  "type": "money"
+ },
+ {
+  "name": "items.6.description",
+  "text": "Consulting services – senior consultant",
+  "type": "text"
+ },
+ {
+  "name": "items.6.quantity",
+  "text": "28,5",
+  "type": "decimal"
+ },
+ {
+  "name": "items.6.unit_price",
+  "text": "123,47 €",
+  "type": "money"
+ },
+ {
+  "name": "items.6.total",
+  "text": "3.518,90 €",
+  "type": "money"
+ },
+ {
+  "name": "items.7.description",
+  "text": "On-call support (weekend)",
+  "type": "text"
+ },
+ {
+  "name": "items.7.unit_price",
+  "text": "320,00 €",
+  "type": "money"
+ },
+ {
+  "name": "items.8.description",
+  "text": "Setup of user accounts and permissions",
+  "type": "text"
+ },
+ {
+  "name": "items.8.unit_price",
+  "text": "399,00 €",
+  "type": "money"
+ },
+ {
+  "name": "items.9.description",
+  "text": "Staff training (group up to 8)",
+  "type": "text"
+ },
+ {
+  "name": "items.9.unit_price",
+  "text": "1.090,00 €",
+  "type": "money"
+ },
+ {
+  "name": "items.10.description",
+  "text": "Project management",
+  "type": "text"
+ },
+ {
+  "name": "items.10.quantity",
+  "text": "3,5",
+  "type": "decimal"
+ },
+ {
+  "name": "items.10.unit_price",
+  "text": "145,00 €",
+  "type": "money"
+ },
+ {
+  "name": "items.10.total",
+  "text": "507,50 €",
+  "type": "money"
+ },
+ {
+  "name": "items.11.description",
+  "text": "Server infrastructure maintenance fee",
+  "type": "text"
+ },
+ {
+  "name": "items.11.unit",
+  "text": "month",
+  "type": "unit"
+ },
+ {
+  "name": "items.11.unit_price",
+  "text": "528,00 €",
+  "type": "money"
+ },
+ {
+  "name": "items.12.description",
+  "text": "Software development (backend)",
+  "type": "text"
+ },
+ {
+  "name": "items.12.unit_price",
+  "text": "137,00 €",
+  "type": "money"
+ },
+ {
+  "name": "items.12.total",
+  "text": "548,00 €",
+  "type": "money"
+ },
+ {
+  "name": "totals.net",
+  "text": "13.211,80 €",
+  "type": "money"
+ },
+ {
+  "name": "totals.tax.19",
+  "text": "2.510,24 €",
+  "type": "money"
+ },
+ {
+  "name": "totals.gross",
+  "text": "15.722,04 €",
+  "type": "money"
+ },
+ {
+  "name": "quote.lead_time_weeks",
+  "text": "approx. 2–3 weeks after order",
+  "type": "object"
+ },
+ {
+  "name": "quote.valid_until",
+  "text": "25.12.2024",
+  "type": "date"
+ },
+ {
+  "name": "signer.name",
+  "text": "Sibille Girschner",
+  "type": "text"
+ },
+ {
+  "name": "issuer.bank_name",
+  "text": "Bankhaus Ernst & Co.",
+  "type": "text"
+ },
+ {
+  "name": "issuer.iban",
+  "text": "DE72 7284 0725 3772 2428 29",
+  "type": "iban"
+ },
+ {
+  "name": "issuer.bic",
+  "text": "ERNSDEP0XXX",
+  "type": "bic"
+ },
+ {
+  "name": "issuer.managing_directors",
+  "text": "Sibille Girschner, Harro Rosemann, Knud Zahn",
+  "type": "list"
+ },
+ {
+  "name": "issuer.register_court",
+  "text": "Amtsgericht Jena",
+  "type": "text"
+ },
+ {
+  "name": "issuer.register_number",
+  "text": "HRB 95367",
+  "type": "text"
+ },
+ {
+  "name": "issuer.vat_id",
+  "text": "DE617826152",
+  "type": "vat_id"
+ },
+ {
+  "name": "issuer.tax_number",
+  "text": "187/584/88376",
+  "type": "text"
+ }
+]

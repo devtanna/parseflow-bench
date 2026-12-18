@@ -1,0 +1,102 @@
+[
+ {
+  "name": "issuer.name",
+  "text": "Jungfer Kommunikation GmbH",
+  "type": "text"
+ },
+ {
+  "name": "issuer.street",
+  "text": "Mohauptallee 40",
+  "type": "text"
+ },
+ {
+  "name": "issuer.phone",
+  "text": "06131 02432-0",
+  "type": "phone"
+ },
+ {
+  "name": "issuer.email",
+  "text": "rechnung@jungfer.example",
+  "type": "email"
+ },
+ {
+  "name": "issuer.website",
+  "text": "www.jungfer.example",
+  "type": "url"
+ },
+ {
+  "name": "issuer.postal_code",
+  "text": "55128",
+  "type": "postal_code"
+ },
+ {
+  "name": "issuer.city",
+  "text": "Mainz",
+  "type": "text"
+ },
+ {
+  "name": "recipient.name",
+  "text": "Isidor Schmiedecke",
+  "type": "text"
+ },
+ {
+  "name": "recipient.street",
+  "text": "Blümelring 52",
+  "type": "text"
+ },
+ {
+  "name": "recipient.postal_code",
+  "text": "08132",
+  "type": "postal_code"
+ },
+ {
+  "name": "recipient.city",
+  "text": "Mülsen",
+  "type": "text"
+ },
+ {
+  "name": "employee.personnel_number",
+  "text": "PN-31180",
+  "type": "text"
+ },
+ {
+  "name": "letter.date",
+  "text": "24.11.2026",
+  "type": "date"
+ },
+ {
+  "name": "termination.ordinary_end",
+  "text": "31.12.2026",
+  "type": "date"
+ },
+ {
+  "name": "signer.name",
+  "text": "Klaus-Günter Förster",
+  "type": "text"
+ },
+ {
+  "name": "issuer.managing_directors",
+  "text": "Dr. Gino Jungfer",
+  "type": "list"
+ },
+ {
+  "name": "issuer.register_court",
+  "text": "Amtsgericht Ludwigshafen a. Rhein",
+  "type": "text"
+ },
+ {
+  "name": "issuer.register_number",
+  "text": "HRB 197532",
+  "type": "text"
+ },
+ {
+  "name": "issuer.vat_id",
+  "text": "DE620617660",
+  "type": "vat_id"
+ },
+ {
+  "name": "issuer.tax_number",
+  "text": "99/792/0553/9",
+  "type": "text"
+ }
+]

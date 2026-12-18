@@ -1,0 +1,87 @@
+[
+ {
+  "name": "issuer.name",
+  "text": "DEM Kommunikation GbR",
+  "type": "text"
+ },
+ {
+  "name": "issuer.phone",
+  "text": "0231 082184-00",
+  "type": "phone"
+ },
+ {
+  "name": "issuer.fax",
+  "text": "0231 082184-50",
+  "type": "phone"
+ },
+ {
+  "name": "issuer.email",
+  "text": "service@dem-kommunikation.example.com",
+  "type": "email"
+ },
+ {
+  "name": "issuer.website",
+  "text": "www.dem-kommunikation.example.com",
+  "type": "url"
+ },
+ {
+  "name": "issuer.street",
+  "text": "Heidrichallee 110",
+  "type": "text"
+ },
+ {
+  "name": "issuer.postal_code",
+  "text": "44225",
+  "type": "postal_code"
+ },
+ {
+  "name": "issuer.city",
+  "text": "Dortmund",
+  "type": "text"
+ },
+ {
+  "name": "travel.document_number",
+  "text": "RK-2026-6616",
+  "type": "text"
+ },
+ {
+  "name": "letter.date",
+  "text": "18.09.2026",
+  "type": "date"
+ },
+ {
+  "name": "travel.employee",
+  "text": "Mareen Carsten",
+  "type": "text"
+ },
+ {
+  "name": "travel.start",
+  "text": "11.09.2026, 05:45",
+  "type": "text"
+ },
+ {
+  "name": "travel.end",
+  "text": "14.09.2026, 21:30",
+  "type": "text"
+ },
+ {
+  "name": "travel.total",
+  "text": "859,18 €",
+  "type": "money"
+ },
+ {
+  "name": "issuer.partners",
+  "text": "Aenne Herrmann, Artur Sauer",
+  "type": "list"
+ },
+ {
+  "name": "issuer.vat_id",
+  "text": "DE145541019",
+  "type": "vat_id"
+ },
+ {
+  "name": "issuer.tax_number",
+  "text": "869/0187/6725",
+  "type": "text"
+ }
+]

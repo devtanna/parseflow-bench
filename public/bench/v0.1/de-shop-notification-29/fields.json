@@ -1,0 +1,107 @@
+[
+ {
+  "name": "issuer.name",
+  "text": "Doluxn UG (haftungsbeschränkt)",
+  "type": "text"
+ },
+ {
+  "name": "issuer.phone",
+  "text": "0611/097176-00",
+  "type": "phone"
+ },
+ {
+  "name": "issuer.fax",
+  "text": "0611/097176-99",
+  "type": "phone"
+ },
+ {
+  "name": "issuer.email",
+  "text": "rechnung@doluxn.example.com",
+  "type": "email"
+ },
+ {
+  "name": "issuer.website",
+  "text": "www.doluxn.example.com",
+  "type": "url"
+ },
+ {
+  "name": "order.number",
+  "text": "DO05759676",
+  "type": "text"
+ },
+ {
+  "name": "order.date",
+  "text": "23.06.26",
+  "type": "date"
+ },
+ {
+  "name": "shipping.date",
+  "text": "25.06.26",
+  "type": "date"
+ },
+ {
+  "name": "shipping.carrier",
+  "text": "Kurierwerk",
+  "type": "text"
+ },
+ {
+  "name": "shipping.tracking.1",
+  "text": "84337409698640",
+  "type": "text"
+ },
+ {
+  "name": "shipping.eta",
+  "text": "26.06.26",
+  "type": "date_range"
+ },
+ {
+  "name": "notification.items.1.description",
+  "text": "Füllfederhalter",
+  "type": "text"
+ },
+ {
+  "name": "notification.items.2.description",
+  "text": "Notizbuch A5, liniert",
+  "type": "text"
+ },
+ {
+  "name": "issuer.street",
+  "text": "Sophia-Hiller-Gasse 122",
+  "type": "text"
+ },
+ {
+  "name": "issuer.postal_code",
+  "text": "65191",
+  "type": "postal_code"
+ },
+ {
+  "name": "issuer.city",
+  "text": "Wiesbaden",
+  "type": "text"
+ },
+ {
+  "name": "issuer.managing_directors",
+  "text": "Ekrem Rose, Tino Bien, Marika Christoph",
+  "type": "list"
+ },
+ {
+  "name": "issuer.register_court",
+  "text": "Amtsgericht Wiesbaden",
+  "type": "text"
+ },
+ {
+  "name": "issuer.register_number",
+  "text": "HRB 248645",
+  "type": "text"
+ },
+ {
+  "name": "issuer.vat_id",
+  "text": "DE221830804",
+  "type": "vat_id"
+ },
+ {
+  "name": "issuer.tax_number",
+  "text": "026 497 36911",
+  "type": "text"
+ }
+]

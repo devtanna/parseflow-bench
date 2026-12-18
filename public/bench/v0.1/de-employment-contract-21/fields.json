@@ -1,0 +1,77 @@
+[
+ {
+  "name": "issuer.name",
+  "text": "Röhricht Glas- und Gebäudereinigung",
+  "type": "text"
+ },
+ {
+  "name": "employment.start_date",
+  "text": "01.04.2023",
+  "type": "date"
+ },
+ {
+  "name": "employment.job_title",
+  "text": "Marketing Manager",
+  "type": "text"
+ },
+ {
+  "name": "employment.department",
+  "text": "Marketing & Kommunikation",
+  "type": "text"
+ },
+ {
+  "name": "employment.workplace",
+  "text": "Garmisch-Partenkirchen",
+  "type": "text"
+ },
+ {
+  "name": "employment.monthly_gross",
+  "text": "3.820,00 EUR",
+  "type": "money"
+ },
+ {
+  "name": "employment.notice",
+  "text": "sechs Wochen zum Quartalsende",
+  "type": "code"
+ },
+ {
+  "name": "employer.street",
+  "text": "Segebahnstr. 103",
+  "type": "text"
+ },
+ {
+  "name": "employer.postal_code",
+  "text": "82467",
+  "type": "postal_code"
+ },
+ {
+  "name": "employee.name",
+  "text": "Jamie Kloiber",
+  "type": "text"
+ },
+ {
+  "name": "employee.birth_date",
+  "text": "11.08.1977",
+  "type": "date"
+ },
+ {
+  "name": "employee.street",
+  "text": "Dorle-Reising-Ring 65",
+  "type": "text"
+ },
+ {
+  "name": "employee.postal_code",
+  "text": "65197",
+  "type": "postal_code"
+ },
+ {
+  "name": "employee.city",
+  "text": "Wiesbaden",
+  "type": "text"
+ },
+ {
+  "name": "contract.date",
+  "text": "21.02.2023",
+  "type": "date"
+ }
+]

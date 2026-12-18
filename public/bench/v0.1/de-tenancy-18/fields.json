@@ -1,0 +1,312 @@
+[
+ {
+  "name": "issuer.name",
+  "text": "Hein Wohnen GmbH",
+  "type": "text"
+ },
+ {
+  "name": "issuer.street",
+  "text": "Jockelgasse 109",
+  "type": "text"
+ },
+ {
+  "name": "issuer.phone",
+  "text": "+49 231 058520-0",
+  "type": "phone"
+ },
+ {
+  "name": "issuer.email",
+  "text": "buchhaltung@hein-wohnen.example",
+  "type": "email"
+ },
+ {
+  "name": "issuer.postal_code",
+  "text": "44319",
+  "type": "postal_code"
+ },
+ {
+  "name": "issuer.city",
+  "text": "Dortmund",
+  "type": "text"
+ },
+ {
+  "name": "recipient.name",
+  "text": "Thomas Mende",
+  "type": "text"
+ },
+ {
+  "name": "recipient.street",
+  "text": "Nicolas-Römer-Weg 85",
+  "type": "text"
+ },
+ {
+  "name": "tenancy.object",
+  "text": "Nicolas-Römer-Weg 85, 44319 Dortmund, Whg. 12, EG Mitte",
+  "type": "text"
+ },
+ {
+  "name": "tenancy.tenant_number",
+  "text": "657.616.50",
+  "type": "text"
+ },
+ {
+  "name": "letter.date",
+  "text": "23. April 2024",
+  "type": "date"
+ },
+ {
+  "name": "costs.period",
+  "text": "1. Januar 2023 – 31. Dezember 2023",
+  "type": "date_range"
+ },
+ {
+  "name": "costs.area",
+  "text": "95,53 m²",
+  "type": "decimal"
+ },
+ {
+  "name": "costs.total_area",
+  "text": "1.132,49 m²",
+  "type": "decimal"
+ },
+ {
+  "name": "costs.persons",
+  "text": "3 / 40",
+  "type": "int"
+ },
+ {
+  "name": "costs.items.1.type",
+  "text": "Grundsteuer",
+  "type": "text"
+ },
+ {
+  "name": "costs.items.1.total",
+  "text": "EUR 4.664,73",
+  "type": "money"
+ },
+ {
+  "name": "costs.items.1.amount",
+  "text": "EUR 393,49",
+  "type": "money"
+ },
+ {
+  "name": "costs.items.2.type",
+  "text": "Wasserversorgung und Entwässerung",
+  "type": "text"
+ },
+ {
+  "name": "costs.items.2.total",
+  "text": "EUR 4.669,26",
+  "type": "money"
+ },
+ {
+  "name": "costs.items.2.amount",
+  "text": "EUR 417,40",
+  "type": "money"
+ },
+ {
+  "name": "costs.items.3.type",
+  "text": "Straßenreinigung",
+  "type": "text"
+ },
+ {
+  "name": "costs.items.3.total",
+  "text": "EUR 338,61",
+  "type": "money"
+ },
+ {
+  "name": "costs.items.3.amount",
+  "text": "EUR 28,56",
+  "type": "money"
+ },
+ {
+  "name": "costs.items.4.type",
+  "text": "Müllbeseitigung",
+  "type": "text"
+ },
+ {
+  "name": "costs.items.4.total",
+  "text": "EUR 2.315,94",
+  "type": "money"
+ },
+ {
+  "name": "costs.items.4.amount",
+  "text": "EUR 195,36",
+  "type": "money"
+ },
+ {
+  "name": "costs.items.5.type",
+  "text": "Gebäudereinigung",
+  "type": "text"
+ },
+ {
+  "name": "costs.items.5.total",
+  "text": "EUR 1.943,35",
+  "type": "money"
+ },
+ {
+  "name": "costs.items.5.amount",
+  "text": "EUR 163,93",
+  "type": "money"
+ },
+ {
+  "name": "costs.items.6.type",
+  "text": "Gartenpflege",
+  "type": "text"
+ },
+ {
+  "name": "costs.items.6.total",
+  "text": "EUR 651,18",
+  "type": "money"
+ },
+ {
+  "name": "costs.items.6.amount",
+  "text": "EUR 54,93",
+  "type": "money"
+ },
+ {
+  "name": "costs.items.7.type",
+  "text": "Allgemeinstrom (Beleuchtung)",
+  "type": "text"
+ },
+ {
+  "name": "costs.items.7.total",
+  "text": "EUR 353,34",
+  "type": "money"
+ },
+ {
+  "name": "costs.items.7.amount",
+  "text": "EUR 29,81",
+  "type": "money"
+ },
+ {
+  "name": "costs.items.8.type",
+  "text": "Sach- und Haftpflichtversicherung",
+  "type": "text"
+ },
+ {
+  "name": "costs.items.8.total",
+  "text": "EUR 2.811,97",
+  "type": "money"
+ },
+ {
+  "name": "costs.items.8.amount",
+  "text": "EUR 237,20",
+  "type": "money"
+ },
+ {
+  "name": "costs.items.9.type",
+  "text": "Hauswart",
+  "type": "text"
+ },
+ {
+  "name": "costs.items.9.total",
+  "text": "EUR 1.398,63",
+  "type": "money"
+ },
+ {
+  "name": "costs.items.9.amount",
+  "text": "EUR 117,98",
+  "type": "money"
+ },
+ {
+  "name": "costs.items.10.type",
+  "text": "Aufzug",
+  "type": "text"
+ },
+ {
+  "name": "costs.items.10.total",
+  "text": "EUR 2.010,17",
+  "type": "money"
+ },
+ {
+  "name": "costs.items.10.amount",
+  "text": "EUR 169,57",
+  "type": "money"
+ },
+ {
+  "name": "costs.heating.total",
+  "text": "EUR 23.577,74",
+  "type": "money"
+ },
+ {
+  "name": "costs.heating.amount",
+  "text": "EUR 2.259,82",
+  "type": "money"
+ },
+ {
+  "name": "costs.total",
+  "text": "EUR 4.068,05",
+  "type": "money"
+ },
+ {
+  "name": "costs.paid",
+  "text": "-EUR 2.520,00",
+  "type": "money"
+ },
+ {
+  "name": "costs.balance",
+  "text": "EUR 1.548,05",
+  "type": "money"
+ },
+ {
+  "name": "payment.due_date",
+  "text": "23. Mai 2024",
+  "type": "date"
+ },
+ {
+  "name": "costs.new_advance_from",
+  "text": "1. Juni 2024",
+  "type": "date"
+ },
+ {
+  "name": "costs.new_advance",
+  "text": "EUR 340,00",
+  "type": "money"
+ },
+ {
+  "name": "signer.name",
+  "text": "Giuseppe Hein",
+  "type": "text"
+ },
+ {
+  "name": "issuer.website",
+  "text": "www.hein-wohnen.example",
+  "type": "url"
+ },
+ {
+  "name": "issuer.bank_name",
+  "text": "Brückenbank",
+  "type": "text"
+ },
+ {
+  "name": "issuer.iban",
+  "text": "DE87 3590 0572 0215 3552 69",
+  "type": "iban"
+ },
+ {
+  "name": "issuer.bic",
+  "text": "BRUCDEP0XXX",
+  "type": "bic"
+ },
+ {
+  "name": "issuer.managing_directors",
+  "text": "Giuseppe Hein, Theda Süßebier",
+  "type": "list"
+ },
+ {
+  "name": "issuer.register_court",
+  "text": "Amtsgericht Düsseldorf",
+  "type": "text"
+ },
+ {
+  "name": "issuer.register_number",
+  "text": "HRB 103041",
+  "type": "text"
+ },
+ {
+  "name": "issuer.vat_id",
+  "text": "DE351300832",
+  "type": "vat_id"
+ }
+]
